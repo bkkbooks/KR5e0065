@@ -1,0 +1,12 @@
+canonical_identifier: bkk:krp/KR5e0065/CK-KZ/v1/markers/55
+seq: 55
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR5e0065_CK-KZ_055-front01}
+  - {type: indent, offset: 0, content: 　, id: KR5e0065_CK-KZ_055-bkkind1}
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5e0065_CK-KZ_055-bkkkrnewl1}
+  back: []
+hash: sha256:0993180d2b409f474fa1b06077beca3b72c23ff2de02fe60289d40aee60cd2e7

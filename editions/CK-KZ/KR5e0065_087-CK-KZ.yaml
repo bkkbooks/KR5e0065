@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5e0065/CK-KZ/v1/juan/87
+seq: 87
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 炒
+  hash: sha256:470282cc335411b768c5e96b6a34ed225a672fd3c2554aa6878b16c099c7af5a
+metadata:
+  title: 孫真人備急千金要方
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+  date: '2015-08-29 02:11:41.410719'
+  source:
+    repository: kanripo
+    path: KR5e0065/KR5e0065_087.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:ac5937f07fc553bf025ef28c6d8344e7a0ec08cb4575f1428016514301e898a8

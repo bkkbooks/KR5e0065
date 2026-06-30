@@ -1,0 +1,2600 @@
+canonical_identifier: bkk:krp/KR5e0065/bkk/v1/markers/93
+seq: 93
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5e0065_HFL_093-001a01}
+  - {type: variant, offset: 0, length: 0, content: '', CK-KZ: 亦佳又方炒大豆投酒中服佳}
+  - {type: variant, offset: 0, length: 0, content: '', CK-KZ-jye: 亦佳又方炒大豆投酒中服佳}
+  - {type: page-break, offset: 0, content: '', id: KR5e0065_SJB_095-260593a, image: sjb/26/260593a.png}
+  - {type: substitution, offset: 1, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3262}}
+  - {type: variant, offset: 11, length: 1, content: 九, CK-KZ: 四重刊道藏輯要續虛集}
+  - {type: page-break, offset: 11, content: '', id: KR5e0065_CK-KZ_01p101a, image: JY147/CK-KZ_JY147_01p101a.png}
+  - {type: variant, offset: 11, length: 1, content: 九, CK-KZ-jye: 四重刊道藏輯要續虛集}
+  - {type: variant, offset: 13, length: 4, content: 三隱十一, CK-KZ: 二投七孫眞人備急千金要方卷之五}
+  - {type: variant, offset: 13, length: 4, content: 三隱十一, CK-KZ-jye: 二投七孫眞人備急千金要方卷之五}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5e0065_HFL_093-001a02}
+  - {type: indent, offset: 0, content: 　　　　, id: KR5e0065_krp_093-bkkind1}
+  - {type: punctuation, offset: 0, content: (, id: KR5e0065_krp_093-bkkpn1}
+  - {type: punctuation, offset: 10, content: /, id: KR5e0065_krp_093-bkkpn2}
+  - {type: punctuation, offset: 19, content: ), id: KR5e0065_krp_093-bkkpn3}
+  - {type: 'kr:newline', offset: 19, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl2}
+  - {type: line-break, offset: 19, content: '', id: KR5e0065_HFL_093-001a03}
+  - {type: indent, offset: 19, content: 　, id: KR5e0065_krp_093-bkkind2}
+  - {type: variant, offset: 19, length: 4, content: 針灸孔穴, CK-KZ: 婦人}
+  - {type: variant, offset: 19, length: 4, content: 針灸孔穴, CK-KZ-jye: 乾地黃湯治產後惡露不盡除諸疾補不足之}
+  - {type: 'kr:newline', offset: 24, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl3}
+  - {type: line-break, offset: 24, content: '', id: KR5e0065_HFL_093-001a04}
+  - {type: indent, offset: 24, content: 　　　, id: KR5e0065_krp_093-bkkind3}
+  - {type: variant, offset: 24, length: 1, content: 熱, CK-KZ: 惡}
+  - {type: variant, offset: 24, length: 0, content: '', CK-KZ-jye: 乾地黃三兩芎藭桂心黃耆當歸各二兩人參防風茯苓細辛芍藥甘草各一兩右十一味㕮咀以水一斗煮取三升去滓分三服日再夜一桃人湯治產後往來寒}
+  - {type: variant, offset: 25, length: 1, content: 病, CK-KZ: 露}
+  - {type: variant, offset: 25, length: 0, content: '', CK-KZ-jye: 惡露不盡方桃仁五兩吳茱萸二升黃耆當歸芍藥各三兩生薑醍醐百鍊酥柴胡各八兩右八味㕮咀以酒一斗水二升合煮取三升去滓適寒温先食服一升日三澤蘭湯治產後惡露不盡腹痛不除小腹急痛痛引腰背少氣力方澤蘭當歸生地黃各二兩甘草一兩半生薑三兩芍藥一兩大棗十枚右七味㕮咀以水九升煮取三升去滓分三服日三墮身欲死服亦瘥甘草湯治產乳餘血不盡逆搶心胷手足逆冷脤乾腹脹短氣方甘草芍藥桂心阿膠各三兩大黃四兩右五味㕮咀以東流水一斗煮取三升去滓內阿膠令烊分三服一服入腹中面即有顔色一日一夜盡此三升即下腹中惡血一二升立瘥當養之如新產者大黃湯治產後惡露不盡方大黃當歸甘草生薑牡丹芍藥各三兩吳茱萸一升右七味㕮咀以水一斗煮取四升去滓分四服一日令盡加人參二兩名人參大黃湯柴胡湯治產後往來寒熱惡露不盡方柴胡生薑各八兩桃仁五十枚當歸黃耆芍藥各三兩吳茱萸二升右七味㕮咀以水一斗三升煮取三升去滓先食服一升日三千金翼以清酒一斗煮蒲黃湯治產後餘疾有積血不去腹大短氣不得飲食上衝胷脅時時煩憒逆滿手足悁痛胃中結熱方蒲黃半兩大黃硭硝甘草黃芩各一兩大棗三十枚右六味㕮咀以水五升煮取一升清朝服至日中下若不止進冷粥半盞即止若不下與少熱飲自下人羸者半之千金翼名大黃湯而不用芒硝銅鏡鼻湯治產後餘疾惡露不除積聚作}
+  - {type: variant, offset: 26, length: 1, content: 第, CK-KZ-jye: 血氣結搏心腹疼痛方銅鏡鼻十八銖燒末大黃二兩半芍藥乾地黃芎藭乾漆硭硝各二兩亂髮雞子大燒大棗三十枚右九味㕮咀以水七升煮取二升二合去滓內髮灰鏡鼻末分三服小銅鏡鼻湯治如前狀方銅鏡鼻十銖燒末大黃甘草黃芩硭硝乾地黃各二兩桃仁}
+  - {type: 'kr:newline', offset: 28, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl4}
+  - {type: line-break, offset: 28, content: '', id: KR5e0065_HFL_093-001a05}
+  - {type: variant, offset: 28, length: 0, content: '', CK-KZ: 方乾地黃湯治產後惡露不盡除諸疾補不足之方乾地黃三兩芎藭桂心黃耆當歸各二兩人參防風茯苓細辛芍藥甘草各一兩右十一味㕮咀以水一斗煮取三升去滓分三服日再夜一桃人湯治產後往來寒}
+  - {type: page-break, offset: 28, content: '', id: KR5e0065_CK-KZ_01p101b, image: JY147/CK-KZ_JY147_01p101b.png}
+  - {type: variant, offset: 28, length: 13, content: 熱病魚際陽谷主熱病振慄鼓頷, CK-KZ-jye: 十枚右七味㕮咀以酒六升煮取三升去滓內鏡鼻末分三服亦治遁尸心}
+  - {type: variant, offset: 29, length: 0, content: '', CK-KZ: 惡露不盡方桃仁五兩吳茱萸二升黃耆當歸芍藥各三兩生薑醍醐百鍊酥柴胡各八兩右八味㕮咀以酒一斗水二升合煮取三升去滓適寒温先食服一升日三澤蘭湯治產後惡露不盡腹痛不除小腹急痛痛引腰背少氣力方澤蘭當歸生地黃各二兩甘草一兩半生薑三兩芍藥一兩大棗十枚右七味㕮咀以水九升煮取三升去滓分三服日三墮身欲死服亦瘥甘草湯治產乳餘血不盡逆搶心胷手足逆冷脤乾腹脹短氣方甘草芍藥桂心阿膠各三兩大黃四兩右五味㕮咀以東流水一斗煮取三升去滓內阿膠令烊分三服一服入腹中面即有顔色一日一夜盡此三升即下腹中惡血一二升立瘥當養之如新產者大黃湯治產後惡露不盡方大黃當歸甘草生薑牡丹芍藥各三兩吳茱萸一升右七味㕮咀以水一斗煮取四升去滓分四服一日令盡加人參二兩名人參大黃湯柴胡湯治產後往來寒熱惡露不盡方柴胡生薑各八兩桃仁五十枚當歸黃耆芍藥各三兩吳茱萸二升右七味㕮咀以水一斗三升煮取三升去滓先食服一升日三千金翼以清酒一斗煮蒲黃湯治產後餘疾有積血不去腹大短氣不得飲食上衝胷脅時時煩憒逆滿手足悁痛胃中結熱方蒲黃半兩大黃硭硝甘草黃芩各一兩大棗三十枚右六味㕮咀以水五升煮取一升清朝服至日中下若不止進冷粥半盞即止若不下與少熱飲自下人羸者半之千金翼名大黃湯而不用芒硝銅鏡鼻湯治產後餘疾惡露不除積聚作}
+  - {type: page-break, offset: 29, content: '', id: KR5e0065_CK-KZ_01p102a, image: JY147/CK-KZ_JY147_01p102a.png}
+  - {type: page-break, offset: 29, content: '', id: KR5e0065_CK-KZ_01p102b, image: JY147/CK-KZ_JY147_01p102b.png}
+  - {type: page-break, offset: 29, content: '', id: KR5e0065_CK-KZ_01p103a, image: JY147/CK-KZ_JY147_01p103a.png}
+  - {type: 'kr:newline', offset: 30, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl5}
+  - {type: line-break, offset: 30, content: '', id: KR5e0065_HFL_093-001a06}
+  - {type: indent, offset: 30, content: 　, id: KR5e0065_krp_093-bkkind4}
+  - {type: variant, offset: 30, length: 11, content: 魚際陽谷主熱病振慄鼓頷, CK-KZ: 血氣結搏心}
+  - {type: indent, offset: 32, content: 　, id: KR5e0065_krp_093-bkkind5}
+  - {type: substitution, offset: 38, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
+  - {type: variant, offset: 42, length: 4, content: 滿陰痿色, CK-KZ: 疼痛方銅鏡鼻十八銖燒末大黃二兩半芍藥乾地黃芎藭乾漆硭硝各二兩亂髮雞子大燒大棗三十枚右九味㕮咀以水七升煮取二升二合去滓內髮灰鏡鼻末分三服小銅鏡鼻湯治如前狀方銅鏡鼻十銖燒末大黃甘草黃芩硭硝乾地黃各二兩桃仁五十枚右七味㕮咀以酒六升煮取三升去滓內鏡鼻末分三服亦治遁尸心腹痛及三十六尸疾梔子湯治產後兒生處空流血}
+  - {type: page-break, offset: 42, content: '', id: KR5e0065_CK-KZ_01p103b, image: JY147/CK-KZ_JY147_01p103b.png}
+  - {type: variant, offset: 42, length: 4, content: 滿陰痿色, CK-KZ-jye: 痛及三十六尸疾梔子湯治產後兒生處空流血}
+  - {type: 'kr:newline', offset: 45, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl6}
+  - {type: line-break, offset: 45, content: '', id: KR5e0065_HFL_093-001a07}
+  - {type: indent, offset: 45, content: 　, id: KR5e0065_krp_093-bkkind6}
+  - {type: variant, offset: 47, length: 5, content: 變經渠陽池, CK-KZ: 盡小腹絞痛方梔子三十枚以水一斗煮取六升內有當歸芍藥各二兩蜜五}
+  - {type: variant, offset: 47, length: 5, content: 變經渠陽池, CK-KZ-jye: 盡小腹絞痛方梔子三十枚以水一斗煮取六升內有當歸芍藥各二兩蜜五}
+  - {type: 'kr:newline', offset: 48, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl7}
+  - {type: line-break, offset: 48, content: '', id: KR5e0065_HFL_093-001a08}
+  - {type: indent, offset: 48, content: 　, id: KR5e0065_krp_093-bkkind7}
+  - {type: indent, offset: 50, content: 　, id: KR5e0065_krp_093-bkkind8}
+  - {type: indent, offset: 52, content: 　, id: KR5e0065_krp_093-bkkind9}
+  - {type: variant, offset: 53, length: 7, content: 谷支溝前谷内庭, CK-KZ: 生薑五兩羊脂一兩於梔子汁中煎取二升分三服日三生地黃湯治產}
+  - {type: variant, offset: 53, length: 7, content: 谷支溝前谷内庭, CK-KZ-jye: 生薑五兩羊脂一兩於梔子汁中煎取二升分三服日三生地黃湯治產}
+  - {type: indent, offset: 54, content: 　, id: KR5e0065_krp_093-bkkind10}
+  - {type: indent, offset: 56, content: 　, id: KR5e0065_krp_093-bkkind11}
+  - {type: 'kr:newline', offset: 58, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl8}
+  - {type: line-break, offset: 58, content: '', id: KR5e0065_HFL_093-001a09}
+  - {type: indent, offset: 58, content: 　, id: KR5e0065_krp_093-bkkind12}
+  - {type: substitution, offset: 58, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: indent, offset: 60, content: 　, id: KR5e0065_krp_093-bkkind13}
+  - {type: variant, offset: 61, length: 146, content: 谿腕骨陽谷厲兌衝陽解谿主熱病汗不出孔最主臂厥熱痛汗不出皆灸刺之此穴可以出汗列缺曲池主熱病煩心心悶先手臂身熱瘈瘲脣口聚鼻張目下汗出如珠甲乙云兩乳下二寸堅脇下滿悸中衝勞宫大陵間使關衝少衝陽谿天窌主熱病煩心心悶而汗不出掌中熱心痛身熱如火浸淫煩滿舌本痛又云間使主熱病煩心喜噦胷中澹澹喜動而熱勞宫主熱病, CK-KZ: ''}
+  - {type: variant, offset: 61, length: 146, content: 谿腕骨陽谷厲兌衝陽解谿主熱病汗不出孔最主臂厥熱痛汗不出皆灸刺之此穴可以出汗列缺曲池主熱病煩心心悶先手臂身熱瘈瘲脣口聚鼻張目下汗出如珠甲乙云兩乳下二寸堅脇下滿悸中衝勞宫大陵間使關衝少衝陽谿天窌主熱病煩心心悶而汗不出掌中熱心痛身熱如火浸淫煩滿舌本痛又云間使主熱病煩心喜噦胷中澹澹喜動而熱勞宫主熱病, CK-KZ-jye: ''}
+  - {type: substitution, offset: 61, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 62, content: 　, id: KR5e0065_krp_093-bkkind14}
+  - {type: indent, offset: 64, content: 　, id: KR5e0065_krp_093-bkkind15}
+  - {type: indent, offset: 66, content: 　, id: KR5e0065_krp_093-bkkind16}
+  - {type: 'kr:newline', offset: 68, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl9}
+  - {type: line-break, offset: 68, content: '', id: KR5e0065_HFL_093-001a10}
+  - {type: indent, offset: 68, content: 　, id: KR5e0065_krp_093-bkkind17}
+  - {type: indent, offset: 70, content: 　, id: KR5e0065_krp_093-bkkind18}
+  - {type: substitution, offset: 71, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 78, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl10}
+  - {type: page-break, offset: 78, content: '', id: KR5e0065_HFL_093-001b, image: hfl/0820/0820-127.png}
+  - {type: 'kr:newline', offset: 78, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl11}
+  - {type: line-break, offset: 78, content: '', id: KR5e0065_HFL_093-001b01}
+  - {type: indent, offset: 78, content: 　, id: KR5e0065_krp_093-bkkind19}
+  - {type: 'kr:newline', offset: 94, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl12}
+  - {type: line-break, offset: 94, content: '', id: KR5e0065_HFL_093-001b02}
+  - {type: indent, offset: 94, content: 　, id: KR5e0065_krp_093-bkkind20}
+  - {type: indent, offset: 98, content: 　　, id: KR5e0065_krp_093-bkkind21}
+  - {type: indent, offset: 100, content: 　, id: KR5e0065_krp_093-bkkind22}
+  - {type: 'kr:newline', offset: 106, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl13}
+  - {type: line-break, offset: 106, content: '', id: KR5e0065_HFL_093-001b03}
+  - {type: indent, offset: 106, content: 　, id: KR5e0065_krp_093-bkkind23}
+  - {type: 'kr:newline', offset: 122, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl14}
+  - {type: line-break, offset: 122, content: '', id: KR5e0065_HFL_093-001b04}
+  - {type: indent, offset: 122, content: 　, id: KR5e0065_krp_093-bkkind24}
+  - {type: punctuation, offset: 127, content: (, id: KR5e0065_krp_093-bkkpn4}
+  - {type: punctuation, offset: 134, content: /, id: KR5e0065_krp_093-bkkpn5}
+  - {type: substitution, offset: 136, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: punctuation, offset: 140, content: ), id: KR5e0065_krp_093-bkkpn6}
+  - {type: 'kr:newline', offset: 140, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl15}
+  - {type: line-break, offset: 140, content: '', id: KR5e0065_HFL_093-001b05}
+  - {type: indent, offset: 140, content: 　, id: KR5e0065_krp_093-bkkind25}
+  - {type: indent, offset: 142, content: 　, id: KR5e0065_krp_093-bkkind26}
+  - {type: indent, offset: 144, content: 　, id: KR5e0065_krp_093-bkkind27}
+  - {type: indent, offset: 146, content: 　, id: KR5e0065_krp_093-bkkind28}
+  - {type: indent, offset: 148, content: 　, id: KR5e0065_krp_093-bkkind29}
+  - {type: 'kr:newline', offset: 150, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl16}
+  - {type: line-break, offset: 150, content: '', id: KR5e0065_HFL_093-001b06}
+  - {type: indent, offset: 150, content: 　, id: KR5e0065_krp_093-bkkind30}
+  - {type: indent, offset: 152, content: 　, id: KR5e0065_krp_093-bkkind31}
+  - {type: substitution, offset: 153, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 154, content: 　, id: KR5e0065_krp_093-bkkind32}
+  - {type: substitution, offset: 155, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: 'kr:newline', offset: 164, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl17}
+  - {type: line-break, offset: 164, content: '', id: KR5e0065_HFL_093-001b07}
+  - {type: indent, offset: 164, content: 　, id: KR5e0065_krp_093-bkkind33}
+  - {type: 'kr:newline', offset: 180, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl18}
+  - {type: line-break, offset: 180, content: '', id: KR5e0065_HFL_093-001b08}
+  - {type: indent, offset: 180, content: 　, id: KR5e0065_krp_093-bkkind34}
+  - {type: punctuation, offset: 183, content: (, id: KR5e0065_krp_093-bkkpn7}
+  - {type: punctuation, offset: 193, content: /, id: KR5e0065_krp_093-bkkpn8}
+  - {type: substitution, offset: 194, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: substitution, offset: 196, original: 澹, replacement: 淡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3894}}
+  - {type: substitution, offset: 197, original: 澹, replacement: 淡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3894}}
+  - {type: punctuation, offset: 202, content: ), id: KR5e0065_krp_093-bkkpn9}
+  - {type: 'kr:newline', offset: 202, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl19}
+  - {type: line-break, offset: 202, content: '', id: KR5e0065_HFL_093-001b09}
+  - {type: indent, offset: 202, content: 　, id: KR5e0065_krp_093-bkkind35}
+  - {type: variant, offset: 209, length: 2, content: 已徃, CK-KZ: 至七日腹中餘血未盡絞痛强滿氣息}
+  - {type: variant, offset: 209, length: 2, content: 已徃, CK-KZ-jye: 至七日腹中餘血未盡絞痛强滿氣息}
+  - {type: substitution, offset: 210, original: 徃, replacement: 往, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0548}}
+  - {type: page-break, offset: 211, content: '', id: KR5e0065_CK-KZ_01p104a, image: JY147/CK-KZ_JY147_01p104a.png}
+  - {type: variant, offset: 212, length: 9, content: 得汗怵惕甲乙云主熱, CK-KZ: 通方生地黃五兩生薑三兩大黃芍藥茯苓細辛桂心當歸甘草黃芩各一兩半大棗二十枚右十一味㕮咀以水八升煮取二升半去滓分三服日三大黃乾漆湯治新產後有血腹中切痛方大黃乾漆乾地黃桂心乾薑各二兩右五味㕮咀以水三升清酒五升煮取三升去滓温服一升血當下若不瘥明旦服一升滿三服}
+  - {type: variant, offset: 212, length: 9, content: 得汗怵惕甲乙云主熱, CK-KZ-jye: 通方生地黃五兩生薑三兩大黃芍藥茯苓細辛桂心當歸甘草黃芩各一兩半大棗二十枚右十一味㕮咀以水八升煮取二升半去滓分三服日三大黃乾漆湯治新產後有血腹中切痛方大黃乾漆乾地黃桂心乾薑各二兩右五味㕮咀以水三升清酒五升煮取三升去滓温服一升血當下若不瘥明旦服一升滿三服}
+  - {type: punctuation, offset: 216, content: (, id: KR5e0065_krp_093-bkkpn10}
+  - {type: punctuation, offset: 218, content: /, id: KR5e0065_krp_093-bkkpn11}
+  - {type: punctuation, offset: 220, content: ), id: KR5e0065_krp_093-bkkpn12}
+  - {type: 'kr:newline', offset: 220, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl20}
+  - {type: line-break, offset: 220, content: '', id: KR5e0065_HFL_093-001b10}
+  - {type: indent, offset: 220, content: 　, id: KR5e0065_krp_093-bkkind36}
+  - {type: punctuation, offset: 220, content: (, id: KR5e0065_krp_093-bkkpn13}
+  - {type: variant, offset: 222, length: 6, content: 煩滿而欲嘔噦, CK-KZ: 無不瘥麻子酒治產後血不去方麻子五升擣以酒一斗漬一宿明旦去滓温服一升先食服不瘥夜服一升不吐下忌房事一月將養如初產法升麻湯治產後惡物不盡或經一月半歲一歲方升麻}
+  - {type: page-break, offset: 222, content: '', id: KR5e0065_CK-KZ_01p104b, image: JY147/CK-KZ_JY147_01p104b.png}
+  - {type: variant, offset: 222, length: 6, content: 煩滿而欲嘔噦, CK-KZ-jye: 無不瘥麻子酒治產後血不去方麻子五升擣以酒一斗漬一宿明旦去滓温服一升先食服不瘥夜服一升不吐下忌房事一月將養如初產法升麻湯治產後惡物不盡或經一月半歲一歲方升麻}
+  - {type: variant, offset: 229, length: 3, content: 日已往, CK-KZ: 兩以清酒五升煮取二升去滓分再服當吐下惡物勿怪良治產後惡血}
+  - {type: variant, offset: 229, length: 3, content: 日已往, CK-KZ-jye: 兩以清酒五升煮取二升去滓分再服當吐下惡物勿怪良治產後惡血}
+  - {type: variant, offset: 233, length: 1, content: 得, CK-KZ: 盡}
+  - {type: variant, offset: 233, length: 1, content: 得, CK-KZ-jye: 盡}
+  - {type: variant, offset: 234, length: 1, content: 汗, CK-KZ: 腹}
+  - {type: variant, offset: 234, length: 1, content: 汗, CK-KZ-jye: 腹}
+  - {type: variant, offset: 235, length: 1, content: 怵, CK-KZ: 中}
+  - {type: variant, offset: 235, length: 1, content: 怵, CK-KZ-jye: 中}
+  - {type: punctuation, offset: 236, content: /, id: KR5e0065_krp_093-bkkpn14}
+  - {type: variant, offset: 236, length: 1, content: 惕, CK-KZ: 絞}
+  - {type: variant, offset: 236, length: 1, content: 惕, CK-KZ-jye: 絞}
+  - {type: variant, offset: 237, length: 1, content: 胷, CK-KZ: 刺}
+  - {type: variant, offset: 237, length: 1, content: 胷, CK-KZ-jye: 刺}
+  - {type: substitution, offset: 237, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: variant, offset: 238, length: 1, content: 脇, CK-KZ: 痛}
+  - {type: variant, offset: 238, length: 1, content: 脇, CK-KZ-jye: 痛}
+  - {type: substitution, offset: 238, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: variant, offset: 241, length: 23, content: 反側欬滿溺赤小便血衂不止嘔吐血氣逆噫不止嗌中痛, CK-KZ: 忍方大黃黃芩桃仁各三兩桂心甘草當歸各二兩芍藥四兩生地黃六兩右八味㕮咀以水九升煮取二升半去滓}
+  - {type: variant, offset: 241, length: 23, content: 反側欬滿溺赤小便血衂不止嘔吐血氣逆噫不止嗌中痛, CK-KZ-jye: 忍方大黃黃芩桃仁各三兩桂心甘草當歸各二兩芍藥四兩生地黃六兩右八味㕮咀以水九升煮取二升半去滓}
+  - {type: substitution, offset: 243, original: 欬, replacement: 咳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0731}}
+  - {type: substitution, offset: 250, original: 衂, replacement: 衄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1960}}
+  - {type: punctuation, offset: 252, content: ), id: KR5e0065_krp_093-bkkpn15}
+  - {type: 'kr:newline', offset: 252, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl21}
+  - {type: page-break, offset: 252, content: '', id: KR5e0065_HFL_093-002a, image: hfl/0820/0820-128.png}
+  - {type: 'kr:newline', offset: 252, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl22}
+  - {type: line-break, offset: 252, content: '', id: KR5e0065_HFL_093-002a01}
+  - {type: indent, offset: 252, content: 　, id: KR5e0065_krp_093-bkkind37}
+  - {type: punctuation, offset: 252, content: (, id: KR5e0065_krp_093-bkkpn16}
+  - {type: page-break, offset: 252, content: '', id: KR5e0065_SJB_095-260593b, image: sjb/26/260593b.png}
+  - {type: punctuation, offset: 265, content: /, id: KR5e0065_krp_093-bkkpn17}
+  - {type: variant, offset: 265, length: 12, content: 不下喜渴舌中爛掌中熱欲嘔, CK-KZ: 前分}
+  - {type: variant, offset: 265, length: 12, content: 不下喜渴舌中爛掌中熱欲嘔, CK-KZ-jye: 前分}
+  - {type: punctuation, offset: 277, content: ), id: KR5e0065_krp_093-bkkpn18}
+  - {type: 'kr:newline', offset: 277, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl23}
+  - {type: line-break, offset: 277, content: '', id: KR5e0065_HFL_093-002a02}
+  - {type: indent, offset: 277, content: 　, id: KR5e0065_krp_093-bkkind38}
+  - {type: variant, offset: 278, length: 121, content: 間主氣熱身熱喘甲乙云寒熱口乾身熱喘息目急痛善驚曲澤主傷寒温病身熱煩心口乾甲乙云心澹然善驚身熱煩心口乾手清逆氣嘔唾肘瘈善摇頭顔清汗出不過眉傷寒温病曲澤主之曲池主傷寒餘熱不盡掖門中渚通理主熱病先不樂頭痛面熱無汗又云通理主熱病先不樂數日承漿主汗出衂, CK-KZ: 服治產後漏}
+  - {type: variant, offset: 278, length: 121, content: 間主氣熱身熱喘甲乙云寒熱口乾身熱喘息目急痛善驚曲澤主傷寒温病身熱煩心口乾甲乙云心澹然善驚身熱煩心口乾手清逆氣嘔唾肘瘈善摇頭顔清汗出不過眉傷寒温病曲澤主之曲池主傷寒餘熱不盡掖門中渚通理主熱病先不樂頭痛面熱無汗又云通理主熱病先不樂數日承漿主汗出衂, CK-KZ-jye: 服治產後漏}
+  - {type: punctuation, offset: 285, content: (, id: KR5e0065_krp_093-bkkpn19}
+  - {type: punctuation, offset: 293, content: /, id: KR5e0065_krp_093-bkkpn20}
+  - {type: punctuation, offset: 301, content: ), id: KR5e0065_krp_093-bkkpn21}
+  - {type: 'kr:newline', offset: 301, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl24}
+  - {type: line-break, offset: 301, content: '', id: KR5e0065_HFL_093-002a03}
+  - {type: indent, offset: 301, content: 　, id: KR5e0065_krp_093-bkkind39}
+  - {type: substitution, offset: 306, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: punctuation, offset: 314, content: (, id: KR5e0065_krp_093-bkkpn22}
+  - {type: punctuation, offset: 317, content: /, id: KR5e0065_krp_093-bkkpn23}
+  - {type: substitution, offset: 318, original: 澹, replacement: 淡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3894}}
+  - {type: punctuation, offset: 320, content: ), id: KR5e0065_krp_093-bkkpn24}
+  - {type: 'kr:newline', offset: 320, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl25}
+  - {type: line-break, offset: 320, content: '', id: KR5e0065_HFL_093-002a04}
+  - {type: indent, offset: 320, content: 　, id: KR5e0065_krp_093-bkkind40}
+  - {type: punctuation, offset: 320, content: (, id: KR5e0065_krp_093-bkkpn25}
+  - {type: punctuation, offset: 336, content: /, id: KR5e0065_krp_093-bkkpn26}
+  - {type: substitution, offset: 337, original: 摇, replacement: 搖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3701}}
+  - {type: substitution, offset: 348, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: punctuation, offset: 352, content: ), id: KR5e0065_krp_093-bkkpn27}
+  - {type: 'kr:newline', offset: 352, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl26}
+  - {type: line-break, offset: 352, content: '', id: KR5e0065_HFL_093-002a05}
+  - {type: indent, offset: 352, content: 　, id: KR5e0065_krp_093-bkkind41}
+  - {type: punctuation, offset: 352, content: (, id: KR5e0065_krp_093-bkkpn28}
+  - {type: punctuation, offset: 353, content: /, id: KR5e0065_krp_093-bkkpn29}
+  - {type: punctuation, offset: 354, content: ), id: KR5e0065_krp_093-bkkpn30}
+  - {type: indent, offset: 354, content: 　　　　　, id: KR5e0065_krp_093-bkkind42}
+  - {type: 'kr:newline', offset: 363, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl27}
+  - {type: line-break, offset: 363, content: '', id: KR5e0065_HFL_093-002a06}
+  - {type: indent, offset: 363, content: 　, id: KR5e0065_krp_093-bkkind43}
+  - {type: indent, offset: 365, content: 　, id: KR5e0065_krp_093-bkkind44}
+  - {type: indent, offset: 367, content: 　, id: KR5e0065_krp_093-bkkind45}
+  - {type: 'kr:newline', offset: 377, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl28}
+  - {type: line-break, offset: 377, content: '', id: KR5e0065_HFL_093-002a07}
+  - {type: indent, offset: 377, content: 　, id: KR5e0065_krp_093-bkkind46}
+  - {type: punctuation, offset: 381, content: (, id: KR5e0065_krp_093-bkkpn31}
+  - {type: punctuation, offset: 387, content: /, id: KR5e0065_krp_093-bkkpn32}
+  - {type: punctuation, offset: 393, content: ), id: KR5e0065_krp_093-bkkpn33}
+  - {type: 'kr:newline', offset: 393, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl29}
+  - {type: line-break, offset: 393, content: '', id: KR5e0065_HFL_093-002a08}
+  - {type: indent, offset: 393, content: 　, id: KR5e0065_krp_093-bkkind47}
+  - {type: substitution, offset: 398, original: 衂, replacement: 衄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1960}}
+  - {type: 'kr:newline', offset: 402, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl30}
+  - {type: line-break, offset: 402, content: '', id: KR5e0065_HFL_093-002a09}
+  - {type: indent, offset: 402, content: 　, id: KR5e0065_krp_093-bkkind48}
+  - {type: variant, offset: 402, length: 0, content: '', CK-KZ: 方露蜂房敗船茹右二味等分作灰取酪若漿服方寸匕日三又方大黃三兩硭硝一兩桃仁水蛭蝱蟲各三十枚甘草當歸各二兩䗪蟲四十枚右八味㕮咀以水三升酒二升合煮取三升去滓分三服當下血又方桂心蠐螬各二兩栝蔞根牡丹各三兩豉一升右五味㕮咀以水八升煮取三升去滓分三服治產後血不可止者方乾菖蒲三兩以清酒五升漬煮取三升分再服即止治產後惡血不除四體並惡方續骨木二十兩破如算子大以水一斗煮取三升分三服相去如人行十里久間食粥或小便數或惡血下即瘥此木得三遍煮治產後下血不盡煩悶腹痛方羚羊角燒成灰刮取三兩芍藥二兩熬令黃枳實一兩細切𤎅令黃右三味治下篩煮水作湯服方寸七日再夜一稍加至二匕又方鹿角燒成灰擣篩煮豉汁服方寸匕日三夜再稍加至二匕不能用豉清煮水作湯服之又方擣生藕取汁飲二升甚驗又方生地黃汁一升酒三合和}
+  - {type: page-break, offset: 402, content: '', id: KR5e0065_CK-KZ_01p105a, image: JY147/CK-KZ_JY147_01p105a.png}
+  - {type: page-break, offset: 402, content: '', id: KR5e0065_CK-KZ_01p105b, image: JY147/CK-KZ_JY147_01p105b.png}
+  - {type: page-break, offset: 402, content: '', id: KR5e0065_CK-KZ_01p106a, image: JY147/CK-KZ_JY147_01p106a.png}
+  - {type: variant, offset: 402, length: 0, content: '', CK-KZ-jye: 方露蜂房敗船茹右二味等分作灰取酪若漿服方寸匕日三又方大黃三兩硭硝一兩桃仁水蛭蝱蟲各三十枚甘草當歸各二兩䗪蟲四十枚右八味㕮咀以水三升酒二升合煮取三升去滓分三服當下血又方桂心蠐螬各二兩栝蔞根牡丹各三兩豉一升右五味㕮咀以水八升煮取三升去滓分三服治產後血不可止者方乾菖蒲三兩以清酒五升漬煮取三升分再服即止治產後惡血不除四體並惡方續骨木二十兩破如算子大以水一斗煮取三升分三服相去如人行十里久間食粥或小便數或惡血下即瘥此木得三遍煮治產後下血不盡煩悶腹痛方羚羊角燒成灰刮取三兩芍藥二兩熬令黃枳實一兩細切𤎅令黃右三味治下篩煮水作湯服方寸七日再夜一稍加至二匕又方鹿角燒成灰擣篩煮豉汁服方寸匕日三夜再稍加至二匕不能用豉清煮水作湯服之又方擣生藕取汁飲二升甚驗又方生地黃汁一升酒三合和}
+  - {type: substitution, offset: 402, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: variant, offset: 403, length: 6, content: 留主傷寒寒熱, CK-KZ: 頓服之又方赤小豆擣散取東流水和服方寸匕不瘥更服治產後血瘕痛方古鐵一斤秤鎚斧}
+  - {type: variant, offset: 403, length: 6, content: 留主傷寒寒熱, CK-KZ-jye: 頓服之又方赤小豆擣散取東流水和服方寸匕不瘥更服治產後血瘕痛方古鐵一斤秤鎚斧}
+  - {type: variant, offset: 410, length: 45, content: 痛噦衂肩不舉上管曲差上星陶道天柱上窌懸釐風池命門膀胱輸主煩滿汗不出飛揚主下部寒熱汗不出體重, CK-KZ: 鐵杵亦得炭火燒令赤內酒}
+  - {type: variant, offset: 410, length: 45, content: 痛噦衂肩不舉上管曲差上星陶道天柱上窌懸釐風池命門膀胱輸主煩滿汗不出飛揚主下部寒熱汗不出體重, CK-KZ-jye: 鐵杵亦得炭火燒令赤內酒}
+  - {type: substitution, offset: 412, original: 衂, replacement: 衄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1960}}
+  - {type: 'kr:newline', offset: 416, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl31}
+  - {type: line-break, offset: 416, content: '', id: KR5e0065_HFL_093-002a10}
+  - {type: indent, offset: 416, content: 　, id: KR5e0065_krp_093-bkkind49}
+  - {type: indent, offset: 418, content: 　, id: KR5e0065_krp_093-bkkind50}
+  - {type: indent, offset: 420, content: 　, id: KR5e0065_krp_093-bkkind51}
+  - {type: indent, offset: 422, content: 　, id: KR5e0065_krp_093-bkkind52}
+  - {type: indent, offset: 424, content: 　, id: KR5e0065_krp_093-bkkind53}
+  - {type: 'kr:newline', offset: 426, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl32}
+  - {type: page-break, offset: 426, content: '', id: KR5e0065_HFL_093-002b, image: hfl/0820/0820-129.png}
+  - {type: 'kr:newline', offset: 426, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl33}
+  - {type: line-break, offset: 426, content: '', id: KR5e0065_HFL_093-002b01}
+  - {type: indent, offset: 426, content: 　, id: KR5e0065_krp_093-bkkind54}
+  - {type: substitution, offset: 427, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: indent, offset: 428, content: 　, id: KR5e0065_krp_093-bkkind55}
+  - {type: indent, offset: 430, content: 　, id: KR5e0065_krp_093-bkkind56}
+  - {type: indent, offset: 432, content: 　, id: KR5e0065_krp_093-bkkind57}
+  - {type: indent, offset: 434, content: 　, id: KR5e0065_krp_093-bkkind58}
+  - {type: 'kr:newline', offset: 438, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl34}
+  - {type: line-break, offset: 438, content: '', id: KR5e0065_HFL_093-002b02}
+  - {type: indent, offset: 438, content: 　, id: KR5e0065_krp_093-bkkind59}
+  - {type: indent, offset: 443, content: 　, id: KR5e0065_krp_093-bkkind60}
+  - {type: 'kr:newline', offset: 452, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl35}
+  - {type: line-break, offset: 452, content: '', id: KR5e0065_HFL_093-002b03}
+  - {type: indent, offset: 452, content: 　, id: KR5e0065_krp_093-bkkind61}
+  - {type: indent, offset: 455, content: 　, id: KR5e0065_krp_093-bkkind62}
+  - {type: variant, offset: 456, length: 9, content: 處攅竹正營上管缺盆, CK-KZ: 升}
+  - {type: variant, offset: 456, length: 9, content: 處攅竹正營上管缺盆, CK-KZ-jye: 升}
+  - {type: indent, offset: 457, content: 　, id: KR5e0065_krp_093-bkkind63}
+  - {type: substitution, offset: 457, original: 攅, replacement: 攢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4500}}
+  - {type: indent, offset: 459, content: 　, id: KR5e0065_krp_093-bkkind64}
+  - {type: 'kr:newline', offset: 461, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl36}
+  - {type: line-break, offset: 461, content: '', id: KR5e0065_HFL_093-002b04}
+  - {type: indent, offset: 461, content: 　, id: KR5e0065_krp_093-bkkind65}
+  - {type: indent, offset: 463, content: 　, id: KR5e0065_krp_093-bkkind66}
+  - {type: indent, offset: 465, content: 　, id: KR5e0065_krp_093-bkkind67}
+  - {type: variant, offset: 466, length: 16, content: 府主汗出寒熱巨闕主煩心喜嘔甲乙云, CK-KZ: 稍稍服之神妙治婦人血瘕}
+  - {type: variant, offset: 466, length: 16, content: 府主汗出寒熱巨闕主煩心喜嘔甲乙云, CK-KZ-jye: 稍稍服之神妙治婦人血瘕}
+  - {type: 'kr:newline', offset: 472, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl37}
+  - {type: line-break, offset: 472, content: '', id: KR5e0065_HFL_093-002b05}
+  - {type: indent, offset: 472, content: 　, id: KR5e0065_krp_093-bkkind68}
+  - {type: punctuation, offset: 479, content: (, id: KR5e0065_krp_093-bkkpn34}
+  - {type: variant, offset: 484, length: 40, content: 脹噫煩熱善嘔膈中不通利百會主汗出而嘔痓商丘主寒熱好嘔懸顱主熱病頭痛身熱少澤主振寒, CK-KZ: 積聚乳餘疾絕生}
+  - {type: variant, offset: 484, length: 40, content: 脹噫煩熱善嘔膈中不通利百會主汗出而嘔痓商丘主寒熱好嘔懸顱主熱病頭痛身熱少澤主振寒, CK-KZ-jye: 積聚乳餘疾絕生}
+  - {type: punctuation, offset: 487, content: /, id: KR5e0065_krp_093-bkkpn35}
+  - {type: punctuation, offset: 495, content: ), id: KR5e0065_krp_093-bkkpn36}
+  - {type: 'kr:newline', offset: 495, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl38}
+  - {type: line-break, offset: 495, content: '', id: KR5e0065_HFL_093-002b06}
+  - {type: indent, offset: 495, content: 　, id: KR5e0065_krp_093-bkkind69}
+  - {type: 'kr:newline', offset: 503, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl39}
+  - {type: line-break, offset: 503, content: '', id: KR5e0065_HFL_093-002b07}
+  - {type: indent, offset: 503, content: 　, id: KR5e0065_krp_093-bkkind70}
+  - {type: 'kr:newline', offset: 510, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl40}
+  - {type: line-break, offset: 510, content: '', id: KR5e0065_HFL_093-002b08}
+  - {type: indent, offset: 510, content: 　, id: KR5e0065_krp_093-bkkind71}
+  - {type: 'kr:newline', offset: 519, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl41}
+  - {type: line-break, offset: 519, content: '', id: KR5e0065_HFL_093-002b09}
+  - {type: indent, offset: 519, content: 　, id: KR5e0065_krp_093-bkkind72}
+  - {type: variant, offset: 525, length: 65, content: 指不用頭痛玉枕大杼肝輸心輸膈輸陶道主汗不出悽厥惡寒大椎主傷寒熱盛煩嘔懸釐鳩尾主熱病偏頭痛引目外眥膈輸中府主寒熱皮肉骨痛少氣不得卧支, CK-KZ: 腹堅}
+  - {type: variant, offset: 525, length: 65, content: 指不用頭痛玉枕大杼肝輸心輸膈輸陶道主汗不出悽厥惡寒大椎主傷寒熱盛煩嘔懸釐鳩尾主熱病偏頭痛引目外眥膈輸中府主寒熱皮肉骨痛少氣不得卧支, CK-KZ-jye: 腹堅}
+  - {type: 'kr:newline', offset: 530, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl42}
+  - {type: line-break, offset: 530, content: '', id: KR5e0065_HFL_093-002b10}
+  - {type: indent, offset: 530, content: 　, id: KR5e0065_krp_093-bkkind73}
+  - {type: indent, offset: 532, content: 　, id: KR5e0065_krp_093-bkkind74}
+  - {type: indent, offset: 534, content: 　, id: KR5e0065_krp_093-bkkind75}
+  - {type: indent, offset: 536, content: 　, id: KR5e0065_krp_093-bkkind76}
+  - {type: indent, offset: 538, content: 　, id: KR5e0065_krp_093-bkkind77}
+  - {type: 'kr:newline', offset: 540, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl43}
+  - {type: page-break, offset: 540, content: '', id: KR5e0065_HFL_093-003a, image: hfl/0820/0820-130.png}
+  - {type: 'kr:newline', offset: 540, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl44}
+  - {type: line-break, offset: 540, content: '', id: KR5e0065_HFL_093-003a01}
+  - {type: indent, offset: 540, content: 　, id: KR5e0065_krp_093-bkkind78}
+  - {type: page-break, offset: 540, content: '', id: KR5e0065_SJB_095-260593c, image: sjb/26/260593c.png}
+  - {type: 'kr:newline', offset: 550, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl45}
+  - {type: line-break, offset: 550, content: '', id: KR5e0065_HFL_093-003a02}
+  - {type: indent, offset: 550, content: 　, id: KR5e0065_krp_093-bkkind79}
+  - {type: 'kr:newline', offset: 559, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl46}
+  - {type: line-break, offset: 559, content: '', id: KR5e0065_HFL_093-003a03}
+  - {type: indent, offset: 559, content: 　, id: KR5e0065_krp_093-bkkind80}
+  - {type: indent, offset: 561, content: 　, id: KR5e0065_krp_093-bkkind81}
+  - {type: 'kr:newline', offset: 573, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl47}
+  - {type: line-break, offset: 573, content: '', id: KR5e0065_HFL_093-003a04}
+  - {type: indent, offset: 573, content: 　, id: KR5e0065_krp_093-bkkind82}
+  - {type: indent, offset: 575, content: 　, id: KR5e0065_krp_093-bkkind83}
+  - {type: 'kr:newline', offset: 588, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl48}
+  - {type: line-break, offset: 588, content: '', id: KR5e0065_HFL_093-003a05}
+  - {type: indent, offset: 588, content: 　, id: KR5e0065_krp_093-bkkind84}
+  - {type: punctuation, offset: 591, content: (, id: KR5e0065_krp_093-bkkpn37}
+  - {type: variant, offset: 591, length: 25, content: 又云膈輸主嗜卧怠惰不欲動摇身當濕不能食列缺主寒熱掌, CK-KZ: 貫臍}
+  - {type: variant, offset: 591, length: 25, content: 又云膈輸主嗜卧怠惰不欲動摇身當濕不能食列缺主寒熱掌, CK-KZ-jye: 貫臍}
+  - {type: punctuation, offset: 601, content: /, id: KR5e0065_krp_093-bkkpn38}
+  - {type: substitution, offset: 603, original: 摇, replacement: 搖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3701}}
+  - {type: punctuation, offset: 610, content: ), id: KR5e0065_krp_093-bkkpn39}
+  - {type: 'kr:newline', offset: 610, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl49}
+  - {type: line-break, offset: 610, content: '', id: KR5e0065_HFL_093-003a06}
+  - {type: indent, offset: 610, content: 　, id: KR5e0065_krp_093-bkkind85}
+  - {type: 'kr:newline', offset: 618, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl50}
+  - {type: line-break, offset: 618, content: '', id: KR5e0065_HFL_093-003a07}
+  - {type: indent, offset: 618, content: 　, id: KR5e0065_krp_093-bkkind86}
+  - {type: variant, offset: 618, length: 8, content: 神道關元主身熱頭, CK-KZ: 腰背}
+  - {type: variant, offset: 618, length: 8, content: 神道關元主身熱頭, CK-KZ-jye: 腰背}
+  - {type: indent, offset: 620, content: 　, id: KR5e0065_krp_093-bkkind87}
+  - {type: variant, offset: 627, length: 1812, content: 進退往來曲泉主身熱頭痛汗不出三膲輸主頭痛食不下魚際主頭痛不甚汗出天井主振寒頸項痛腎輸主頭身熱赤振慄腰中四肢淫濼欲嘔肩井關衝主寒熱悽索氣上不得卧尺澤主氣隔喜嘔鼓頷不得汗煩心身痛肩貞主寒熱項歷適甲乙云耳鳴無聞引缺盆肩中熱痛麻小不舉委中主熱病俠脊痛衝陽主振寒而欠大都主熱病汗出且厥足清外臺云汗不出厥手足清太白主熱病先頭重顔痛煩悶心身熱熱爭則腰痛不可以俛仰又熱病滿悶不得卧身重骨痛不相知支正少海主熱病先腰脛酸喜渴數飲食身熱項痛而强振寒寒熱甲乙云主振寒寒熱頸項腫實則肘攣頭眩痛虚則生疣小者痂疥後谿主身熱惡寒光眀主腹足清寒熱汗不出復留主寒熱無所安汗出不止風逆四肢腫凡熱病煩心足寒清多汗先取然谷後取大谿大指間動脉皆先補之熱病先腰脛酸喜渴數飲身清清則項痛而寒且酸足熱不欲言頭痛顛顛然先取涌泉及太陽井滎熱中少氣厥寒灸之熱去灸涌泉三壯煩心不嗜食灸涌泉熱去四逆喘氣偏風身汗出而清皆取俠谿凡熱病刺陷谷足先寒寒上至膝乃出針身痺洗淅振寒季脇支滿痛凡温病身熱五日已上汗不出刺大泉留針一時取針若未滿五日者禁不可刺凡好太息不嗜食多寒熱汗出病至則喜嘔嘔已乃衰即取公孫及井輸實則腸中切痛厥頭面腫起煩心狂多飲不嗜卧虛則鼓脹腹中氣大滿熱痛不嗜食霍亂公孫主之黄疸然谷主黄疸一足寒一足熱喜渴甲乙云舌縱煩滿章門主傷飽身黄太衝主黄疸熱中喜渴中封五里主身黄時有微熱甲乙云不嗜食膝内廉内踝前痛少氣身體重脊中主黄疸腹滿不能食中管大陵主目黄振寒勞宫主黄疸目黄太谿主黄疸甲乙云消癉善喘氣走喉咽而不能言手足清大便難嗌中腫痛唾血口中熱唾如膠脾輸胃管主黄疸又云脾輸主黄疸喜欠不下食脇下滿欲吐身重不欲動霍亂巨闕關衝支溝公孫陰陵泉主霍亂期門主霍亂泄注魚際主胃逆霍亂太陰大都金門僕參主厥逆霍亂太白主霍亂逆氣解谿主膝重脚轉筋濕痺三里主霍亂遺屎失氣承筋主瘈瘲脚酸甲乙云霍亂脛不仁大泉主眼青轉筋乍寒乍熱缺盆中相引痛金門僕參承山承筋主轉筋霍亂丘墟主脚急腫痛戰掉不能久立附筋足攣竅陰主四肢轉筋委中委陽主筋急身熱人迎主凡霍亂頭痛胷滿呼吸喘鳴窮窘不得息凡霍亂泄出不自知先取太谿後取太倉之原瘧病列缺後谿少澤前谷主瘧寒熱又云列缺主瘧甚熱陽谷主瘧脇痛不得息太鍾主多寒少熱太谿主熱多寒少甲乙云瘧悶嘔甚熱多寒少欲閉户而處寒厥足熱丘墟主瘧振寒甲乙云腋下腫中封主色蒼蒼然太息振寒崑崙主瘧多汗甲乙云腰痛不能俯仰目如脫項如拔臨泣主瘧日西發然谷主温瘧汗出天府主瘧病天樞主瘧振寒熱盛狂言少海主瘧背振寒甲乙云項痛引肘掖腰痛引小腹中四肢不舉少商主振慄鼓頷陽谿主瘧甚苦寒咳嘔沫商丘神庭上星百會完骨風池神道掖門前谷光明至陰大杼主痎瘧熱又云商丘主寒瘧腹中痛陰都少海商陽三間中渚主身熱瘧病太泉太谿經渠主瘧欬逆心悶不得卧寒熱大陵腕骨陽谷少衝主瘧乍寒乍熱合谷陽池俠谿京骨主瘧寒熱偏歷主風瘧汗不出譩譆支正少海主風瘧天井主瘧食時發心痛悲傷不樂三里陷谷俠谿飛揚主痎瘧少氣又云俠谿主瘧足痛飛揚主狂瘧頭眩痛痓反折温留主瘧面赤腫少澤復留崑崙主瘧寒汗不出厲兌内庭主瘧不嗜食惡寒衝陽束骨主瘧從脚胻起又云衝陽主瘧先寒洗淅甚久而熱熱去汗出癭瘤第六癭瘤天府臑會氣舍主癭瘤氣咽腫甲乙天府作天窻腦户通天消濼天突主頸有大氣通天主癭灸五十壯胷堂羊屎灸一百壯痔瘻飛揚主痔篡傷痛絶骨主瘻馬刀掖腫天突章門天池支溝主漏又云支溝章門主馬刀腫瘻商丘復留主痔血泄後重又云商丘主痔骨蝕喜魘夢大迎五里臂臑主寒熱頸瘰癧天突天窻主漏頸痛勞宫主熱痔會陰主痔與陰相通者死俠谿陽輔大衝主掖下腫馬刀瘻承筋承扶委中陽谷主痔痛腋下腫竅陰主癰疽頭痛如錐刺不可以動動則煩心大陵支溝陽谷後谿主痂疥㿗疝曲泉主㿗疝陰跳痛引臍中不尿陰痿一云痛引莖中不得尿中都主㿗疝崩中中管主衝疝冐死不知人合陽中郄主㿗疝崩中腹上下痛腸澼陰暴敗痛照海主四肢淫濼身悶陰暴起疝太谿主胞中有大疝瘕積聚與陰相引商丘主陰股内痛氣癰狐疝走上下引小腹痛不可以俯仰關元主㿗疝又云主暴疝痛巨闕主狐疝肩井傍肩解與臂相接處主偏㿗臍中石門天樞氣海主小腹疝氣遊行五藏臍衝胷不得息甲乙云臍疝臍痛衝胷不得息灸臍中臍疝繞臍痛石門主之臍疝繞臍痛時止天樞主之四滿主臍下疝積甲乙云胞中有血大敦主卒疝暴痛陰跳上入腹寒疝陰挺出偏大腫臍腹中悒悒不樂小便難而痛灸刺之立已左取右右取左甲乙云照海注之大陰郄衝門主疝痔陰疝天樞主氣疝嘔大巨主㿗疝偏枯交信主氣癃㿗疝陰急股樞膊内廉痛中封主㿗疝癃暴痛痿厥身體不仁氣衝主㿗陰腫痛陰痿莖中痛兩丸騫痛不可仰卧少府主陰痛實時挺長寒熱陰暴痛遺尿偏虛則暴癢氣逆卒疝, CK-KZ: ''}
+  - {type: variant, offset: 627, length: 1812, content: 進退往來曲泉主身熱頭痛汗不出三膲輸主頭痛食不下魚際主頭痛不甚汗出天井主振寒頸項痛腎輸主頭身熱赤振慄腰中四肢淫濼欲嘔肩井關衝主寒熱悽索氣上不得卧尺澤主氣隔喜嘔鼓頷不得汗煩心身痛肩貞主寒熱項歷適甲乙云耳鳴無聞引缺盆肩中熱痛麻小不舉委中主熱病俠脊痛衝陽主振寒而欠大都主熱病汗出且厥足清外臺云汗不出厥手足清太白主熱病先頭重顔痛煩悶心身熱熱爭則腰痛不可以俛仰又熱病滿悶不得卧身重骨痛不相知支正少海主熱病先腰脛酸喜渴數飲食身熱項痛而强振寒寒熱甲乙云主振寒寒熱頸項腫實則肘攣頭眩痛虚則生疣小者痂疥後谿主身熱惡寒光眀主腹足清寒熱汗不出復留主寒熱無所安汗出不止風逆四肢腫凡熱病煩心足寒清多汗先取然谷後取大谿大指間動脉皆先補之熱病先腰脛酸喜渴數飲身清清則項痛而寒且酸足熱不欲言頭痛顛顛然先取涌泉及太陽井滎熱中少氣厥寒灸之熱去灸涌泉三壯煩心不嗜食灸涌泉熱去四逆喘氣偏風身汗出而清皆取俠谿凡熱病刺陷谷足先寒寒上至膝乃出針身痺洗淅振寒季脇支滿痛凡温病身熱五日已上汗不出刺大泉留針一時取針若未滿五日者禁不可刺凡好太息不嗜食多寒熱汗出病至則喜嘔嘔已乃衰即取公孫及井輸實則腸中切痛厥頭面腫起煩心狂多飲不嗜卧虛則鼓脹腹中氣大滿熱痛不嗜食霍亂公孫主之黄疸然谷主黄疸一足寒一足熱喜渴甲乙云舌縱煩滿章門主傷飽身黄太衝主黄疸熱中喜渴中封五里主身黄時有微熱甲乙云不嗜食膝内廉内踝前痛少氣身體重脊中主黄疸腹滿不能食中管大陵主目黄振寒勞宫主黄疸目黄太谿主黄疸甲乙云消癉善喘氣走喉咽而不能言手足清大便難嗌中腫痛唾血口中熱唾如膠脾輸胃管主黄疸又云脾輸主黄疸喜欠不下食脇下滿欲吐身重不欲動霍亂巨闕關衝支溝公孫陰陵泉主霍亂期門主霍亂泄注魚際主胃逆霍亂太陰大都金門僕參主厥逆霍亂太白主霍亂逆氣解谿主膝重脚轉筋濕痺三里主霍亂遺屎失氣承筋主瘈瘲脚酸甲乙云霍亂脛不仁大泉主眼青轉筋乍寒乍熱缺盆中相引痛金門僕參承山承筋主轉筋霍亂丘墟主脚急腫痛戰掉不能久立附筋足攣竅陰主四肢轉筋委中委陽主筋急身熱人迎主凡霍亂頭痛胷滿呼吸喘鳴窮窘不得息凡霍亂泄出不自知先取太谿後取太倉之原瘧病列缺後谿少澤前谷主瘧寒熱又云列缺主瘧甚熱陽谷主瘧脇痛不得息太鍾主多寒少熱太谿主熱多寒少甲乙云瘧悶嘔甚熱多寒少欲閉户而處寒厥足熱丘墟主瘧振寒甲乙云腋下腫中封主色蒼蒼然太息振寒崑崙主瘧多汗甲乙云腰痛不能俯仰目如脫項如拔臨泣主瘧日西發然谷主温瘧汗出天府主瘧病天樞主瘧振寒熱盛狂言少海主瘧背振寒甲乙云項痛引肘掖腰痛引小腹中四肢不舉少商主振慄鼓頷陽谿主瘧甚苦寒咳嘔沫商丘神庭上星百會完骨風池神道掖門前谷光明至陰大杼主痎瘧熱又云商丘主寒瘧腹中痛陰都少海商陽三間中渚主身熱瘧病太泉太谿經渠主瘧欬逆心悶不得卧寒熱大陵腕骨陽谷少衝主瘧乍寒乍熱合谷陽池俠谿京骨主瘧寒熱偏歷主風瘧汗不出譩譆支正少海主風瘧天井主瘧食時發心痛悲傷不樂三里陷谷俠谿飛揚主痎瘧少氣又云俠谿主瘧足痛飛揚主狂瘧頭眩痛痓反折温留主瘧面赤腫少澤復留崑崙主瘧寒汗不出厲兌内庭主瘧不嗜食惡寒衝陽束骨主瘧從脚胻起又云衝陽主瘧先寒洗淅甚久而熱熱去汗出癭瘤第六癭瘤天府臑會氣舍主癭瘤氣咽腫甲乙天府作天窻腦户通天消濼天突主頸有大氣通天主癭灸五十壯胷堂羊屎灸一百壯痔瘻飛揚主痔篡傷痛絶骨主瘻馬刀掖腫天突章門天池支溝主漏又云支溝章門主馬刀腫瘻商丘復留主痔血泄後重又云商丘主痔骨蝕喜魘夢大迎五里臂臑主寒熱頸瘰癧天突天窻主漏頸痛勞宫主熱痔會陰主痔與陰相通者死俠谿陽輔大衝主掖下腫馬刀瘻承筋承扶委中陽谷主痔痛腋下腫竅陰主癰疽頭痛如錐刺不可以動動則煩心大陵支溝陽谷後谿主痂疥㿗疝曲泉主㿗疝陰跳痛引臍中不尿陰痿一云痛引莖中不得尿中都主㿗疝崩中中管主衝疝冐死不知人合陽中郄主㿗疝崩中腹上下痛腸澼陰暴敗痛照海主四肢淫濼身悶陰暴起疝太谿主胞中有大疝瘕積聚與陰相引商丘主陰股内痛氣癰狐疝走上下引小腹痛不可以俯仰關元主㿗疝又云主暴疝痛巨闕主狐疝肩井傍肩解與臂相接處主偏㿗臍中石門天樞氣海主小腹疝氣遊行五藏臍衝胷不得息甲乙云臍疝臍痛衝胷不得息灸臍中臍疝繞臍痛石門主之臍疝繞臍痛時止天樞主之四滿主臍下疝積甲乙云胞中有血大敦主卒疝暴痛陰跳上入腹寒疝陰挺出偏大腫臍腹中悒悒不樂小便難而痛灸刺之立已左取右右取左甲乙云照海注之大陰郄衝門主疝痔陰疝天樞主氣疝嘔大巨主㿗疝偏枯交信主氣癃㿗疝陰急股樞膊内廉痛中封主㿗疝癃暴痛痿厥身體不仁氣衝主㿗陰腫痛陰痿莖中痛兩丸騫痛不可仰卧少府主陰痛實時挺長寒熱陰暴痛遺尿偏虛則暴癢氣逆卒疝, CK-KZ-jye: ''}
+  - {type: 'kr:newline', offset: 631, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl51}
+  - {type: line-break, offset: 631, content: '', id: KR5e0065_HFL_093-003a08}
+  - {type: indent, offset: 631, content: 　, id: KR5e0065_krp_093-bkkind88}
+  - {type: 'kr:newline', offset: 641, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl52}
+  - {type: line-break, offset: 641, content: '', id: KR5e0065_HFL_093-003a09}
+  - {type: indent, offset: 641, content: 　, id: KR5e0065_krp_093-bkkind89}
+  - {type: 'kr:newline', offset: 650, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl53}
+  - {type: line-break, offset: 650, content: '', id: KR5e0065_HFL_093-003a10}
+  - {type: indent, offset: 650, content: 　, id: KR5e0065_krp_093-bkkind90}
+  - {type: 'kr:newline', offset: 659, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl54}
+  - {type: page-break, offset: 659, content: '', id: KR5e0065_HFL_093-003b, image: hfl/0820/0820-131.png}
+  - {type: 'kr:newline', offset: 659, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl55}
+  - {type: line-break, offset: 659, content: '', id: KR5e0065_HFL_093-003b01}
+  - {type: indent, offset: 659, content: 　, id: KR5e0065_krp_093-bkkind91}
+  - {type: 'kr:newline', offset: 667, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl56}
+  - {type: line-break, offset: 667, content: '', id: KR5e0065_HFL_093-003b02}
+  - {type: indent, offset: 667, content: 　, id: KR5e0065_krp_093-bkkind92}
+  - {type: substitution, offset: 675, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
+  - {type: 'kr:newline', offset: 683, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl57}
+  - {type: line-break, offset: 683, content: '', id: KR5e0065_HFL_093-003b03}
+  - {type: indent, offset: 683, content: 　, id: KR5e0065_krp_093-bkkind93}
+  - {type: indent, offset: 684, content: 　　　　　　, id: KR5e0065_krp_093-bkkind94}
+  - {type: indent, offset: 686, content: 　, id: KR5e0065_krp_093-bkkind95}
+  - {type: 'kr:newline', offset: 692, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl58}
+  - {type: line-break, offset: 692, content: '', id: KR5e0065_HFL_093-003b04}
+  - {type: indent, offset: 692, content: 　, id: KR5e0065_krp_093-bkkind96}
+  - {type: indent, offset: 698, content: 　, id: KR5e0065_krp_093-bkkind97}
+  - {type: 'kr:newline', offset: 707, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl59}
+  - {type: line-break, offset: 707, content: '', id: KR5e0065_HFL_093-003b05}
+  - {type: indent, offset: 707, content: 　, id: KR5e0065_krp_093-bkkind98}
+  - {type: 'kr:newline', offset: 714, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl60}
+  - {type: line-break, offset: 714, content: '', id: KR5e0065_HFL_093-003b06}
+  - {type: indent, offset: 714, content: 　, id: KR5e0065_krp_093-bkkind99}
+  - {type: punctuation, offset: 722, content: (, id: KR5e0065_krp_093-bkkpn40}
+  - {type: punctuation, offset: 730, content: /, id: KR5e0065_krp_093-bkkpn41}
+  - {type: punctuation, offset: 738, content: ), id: KR5e0065_krp_093-bkkpn42}
+  - {type: 'kr:newline', offset: 738, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl61}
+  - {type: line-break, offset: 738, content: '', id: KR5e0065_HFL_093-003b07}
+  - {type: indent, offset: 738, content: 　, id: KR5e0065_krp_093-bkkind100}
+  - {type: punctuation, offset: 738, content: (, id: KR5e0065_krp_093-bkkpn43}
+  - {type: punctuation, offset: 739, content: /, id: KR5e0065_krp_093-bkkpn44}
+  - {type: punctuation, offset: 740, content: ), id: KR5e0065_krp_093-bkkpn45}
+  - {type: indent, offset: 740, content: 　　　　　, id: KR5e0065_krp_093-bkkind101}
+  - {type: 'kr:newline', offset: 748, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl62}
+  - {type: line-break, offset: 748, content: '', id: KR5e0065_HFL_093-003b08}
+  - {type: indent, offset: 748, content: 　, id: KR5e0065_krp_093-bkkind102}
+  - {type: substitution, offset: 754, original: 欠, replacement: 缺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4372}}
+  - {type: 'kr:newline', offset: 755, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl63}
+  - {type: line-break, offset: 755, content: '', id: KR5e0065_HFL_093-003b09}
+  - {type: indent, offset: 755, content: 　, id: KR5e0065_krp_093-bkkind103}
+  - {type: punctuation, offset: 766, content: (, id: KR5e0065_krp_093-bkkpn46}
+  - {type: punctuation, offset: 771, content: /, id: KR5e0065_krp_093-bkkpn47}
+  - {type: punctuation, offset: 776, content: ), id: KR5e0065_krp_093-bkkpn48}
+  - {type: 'kr:newline', offset: 776, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl64}
+  - {type: line-break, offset: 776, content: '', id: KR5e0065_HFL_093-003b10}
+  - {type: indent, offset: 776, content: 　, id: KR5e0065_krp_093-bkkind104}
+  - {type: 'kr:newline', offset: 792, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl65}
+  - {type: page-break, offset: 792, content: '', id: KR5e0065_HFL_093-004a, image: hfl/0820/0820-132.png}
+  - {type: 'kr:newline', offset: 792, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl66}
+  - {type: line-break, offset: 792, content: '', id: KR5e0065_HFL_093-004a01}
+  - {type: indent, offset: 792, content: 　, id: KR5e0065_krp_093-bkkind105}
+  - {type: page-break, offset: 792, content: '', id: KR5e0065_SJB_095-260594a, image: sjb/26/260594a.png}
+  - {type: substitution, offset: 799, original: 俛, replacement: 俯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0948}}
+  - {type: 'kr:newline', offset: 808, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl67}
+  - {type: line-break, offset: 808, content: '', id: KR5e0065_HFL_093-004a02}
+  - {type: indent, offset: 808, content: 　, id: KR5e0065_krp_093-bkkind106}
+  - {type: 'kr:newline', offset: 816, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl68}
+  - {type: line-break, offset: 816, content: '', id: KR5e0065_HFL_093-004a03}
+  - {type: indent, offset: 816, content: 　, id: KR5e0065_krp_093-bkkind107}
+  - {type: 'kr:newline', offset: 831, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl69}
+  - {type: line-break, offset: 831, content: '', id: KR5e0065_HFL_093-004a04}
+  - {type: indent, offset: 831, content: 　, id: KR5e0065_krp_093-bkkind108}
+  - {type: punctuation, offset: 842, content: (, id: KR5e0065_krp_093-bkkpn49}
+  - {type: punctuation, offset: 847, content: /, id: KR5e0065_krp_093-bkkpn50}
+  - {type: punctuation, offset: 852, content: ), id: KR5e0065_krp_093-bkkpn51}
+  - {type: 'kr:newline', offset: 852, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl70}
+  - {type: line-break, offset: 852, content: '', id: KR5e0065_HFL_093-004a05}
+  - {type: indent, offset: 852, content: 　, id: KR5e0065_krp_093-bkkind109}
+  - {type: punctuation, offset: 852, content: (, id: KR5e0065_krp_093-bkkpn52}
+  - {type: punctuation, offset: 860, content: /, id: KR5e0065_krp_093-bkkpn53}
+  - {type: substitution, offset: 860, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4533}}
+  - {type: punctuation, offset: 868, content: ), id: KR5e0065_krp_093-bkkpn54}
+  - {type: 'kr:newline', offset: 868, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl71}
+  - {type: line-break, offset: 868, content: '', id: KR5e0065_HFL_093-004a06}
+  - {type: indent, offset: 868, content: 　, id: KR5e0065_krp_093-bkkind110}
+  - {type: substitution, offset: 869, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 875, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl72}
+  - {type: line-break, offset: 875, content: '', id: KR5e0065_HFL_093-004a07}
+  - {type: indent, offset: 875, content: 　, id: KR5e0065_krp_093-bkkind111}
+  - {type: 'kr:newline', offset: 886, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl73}
+  - {type: line-break, offset: 886, content: '', id: KR5e0065_HFL_093-004a08}
+  - {type: indent, offset: 886, content: 　, id: KR5e0065_krp_093-bkkind112}
+  - {type: 'kr:newline', offset: 902, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl74}
+  - {type: line-break, offset: 902, content: '', id: KR5e0065_HFL_093-004a09}
+  - {type: indent, offset: 902, content: 　, id: KR5e0065_krp_093-bkkind113}
+  - {type: 'kr:newline', offset: 903, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl75}
+  - {type: line-break, offset: 903, content: '', id: KR5e0065_HFL_093-004a10}
+  - {type: indent, offset: 903, content: 　, id: KR5e0065_krp_093-bkkind114}
+  - {type: 'kr:newline', offset: 919, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl76}
+  - {type: page-break, offset: 919, content: '', id: KR5e0065_HFL_093-004b, image: hfl/0820/0820-133.png}
+  - {type: 'kr:newline', offset: 919, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl77}
+  - {type: line-break, offset: 919, content: '', id: KR5e0065_HFL_093-004b01}
+  - {type: indent, offset: 919, content: 　, id: KR5e0065_krp_093-bkkind115}
+  - {type: substitution, offset: 920, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 930, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl78}
+  - {type: line-break, offset: 930, content: '', id: KR5e0065_HFL_093-004b02}
+  - {type: indent, offset: 930, content: 　, id: KR5e0065_krp_093-bkkind116}
+  - {type: 'kr:newline', offset: 946, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl79}
+  - {type: line-break, offset: 946, content: '', id: KR5e0065_HFL_093-004b03}
+  - {type: indent, offset: 946, content: 　, id: KR5e0065_krp_093-bkkind117}
+  - {type: 'kr:newline', offset: 962, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl80}
+  - {type: line-break, offset: 962, content: '', id: KR5e0065_HFL_093-004b04}
+  - {type: indent, offset: 962, content: 　, id: KR5e0065_krp_093-bkkind118}
+  - {type: 'kr:newline', offset: 978, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl81}
+  - {type: line-break, offset: 978, content: '', id: KR5e0065_HFL_093-004b05}
+  - {type: indent, offset: 978, content: 　, id: KR5e0065_krp_093-bkkind119}
+  - {type: 'kr:newline', offset: 994, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl82}
+  - {type: line-break, offset: 994, content: '', id: KR5e0065_HFL_093-004b06}
+  - {type: indent, offset: 994, content: 　, id: KR5e0065_krp_093-bkkind120}
+  - {type: substitution, offset: 1008, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 1009, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl83}
+  - {type: line-break, offset: 1009, content: '', id: KR5e0065_HFL_093-004b07}
+  - {type: indent, offset: 1009, content: 　, id: KR5e0065_krp_093-bkkind121}
+  - {type: 'kr:newline', offset: 1025, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl84}
+  - {type: line-break, offset: 1025, content: '', id: KR5e0065_HFL_093-004b08}
+  - {type: indent, offset: 1025, content: 　, id: KR5e0065_krp_093-bkkind122}
+  - {type: substitution, offset: 1032, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: 'kr:newline', offset: 1036, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl85}
+  - {type: line-break, offset: 1036, content: '', id: KR5e0065_HFL_093-004b09}
+  - {type: indent, offset: 1036, content: 　, id: KR5e0065_krp_093-bkkind123}
+  - {type: substitution, offset: 1037, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: 'kr:newline', offset: 1052, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl86}
+  - {type: line-break, offset: 1052, content: '', id: KR5e0065_HFL_093-004b10}
+  - {type: indent, offset: 1052, content: 　, id: KR5e0065_krp_093-bkkind124}
+  - {type: 'kr:newline', offset: 1067, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl87}
+  - {type: page-break, offset: 1067, content: '', id: KR5e0065_HFL_093-005a, image: hfl/0820/0820-134.png}
+  - {type: 'kr:newline', offset: 1067, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl88}
+  - {type: line-break, offset: 1067, content: '', id: KR5e0065_HFL_093-005a01}
+  - {type: indent, offset: 1067, content: 　, id: KR5e0065_krp_093-bkkind125}
+  - {type: page-break, offset: 1067, content: '', id: KR5e0065_SJB_095-260594b, image: sjb/26/260594b.png}
+  - {type: 'kr:newline', offset: 1083, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl89}
+  - {type: line-break, offset: 1083, content: '', id: KR5e0065_HFL_093-005a02}
+  - {type: indent, offset: 1083, content: 　, id: KR5e0065_krp_093-bkkind126}
+  - {type: 'kr:newline', offset: 1099, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl90}
+  - {type: line-break, offset: 1099, content: '', id: KR5e0065_HFL_093-005a03}
+  - {type: indent, offset: 1099, content: 　, id: KR5e0065_krp_093-bkkind127}
+  - {type: 'kr:newline', offset: 1115, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl91}
+  - {type: line-break, offset: 1115, content: '', id: KR5e0065_HFL_093-005a04}
+  - {type: indent, offset: 1115, content: 　, id: KR5e0065_krp_093-bkkind128}
+  - {type: 'kr:newline', offset: 1131, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl92}
+  - {type: line-break, offset: 1131, content: '', id: KR5e0065_HFL_093-005a05}
+  - {type: indent, offset: 1131, content: 　, id: KR5e0065_krp_093-bkkind129}
+  - {type: 'kr:newline', offset: 1134, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl93}
+  - {type: line-break, offset: 1134, content: '', id: KR5e0065_HFL_093-005a06}
+  - {type: substitution, offset: 1134, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1136, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl94}
+  - {type: line-break, offset: 1136, content: '', id: KR5e0065_HFL_093-005a07}
+  - {type: indent, offset: 1136, content: 　, id: KR5e0065_krp_093-bkkind130}
+  - {type: substitution, offset: 1139, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: punctuation, offset: 1149, content: (, id: KR5e0065_krp_093-bkkpn55}
+  - {type: punctuation, offset: 1153, content: /, id: KR5e0065_krp_093-bkkpn56}
+  - {type: punctuation, offset: 1156, content: ), id: KR5e0065_krp_093-bkkpn57}
+  - {type: 'kr:newline', offset: 1156, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl95}
+  - {type: line-break, offset: 1156, content: '', id: KR5e0065_HFL_093-005a08}
+  - {type: indent, offset: 1156, content: 　, id: KR5e0065_krp_093-bkkind131}
+  - {type: substitution, offset: 1162, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1163, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl96}
+  - {type: line-break, offset: 1163, content: '', id: KR5e0065_HFL_093-005a09}
+  - {type: indent, offset: 1163, content: 　, id: KR5e0065_krp_093-bkkind132}
+  - {type: substitution, offset: 1166, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1172, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl97}
+  - {type: line-break, offset: 1172, content: '', id: KR5e0065_HFL_093-005a10}
+  - {type: indent, offset: 1172, content: 　, id: KR5e0065_krp_093-bkkind133}
+  - {type: indent, offset: 1174, content: 　, id: KR5e0065_krp_093-bkkind134}
+  - {type: substitution, offset: 1178, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: punctuation, offset: 1183, content: (, id: KR5e0065_krp_093-bkkpn58}
+  - {type: punctuation, offset: 1187, content: /, id: KR5e0065_krp_093-bkkpn59}
+  - {type: substitution, offset: 1190, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: punctuation, offset: 1191, content: ), id: KR5e0065_krp_093-bkkpn60}
+  - {type: 'kr:newline', offset: 1191, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl98}
+  - {type: page-break, offset: 1191, content: '', id: KR5e0065_HFL_093-005b, image: hfl/0820/0820-135.png}
+  - {type: 'kr:newline', offset: 1191, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl99}
+  - {type: line-break, offset: 1191, content: '', id: KR5e0065_HFL_093-005b01}
+  - {type: indent, offset: 1191, content: 　, id: KR5e0065_krp_093-bkkind135}
+  - {type: punctuation, offset: 1191, content: (, id: KR5e0065_krp_093-bkkpn61}
+  - {type: substitution, offset: 1192, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: punctuation, offset: 1196, content: /, id: KR5e0065_krp_093-bkkpn62}
+  - {type: punctuation, offset: 1201, content: ), id: KR5e0065_krp_093-bkkpn63}
+  - {type: indent, offset: 1201, content: 　, id: KR5e0065_krp_093-bkkind136}
+  - {type: substitution, offset: 1204, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1210, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl100}
+  - {type: line-break, offset: 1210, content: '', id: KR5e0065_HFL_093-005b02}
+  - {type: indent, offset: 1210, content: 　, id: KR5e0065_krp_093-bkkind137}
+  - {type: indent, offset: 1211, content: 　　　, id: KR5e0065_krp_093-bkkind138}
+  - {type: indent, offset: 1213, content: 　, id: KR5e0065_krp_093-bkkind139}
+  - {type: substitution, offset: 1217, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1219, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl101}
+  - {type: line-break, offset: 1219, content: '', id: KR5e0065_HFL_093-005b03}
+  - {type: indent, offset: 1219, content: 　, id: KR5e0065_krp_093-bkkind140}
+  - {type: indent, offset: 1220, content: 　　　　　　, id: KR5e0065_krp_093-bkkind141}
+  - {type: substitution, offset: 1223, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: substitution, offset: 1226, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 1227, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl102}
+  - {type: line-break, offset: 1227, content: '', id: KR5e0065_HFL_093-005b04}
+  - {type: indent, offset: 1227, content: 　, id: KR5e0065_krp_093-bkkind142}
+  - {type: substitution, offset: 1228, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: substitution, offset: 1230, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: punctuation, offset: 1232, content: (, id: KR5e0065_krp_093-bkkpn64}
+  - {type: substitution, offset: 1236, original: 癉, replacement: 疸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4160}}
+  - {type: punctuation, offset: 1243, content: /, id: KR5e0065_krp_093-bkkpn65}
+  - {type: punctuation, offset: 1254, content: ), id: KR5e0065_krp_093-bkkpn66}
+  - {type: 'kr:newline', offset: 1254, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl103}
+  - {type: line-break, offset: 1254, content: '', id: KR5e0065_HFL_093-005b05}
+  - {type: indent, offset: 1254, content: 　, id: KR5e0065_krp_093-bkkind143}
+  - {type: punctuation, offset: 1254, content: (, id: KR5e0065_krp_093-bkkpn67}
+  - {type: punctuation, offset: 1260, content: /, id: KR5e0065_krp_093-bkkpn68}
+  - {type: punctuation, offset: 1265, content: ), id: KR5e0065_krp_093-bkkpn69}
+  - {type: indent, offset: 1265, content: 　, id: KR5e0065_krp_093-bkkind144}
+  - {type: indent, offset: 1267, content: 　, id: KR5e0065_krp_093-bkkind145}
+  - {type: substitution, offset: 1270, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: punctuation, offset: 1272, content: (, id: KR5e0065_krp_093-bkkpn70}
+  - {type: punctuation, offset: 1273, content: /, id: KR5e0065_krp_093-bkkpn71}
+  - {type: punctuation, offset: 1274, content: ), id: KR5e0065_krp_093-bkkpn72}
+  - {type: 'kr:newline', offset: 1274, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl104}
+  - {type: line-break, offset: 1274, content: '', id: KR5e0065_HFL_093-005b06}
+  - {type: indent, offset: 1274, content: 　, id: KR5e0065_krp_093-bkkind146}
+  - {type: punctuation, offset: 1274, content: (, id: KR5e0065_krp_093-bkkpn73}
+  - {type: substitution, offset: 1277, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: substitution, offset: 1280, original: 欠, replacement: 缺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4372}}
+  - {type: punctuation, offset: 1284, content: /, id: KR5e0065_krp_093-bkkpn74}
+  - {type: substitution, offset: 1284, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: punctuation, offset: 1294, content: ), id: KR5e0065_krp_093-bkkpn75}
+  - {type: 'kr:newline', offset: 1294, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl105}
+  - {type: line-break, offset: 1294, content: '', id: KR5e0065_HFL_093-005b07}
+  - {type: 'kr:newline', offset: 1296, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl106}
+  - {type: line-break, offset: 1296, content: '', id: KR5e0065_HFL_093-005b08}
+  - {type: indent, offset: 1296, content: 　, id: KR5e0065_krp_093-bkkind147}
+  - {type: indent, offset: 1298, content: 　, id: KR5e0065_krp_093-bkkind148}
+  - {type: indent, offset: 1300, content: 　, id: KR5e0065_krp_093-bkkind149}
+  - {type: indent, offset: 1302, content: 　, id: KR5e0065_krp_093-bkkind150}
+  - {type: indent, offset: 1304, content: 　, id: KR5e0065_krp_093-bkkind151}
+  - {type: 'kr:newline', offset: 1308, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl107}
+  - {type: line-break, offset: 1308, content: '', id: KR5e0065_HFL_093-005b09}
+  - {type: indent, offset: 1308, content: 　, id: KR5e0065_krp_093-bkkind152}
+  - {type: indent, offset: 1310, content: 　　　　　, id: KR5e0065_krp_093-bkkind153}
+  - {type: 'kr:newline', offset: 1317, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl108}
+  - {type: line-break, offset: 1317, content: '', id: KR5e0065_HFL_093-005b10}
+  - {type: indent, offset: 1317, content: 　, id: KR5e0065_krp_093-bkkind154}
+  - {type: 'kr:newline', offset: 1324, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl109}
+  - {type: page-break, offset: 1324, content: '', id: KR5e0065_HFL_093-006a, image: hfl/0820/0820-136.png}
+  - {type: 'kr:newline', offset: 1324, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl110}
+  - {type: line-break, offset: 1324, content: '', id: KR5e0065_HFL_093-006a01}
+  - {type: indent, offset: 1324, content: 　, id: KR5e0065_krp_093-bkkind155}
+  - {type: page-break, offset: 1324, content: '', id: KR5e0065_SJB_095-260594c, image: sjb/26/260594c.png}
+  - {type: indent, offset: 1326, content: 　, id: KR5e0065_krp_093-bkkind156}
+  - {type: indent, offset: 1328, content: 　, id: KR5e0065_krp_093-bkkind157}
+  - {type: indent, offset: 1330, content: 　, id: KR5e0065_krp_093-bkkind158}
+  - {type: 'kr:newline', offset: 1337, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl111}
+  - {type: line-break, offset: 1337, content: '', id: KR5e0065_HFL_093-006a02}
+  - {type: indent, offset: 1337, content: 　, id: KR5e0065_krp_093-bkkind159}
+  - {type: 'kr:newline', offset: 1344, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl112}
+  - {type: line-break, offset: 1344, content: '', id: KR5e0065_HFL_093-006a03}
+  - {type: indent, offset: 1344, content: 　, id: KR5e0065_krp_093-bkkind160}
+  - {type: substitution, offset: 1345, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: substitution, offset: 1349, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4530}}
+  - {type: 'kr:newline', offset: 1354, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl113}
+  - {type: line-break, offset: 1354, content: '', id: KR5e0065_HFL_093-006a04}
+  - {type: indent, offset: 1354, content: 　, id: KR5e0065_krp_093-bkkind161}
+  - {type: 'kr:newline', offset: 1363, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl114}
+  - {type: line-break, offset: 1363, content: '', id: KR5e0065_HFL_093-006a05}
+  - {type: indent, offset: 1363, content: 　, id: KR5e0065_krp_093-bkkind162}
+  - {type: substitution, offset: 1368, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4530}}
+  - {type: punctuation, offset: 1370, content: (, id: KR5e0065_krp_093-bkkpn76}
+  - {type: punctuation, offset: 1374, content: /, id: KR5e0065_krp_093-bkkpn77}
+  - {type: punctuation, offset: 1378, content: ), id: KR5e0065_krp_093-bkkpn78}
+  - {type: 'kr:newline', offset: 1378, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl115}
+  - {type: line-break, offset: 1378, content: '', id: KR5e0065_HFL_093-006a06}
+  - {type: indent, offset: 1378, content: 　, id: KR5e0065_krp_093-bkkind163}
+  - {type: 'kr:newline', offset: 1394, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl116}
+  - {type: line-break, offset: 1394, content: '', id: KR5e0065_HFL_093-006a07}
+  - {type: indent, offset: 1394, content: 　, id: KR5e0065_krp_093-bkkind164}
+  - {type: indent, offset: 1395, content: 　　　　　　, id: KR5e0065_krp_093-bkkind165}
+  - {type: indent, offset: 1397, content: 　, id: KR5e0065_krp_093-bkkind166}
+  - {type: indent, offset: 1399, content: 　, id: KR5e0065_krp_093-bkkind167}
+  - {type: 'kr:newline', offset: 1401, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl117}
+  - {type: line-break, offset: 1401, content: '', id: KR5e0065_HFL_093-006a08}
+  - {type: indent, offset: 1401, content: 　, id: KR5e0065_krp_093-bkkind168}
+  - {type: 'kr:newline', offset: 1408, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl118}
+  - {type: line-break, offset: 1408, content: '', id: KR5e0065_HFL_093-006a09}
+  - {type: indent, offset: 1408, content: 　, id: KR5e0065_krp_093-bkkind169}
+  - {type: substitution, offset: 1411, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4530}}
+  - {type: 'kr:newline', offset: 1424, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl119}
+  - {type: line-break, offset: 1424, content: '', id: KR5e0065_HFL_093-006a10}
+  - {type: indent, offset: 1424, content: 　, id: KR5e0065_krp_093-bkkind170}
+  - {type: indent, offset: 1425, content: 　　　　　　, id: KR5e0065_krp_093-bkkind171}
+  - {type: 'kr:newline', offset: 1432, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl120}
+  - {type: page-break, offset: 1432, content: '', id: KR5e0065_HFL_093-006b, image: hfl/0820/0820-137.png}
+  - {type: 'kr:newline', offset: 1432, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl121}
+  - {type: line-break, offset: 1432, content: '', id: KR5e0065_HFL_093-006b01}
+  - {type: indent, offset: 1432, content: 　, id: KR5e0065_krp_093-bkkind172}
+  - {type: 'kr:newline', offset: 1441, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl122}
+  - {type: line-break, offset: 1441, content: '', id: KR5e0065_HFL_093-006b02}
+  - {type: indent, offset: 1441, content: 　, id: KR5e0065_krp_093-bkkind173}
+  - {type: substitution, offset: 1449, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 1457, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl123}
+  - {type: line-break, offset: 1457, content: '', id: KR5e0065_HFL_093-006b03}
+  - {type: indent, offset: 1457, content: 　, id: KR5e0065_krp_093-bkkind174}
+  - {type: 'kr:newline', offset: 1460, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl124}
+  - {type: line-break, offset: 1460, content: '', id: KR5e0065_HFL_093-006b04}
+  - {type: indent, offset: 1460, content: 　, id: KR5e0065_krp_093-bkkind175}
+  - {type: substitution, offset: 1471, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 1476, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl125}
+  - {type: line-break, offset: 1476, content: '', id: KR5e0065_HFL_093-006b05}
+  - {type: indent, offset: 1476, content: 　, id: KR5e0065_krp_093-bkkind176}
+  - {type: 'kr:newline', offset: 1478, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl126}
+  - {type: line-break, offset: 1478, content: '', id: KR5e0065_HFL_093-006b06}
+  - {type: 'kr:newline', offset: 1480, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl127}
+  - {type: line-break, offset: 1480, content: '', id: KR5e0065_HFL_093-006b07}
+  - {type: indent, offset: 1480, content: 　, id: KR5e0065_krp_093-bkkind177}
+  - {type: indent, offset: 1482, content: 　, id: KR5e0065_krp_093-bkkind178}
+  - {type: substitution, offset: 1483, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 1484, content: 　, id: KR5e0065_krp_093-bkkind179}
+  - {type: indent, offset: 1486, content: 　, id: KR5e0065_krp_093-bkkind180}
+  - {type: punctuation, offset: 1492, content: (, id: KR5e0065_krp_093-bkkpn79}
+  - {type: punctuation, offset: 1493, content: /, id: KR5e0065_krp_093-bkkpn80}
+  - {type: punctuation, offset: 1494, content: ), id: KR5e0065_krp_093-bkkpn81}
+  - {type: 'kr:newline', offset: 1494, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl128}
+  - {type: line-break, offset: 1494, content: '', id: KR5e0065_HFL_093-006b08}
+  - {type: indent, offset: 1494, content: 　, id: KR5e0065_krp_093-bkkind181}
+  - {type: punctuation, offset: 1494, content: (, id: KR5e0065_krp_093-bkkpn82}
+  - {type: punctuation, offset: 1497, content: /, id: KR5e0065_krp_093-bkkpn83}
+  - {type: punctuation, offset: 1500, content: ), id: KR5e0065_krp_093-bkkpn84}
+  - {type: indent, offset: 1500, content: 　　　, id: KR5e0065_krp_093-bkkind182}
+  - {type: substitution, offset: 1504, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: 'kr:newline', offset: 1509, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl129}
+  - {type: line-break, offset: 1509, content: '', id: KR5e0065_HFL_093-006b09}
+  - {type: indent, offset: 1509, content: 　, id: KR5e0065_krp_093-bkkind183}
+  - {type: 'kr:newline', offset: 1516, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl130}
+  - {type: line-break, offset: 1516, content: '', id: KR5e0065_HFL_093-006b10}
+  - {type: indent, offset: 1516, content: 　, id: KR5e0065_krp_093-bkkind184}
+  - {type: substitution, offset: 1517, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: punctuation, offset: 1523, content: (, id: KR5e0065_krp_093-bkkpn85}
+  - {type: punctuation, offset: 1533, content: /, id: KR5e0065_krp_093-bkkpn86}
+  - {type: punctuation, offset: 1543, content: ), id: KR5e0065_krp_093-bkkpn87}
+  - {type: 'kr:newline', offset: 1543, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl131}
+  - {type: page-break, offset: 1543, content: '', id: KR5e0065_HFL_093-007a, image: hfl/0820/0820-138.png}
+  - {type: 'kr:newline', offset: 1543, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl132}
+  - {type: line-break, offset: 1543, content: '', id: KR5e0065_HFL_093-007a01}
+  - {type: indent, offset: 1543, content: 　, id: KR5e0065_krp_093-bkkind185}
+  - {type: page-break, offset: 1543, content: '', id: KR5e0065_SJB_095-260595a, image: sjb/26/260595a.png}
+  - {type: punctuation, offset: 1549, content: (, id: KR5e0065_krp_093-bkkpn88}
+  - {type: punctuation, offset: 1552, content: /, id: KR5e0065_krp_093-bkkpn89}
+  - {type: punctuation, offset: 1555, content: ), id: KR5e0065_krp_093-bkkpn90}
+  - {type: 'kr:newline', offset: 1555, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl133}
+  - {type: line-break, offset: 1555, content: '', id: KR5e0065_HFL_093-007a02}
+  - {type: indent, offset: 1555, content: 　, id: KR5e0065_krp_093-bkkind186}
+  - {type: 'kr:newline', offset: 1566, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl134}
+  - {type: line-break, offset: 1566, content: '', id: KR5e0065_HFL_093-007a03}
+  - {type: indent, offset: 1566, content: 　, id: KR5e0065_krp_093-bkkind187}
+  - {type: punctuation, offset: 1572, content: (, id: KR5e0065_krp_093-bkkpn91}
+  - {type: punctuation, offset: 1580, content: /, id: KR5e0065_krp_093-bkkpn92}
+  - {type: punctuation, offset: 1587, content: ), id: KR5e0065_krp_093-bkkpn93}
+  - {type: 'kr:newline', offset: 1587, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl135}
+  - {type: line-break, offset: 1587, content: '', id: KR5e0065_HFL_093-007a04}
+  - {type: indent, offset: 1587, content: 　, id: KR5e0065_krp_093-bkkind188}
+  - {type: 'kr:newline', offset: 1594, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl136}
+  - {type: line-break, offset: 1594, content: '', id: KR5e0065_HFL_093-007a05}
+  - {type: indent, offset: 1594, content: 　, id: KR5e0065_krp_093-bkkind189}
+  - {type: substitution, offset: 1597, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: 'kr:newline', offset: 1601, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl137}
+  - {type: line-break, offset: 1601, content: '', id: KR5e0065_HFL_093-007a06}
+  - {type: indent, offset: 1601, content: 　, id: KR5e0065_krp_093-bkkind190}
+  - {type: indent, offset: 1606, content: 　　, id: KR5e0065_krp_093-bkkind191}
+  - {type: 'kr:newline', offset: 1615, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl138}
+  - {type: line-break, offset: 1615, content: '', id: KR5e0065_HFL_093-007a07}
+  - {type: indent, offset: 1615, content: 　, id: KR5e0065_krp_093-bkkind192}
+  - {type: indent, offset: 1616, content: 　　　　　　, id: KR5e0065_krp_093-bkkind193}
+  - {type: punctuation, offset: 1623, content: (, id: KR5e0065_krp_093-bkkpn94}
+  - {type: punctuation, offset: 1625, content: /, id: KR5e0065_krp_093-bkkpn95}
+  - {type: punctuation, offset: 1627, content: ), id: KR5e0065_krp_093-bkkpn96}
+  - {type: 'kr:newline', offset: 1627, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl139}
+  - {type: line-break, offset: 1627, content: '', id: KR5e0065_HFL_093-007a08}
+  - {type: indent, offset: 1627, content: 　, id: KR5e0065_krp_093-bkkind194}
+  - {type: punctuation, offset: 1627, content: (, id: KR5e0065_krp_093-bkkpn97}
+  - {type: punctuation, offset: 1634, content: /, id: KR5e0065_krp_093-bkkpn98}
+  - {type: punctuation, offset: 1641, content: ), id: KR5e0065_krp_093-bkkpn99}
+  - {type: substitution, offset: 1645, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
+  - {type: 'kr:newline', offset: 1648, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl140}
+  - {type: line-break, offset: 1648, content: '', id: KR5e0065_HFL_093-007a09}
+  - {type: indent, offset: 1648, content: 　, id: KR5e0065_krp_093-bkkind195}
+  - {type: substitution, offset: 1649, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 1658, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl141}
+  - {type: line-break, offset: 1658, content: '', id: KR5e0065_HFL_093-007a10}
+  - {type: indent, offset: 1658, content: 　, id: KR5e0065_krp_093-bkkind196}
+  - {type: indent, offset: 1660, content: 　, id: KR5e0065_krp_093-bkkind197}
+  - {type: indent, offset: 1662, content: 　, id: KR5e0065_krp_093-bkkind198}
+  - {type: indent, offset: 1664, content: 　, id: KR5e0065_krp_093-bkkind199}
+  - {type: indent, offset: 1666, content: 　, id: KR5e0065_krp_093-bkkind200}
+  - {type: 'kr:newline', offset: 1668, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl142}
+  - {type: page-break, offset: 1668, content: '', id: KR5e0065_HFL_093-007b, image: hfl/0820/0820-139.png}
+  - {type: 'kr:newline', offset: 1668, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl143}
+  - {type: line-break, offset: 1668, content: '', id: KR5e0065_HFL_093-007b01}
+  - {type: indent, offset: 1668, content: 　, id: KR5e0065_krp_093-bkkind201}
+  - {type: indent, offset: 1670, content: 　, id: KR5e0065_krp_093-bkkind202}
+  - {type: indent, offset: 1672, content: 　, id: KR5e0065_krp_093-bkkind203}
+  - {type: indent, offset: 1674, content: 　, id: KR5e0065_krp_093-bkkind204}
+  - {type: indent, offset: 1676, content: 　, id: KR5e0065_krp_093-bkkind205}
+  - {type: 'kr:newline', offset: 1678, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl144}
+  - {type: line-break, offset: 1678, content: '', id: KR5e0065_HFL_093-007b02}
+  - {type: indent, offset: 1678, content: 　, id: KR5e0065_krp_093-bkkind206}
+  - {type: indent, offset: 1680, content: 　, id: KR5e0065_krp_093-bkkind207}
+  - {type: punctuation, offset: 1686, content: (, id: KR5e0065_krp_093-bkkpn100}
+  - {type: punctuation, offset: 1691, content: /, id: KR5e0065_krp_093-bkkpn101}
+  - {type: punctuation, offset: 1696, content: ), id: KR5e0065_krp_093-bkkpn102}
+  - {type: 'kr:newline', offset: 1696, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl145}
+  - {type: line-break, offset: 1696, content: '', id: KR5e0065_HFL_093-007b03}
+  - {type: indent, offset: 1696, content: 　, id: KR5e0065_krp_093-bkkind208}
+  - {type: indent, offset: 1698, content: 　, id: KR5e0065_krp_093-bkkind209}
+  - {type: indent, offset: 1700, content: 　, id: KR5e0065_krp_093-bkkind210}
+  - {type: indent, offset: 1702, content: 　, id: KR5e0065_krp_093-bkkind211}
+  - {type: indent, offset: 1704, content: 　, id: KR5e0065_krp_093-bkkind212}
+  - {type: 'kr:newline', offset: 1708, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl146}
+  - {type: line-break, offset: 1708, content: '', id: KR5e0065_HFL_093-007b04}
+  - {type: indent, offset: 1708, content: 　, id: KR5e0065_krp_093-bkkind213}
+  - {type: indent, offset: 1711, content: 　　, id: KR5e0065_krp_093-bkkind214}
+  - {type: indent, offset: 1713, content: 　, id: KR5e0065_krp_093-bkkind215}
+  - {type: substitution, offset: 1714, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 1715, content: 　, id: KR5e0065_krp_093-bkkind216}
+  - {type: 'kr:newline', offset: 1718, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl147}
+  - {type: line-break, offset: 1718, content: '', id: KR5e0065_HFL_093-007b05}
+  - {type: indent, offset: 1718, content: 　, id: KR5e0065_krp_093-bkkind217}
+  - {type: substitution, offset: 1719, original: 欬, replacement: 咳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0731}}
+  - {type: 'kr:newline', offset: 1728, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl148}
+  - {type: line-break, offset: 1728, content: '', id: KR5e0065_HFL_093-007b06}
+  - {type: indent, offset: 1728, content: 　, id: KR5e0065_krp_093-bkkind218}
+  - {type: indent, offset: 1730, content: 　, id: KR5e0065_krp_093-bkkind219}
+  - {type: indent, offset: 1732, content: 　, id: KR5e0065_krp_093-bkkind220}
+  - {type: indent, offset: 1734, content: 　, id: KR5e0065_krp_093-bkkind221}
+  - {type: 'kr:newline', offset: 1741, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl149}
+  - {type: line-break, offset: 1741, content: '', id: KR5e0065_HFL_093-007b07}
+  - {type: indent, offset: 1741, content: 　, id: KR5e0065_krp_093-bkkind222}
+  - {type: indent, offset: 1742, content: 　　　　　, id: KR5e0065_krp_093-bkkind223}
+  - {type: indent, offset: 1744, content: 　, id: KR5e0065_krp_093-bkkind224}
+  - {type: indent, offset: 1746, content: 　, id: KR5e0065_krp_093-bkkind225}
+  - {type: substitution, offset: 1747, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 1748, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl150}
+  - {type: line-break, offset: 1748, content: '', id: KR5e0065_HFL_093-007b08}
+  - {type: indent, offset: 1748, content: 　, id: KR5e0065_krp_093-bkkind226}
+  - {type: 'kr:newline', offset: 1754, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl151}
+  - {type: line-break, offset: 1754, content: '', id: KR5e0065_HFL_093-007b09}
+  - {type: indent, offset: 1754, content: 　, id: KR5e0065_krp_093-bkkind227}
+  - {type: 'kr:newline', offset: 1762, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl152}
+  - {type: line-break, offset: 1762, content: '', id: KR5e0065_HFL_093-007b10}
+  - {type: indent, offset: 1762, content: 　, id: KR5e0065_krp_093-bkkind228}
+  - {type: substitution, offset: 1763, original: 譆, replacement: 嘻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1485}}
+  - {type: indent, offset: 1764, content: 　, id: KR5e0065_krp_093-bkkind229}
+  - {type: indent, offset: 1766, content: 　, id: KR5e0065_krp_093-bkkind230}
+  - {type: 'kr:newline', offset: 1771, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl153}
+  - {type: page-break, offset: 1771, content: '', id: KR5e0065_HFL_093-008a, image: hfl/0820/0820-140.png}
+  - {type: 'kr:newline', offset: 1771, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl154}
+  - {type: line-break, offset: 1771, content: '', id: KR5e0065_HFL_093-008a01}
+  - {type: indent, offset: 1771, content: 　, id: KR5e0065_krp_093-bkkind231}
+  - {type: page-break, offset: 1771, content: '', id: KR5e0065_SJB_095-260595b, image: sjb/26/260595b.png}
+  - {type: 'kr:newline', offset: 1784, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl155}
+  - {type: line-break, offset: 1784, content: '', id: KR5e0065_HFL_093-008a02}
+  - {type: indent, offset: 1784, content: 　, id: KR5e0065_krp_093-bkkind232}
+  - {type: indent, offset: 1786, content: 　, id: KR5e0065_krp_093-bkkind233}
+  - {type: indent, offset: 1788, content: 　, id: KR5e0065_krp_093-bkkind234}
+  - {type: substitution, offset: 1789, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 1790, content: 　, id: KR5e0065_krp_093-bkkind235}
+  - {type: 'kr:newline', offset: 1797, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl156}
+  - {type: line-break, offset: 1797, content: '', id: KR5e0065_HFL_093-008a03}
+  - {type: indent, offset: 1797, content: 　, id: KR5e0065_krp_093-bkkind236}
+  - {type: punctuation, offset: 1797, content: (, id: KR5e0065_krp_093-bkkpn103}
+  - {type: substitution, offset: 1800, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: punctuation, offset: 1807, content: /, id: KR5e0065_krp_093-bkkpn104}
+  - {type: punctuation, offset: 1816, content: ), id: KR5e0065_krp_093-bkkpn105}
+  - {type: 'kr:newline', offset: 1816, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl157}
+  - {type: line-break, offset: 1816, content: '', id: KR5e0065_HFL_093-008a04}
+  - {type: indent, offset: 1816, content: 　, id: KR5e0065_krp_093-bkkind237}
+  - {type: substitution, offset: 1816, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
+  - {type: 'kr:newline', offset: 1823, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl158}
+  - {type: line-break, offset: 1823, content: '', id: KR5e0065_HFL_093-008a05}
+  - {type: indent, offset: 1823, content: 　, id: KR5e0065_krp_093-bkkind238}
+  - {type: indent, offset: 1825, content: 　, id: KR5e0065_krp_093-bkkind239}
+  - {type: indent, offset: 1827, content: 　, id: KR5e0065_krp_093-bkkind240}
+  - {type: 'kr:newline', offset: 1835, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl159}
+  - {type: line-break, offset: 1835, content: '', id: KR5e0065_HFL_093-008a06}
+  - {type: indent, offset: 1835, content: 　, id: KR5e0065_krp_093-bkkind241}
+  - {type: indent, offset: 1837, content: 　, id: KR5e0065_krp_093-bkkind242}
+  - {type: substitution, offset: 1837, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 1846, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl160}
+  - {type: line-break, offset: 1846, content: '', id: KR5e0065_HFL_093-008a07}
+  - {type: indent, offset: 1846, content: 　, id: KR5e0065_krp_093-bkkind243}
+  - {type: substitution, offset: 1853, original: 脚, replacement: 腳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4530}}
+  - {type: punctuation, offset: 1856, content: (, id: KR5e0065_krp_093-bkkpn106}
+  - {type: punctuation, offset: 1861, content: /, id: KR5e0065_krp_093-bkkpn107}
+  - {type: punctuation, offset: 1866, content: ), id: KR5e0065_krp_093-bkkpn108}
+  - {type: 'kr:newline', offset: 1866, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl161}
+  - {type: line-break, offset: 1866, content: '', id: KR5e0065_HFL_093-008a08}
+  - {type: indent, offset: 1866, content: 　, id: KR5e0065_krp_093-bkkind244}
+  - {type: punctuation, offset: 1866, content: (, id: KR5e0065_krp_093-bkkpn109}
+  - {type: punctuation, offset: 1870, content: /, id: KR5e0065_krp_093-bkkpn110}
+  - {type: punctuation, offset: 1874, content: ), id: KR5e0065_krp_093-bkkpn111}
+  - {type: 'kr:newline', offset: 1874, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl162}
+  - {type: line-break, offset: 1874, content: '', id: KR5e0065_HFL_093-008a09}
+  - {type: indent, offset: 1874, content: 　　　, id: KR5e0065_krp_093-bkkind245}
+  - {type: 'kr:newline', offset: 1878, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl163}
+  - {type: line-break, offset: 1878, content: '', id: KR5e0065_HFL_093-008a10}
+  - {type: 'kr:newline', offset: 1880, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl164}
+  - {type: page-break, offset: 1880, content: '', id: KR5e0065_HFL_093-008b, image: hfl/0820/0820-141.png}
+  - {type: 'kr:newline', offset: 1880, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl165}
+  - {type: line-break, offset: 1880, content: '', id: KR5e0065_HFL_093-008b01}
+  - {type: indent, offset: 1880, content: 　, id: KR5e0065_krp_093-bkkind246}
+  - {type: indent, offset: 1882, content: 　, id: KR5e0065_krp_093-bkkind247}
+  - {type: indent, offset: 1884, content: 　, id: KR5e0065_krp_093-bkkind248}
+  - {type: punctuation, offset: 1892, content: (, id: KR5e0065_krp_093-bkkpn112}
+  - {type: punctuation, offset: 1894, content: /, id: KR5e0065_krp_093-bkkpn113}
+  - {type: punctuation, offset: 1896, content: ), id: KR5e0065_krp_093-bkkpn114}
+  - {type: 'kr:newline', offset: 1896, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl166}
+  - {type: line-break, offset: 1896, content: '', id: KR5e0065_HFL_093-008b02}
+  - {type: indent, offset: 1896, content: 　, id: KR5e0065_krp_093-bkkind249}
+  - {type: punctuation, offset: 1896, content: (, id: KR5e0065_krp_093-bkkpn115}
+  - {type: punctuation, offset: 1898, content: /, id: KR5e0065_krp_093-bkkpn116}
+  - {type: substitution, offset: 1898, original: 窻, replacement: 窗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1293}}
+  - {type: punctuation, offset: 1899, content: ), id: KR5e0065_krp_093-bkkpn117}
+  - {type: indent, offset: 1899, content: 　　　, id: KR5e0065_krp_093-bkkind250}
+  - {type: indent, offset: 1901, content: 　, id: KR5e0065_krp_093-bkkind251}
+  - {type: indent, offset: 1903, content: 　, id: KR5e0065_krp_093-bkkind252}
+  - {type: 'kr:newline', offset: 1905, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl167}
+  - {type: line-break, offset: 1905, content: '', id: KR5e0065_HFL_093-008b03}
+  - {type: indent, offset: 1905, content: 　, id: KR5e0065_krp_093-bkkind253}
+  - {type: 'kr:newline', offset: 1912, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl168}
+  - {type: line-break, offset: 1912, content: '', id: KR5e0065_HFL_093-008b04}
+  - {type: indent, offset: 1912, content: 　, id: KR5e0065_krp_093-bkkind254}
+  - {type: substitution, offset: 1920, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 1928, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl169}
+  - {type: line-break, offset: 1928, content: '', id: KR5e0065_HFL_093-008b05}
+  - {type: 'kr:newline', offset: 1930, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl170}
+  - {type: line-break, offset: 1930, content: '', id: KR5e0065_HFL_093-008b06}
+  - {type: indent, offset: 1930, content: 　, id: KR5e0065_krp_093-bkkind255}
+  - {type: 'kr:newline', offset: 1937, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl171}
+  - {type: line-break, offset: 1937, content: '', id: KR5e0065_HFL_093-008b07}
+  - {type: indent, offset: 1937, content: 　, id: KR5e0065_krp_093-bkkind256}
+  - {type: 'kr:newline', offset: 1945, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl172}
+  - {type: line-break, offset: 1945, content: '', id: KR5e0065_HFL_093-008b08}
+  - {type: indent, offset: 1945, content: 　, id: KR5e0065_krp_093-bkkind257}
+  - {type: indent, offset: 1947, content: 　, id: KR5e0065_krp_093-bkkind258}
+  - {type: indent, offset: 1949, content: 　, id: KR5e0065_krp_093-bkkind259}
+  - {type: indent, offset: 1951, content: 　, id: KR5e0065_krp_093-bkkind260}
+  - {type: punctuation, offset: 1955, content: (, id: KR5e0065_krp_093-bkkpn118}
+  - {type: punctuation, offset: 1958, content: /, id: KR5e0065_krp_093-bkkpn119}
+  - {type: punctuation, offset: 1961, content: ), id: KR5e0065_krp_093-bkkpn120}
+  - {type: 'kr:newline', offset: 1961, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl173}
+  - {type: line-break, offset: 1961, content: '', id: KR5e0065_HFL_093-008b09}
+  - {type: indent, offset: 1961, content: 　, id: KR5e0065_krp_093-bkkind261}
+  - {type: punctuation, offset: 1961, content: (, id: KR5e0065_krp_093-bkkpn121}
+  - {type: punctuation, offset: 1964, content: /, id: KR5e0065_krp_093-bkkpn122}
+  - {type: punctuation, offset: 1966, content: ), id: KR5e0065_krp_093-bkkpn123}
+  - {type: indent, offset: 1966, content: 　　　　, id: KR5e0065_krp_093-bkkind262}
+  - {type: indent, offset: 1968, content: 　, id: KR5e0065_krp_093-bkkind263}
+  - {type: 'kr:newline', offset: 1974, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl174}
+  - {type: line-break, offset: 1974, content: '', id: KR5e0065_HFL_093-008b10}
+  - {type: indent, offset: 1974, content: 　, id: KR5e0065_krp_093-bkkind264}
+  - {type: punctuation, offset: 1976, content: (, id: KR5e0065_krp_093-bkkpn124}
+  - {type: punctuation, offset: 1982, content: /, id: KR5e0065_krp_093-bkkpn125}
+  - {type: punctuation, offset: 1987, content: ), id: KR5e0065_krp_093-bkkpn126}
+  - {type: 'kr:newline', offset: 1987, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl175}
+  - {type: page-break, offset: 1987, content: '', id: KR5e0065_HFL_093-009a, image: hfl/0820/0820-142.png}
+  - {type: 'kr:newline', offset: 1987, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl176}
+  - {type: line-break, offset: 1987, content: '', id: KR5e0065_HFL_093-009a01}
+  - {type: indent, offset: 1987, content: 　, id: KR5e0065_krp_093-bkkind265}
+  - {type: page-break, offset: 1987, content: '', id: KR5e0065_SJB_095-260595c, image: sjb/26/260595c.png}
+  - {type: indent, offset: 1989, content: 　, id: KR5e0065_krp_093-bkkind266}
+  - {type: indent, offset: 1991, content: 　, id: KR5e0065_krp_093-bkkind267}
+  - {type: 'kr:newline', offset: 1999, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl177}
+  - {type: line-break, offset: 1999, content: '', id: KR5e0065_HFL_093-009a02}
+  - {type: indent, offset: 1999, content: 　, id: KR5e0065_krp_093-bkkind268}
+  - {type: indent, offset: 2001, content: 　, id: KR5e0065_krp_093-bkkind269}
+  - {type: substitution, offset: 2002, original: 窻, replacement: 窗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1293}}
+  - {type: 'kr:newline', offset: 2007, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl178}
+  - {type: line-break, offset: 2007, content: '', id: KR5e0065_HFL_093-009a03}
+  - {type: indent, offset: 2007, content: 　, id: KR5e0065_krp_093-bkkind270}
+  - {type: indent, offset: 2012, content: 　, id: KR5e0065_krp_093-bkkind271}
+  - {type: 'kr:newline', offset: 2021, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl179}
+  - {type: line-break, offset: 2021, content: '', id: KR5e0065_HFL_093-009a04}
+  - {type: indent, offset: 2021, content: 　, id: KR5e0065_krp_093-bkkind272}
+  - {type: indent, offset: 2022, content: 　　　　　, id: KR5e0065_krp_093-bkkind273}
+  - {type: substitution, offset: 2023, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 2024, content: 　, id: KR5e0065_krp_093-bkkind274}
+  - {type: indent, offset: 2026, content: 　, id: KR5e0065_krp_093-bkkind275}
+  - {type: 'kr:newline', offset: 2029, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl180}
+  - {type: line-break, offset: 2029, content: '', id: KR5e0065_HFL_093-009a05}
+  - {type: indent, offset: 2029, content: 　, id: KR5e0065_krp_093-bkkind276}
+  - {type: indent, offset: 2035, content: 　, id: KR5e0065_krp_093-bkkind277}
+  - {type: indent, offset: 2037, content: 　, id: KR5e0065_krp_093-bkkind278}
+  - {type: indent, offset: 2039, content: 　, id: KR5e0065_krp_093-bkkind279}
+  - {type: 'kr:newline', offset: 2041, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl181}
+  - {type: line-break, offset: 2041, content: '', id: KR5e0065_HFL_093-009a06}
+  - {type: indent, offset: 2041, content: 　, id: KR5e0065_krp_093-bkkind280}
+  - {type: 'kr:newline', offset: 2049, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl182}
+  - {type: line-break, offset: 2049, content: '', id: KR5e0065_HFL_093-009a07}
+  - {type: indent, offset: 2049, content: 　, id: KR5e0065_krp_093-bkkind281}
+  - {type: 'kr:newline', offset: 2065, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl183}
+  - {type: line-break, offset: 2065, content: '', id: KR5e0065_HFL_093-009a08}
+  - {type: indent, offset: 2065, content: 　, id: KR5e0065_krp_093-bkkind282}
+  - {type: indent, offset: 2067, content: 　　　　　, id: KR5e0065_krp_093-bkkind283}
+  - {type: indent, offset: 2069, content: 　, id: KR5e0065_krp_093-bkkind284}
+  - {type: indent, offset: 2071, content: 　, id: KR5e0065_krp_093-bkkind285}
+  - {type: 'kr:newline', offset: 2073, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl184}
+  - {type: line-break, offset: 2073, content: '', id: KR5e0065_HFL_093-009a09}
+  - {type: indent, offset: 2073, content: 　, id: KR5e0065_krp_093-bkkind286}
+  - {type: substitution, offset: 2074, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 2078, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl185}
+  - {type: line-break, offset: 2078, content: '', id: KR5e0065_HFL_093-009a10}
+  - {type: 'kr:newline', offset: 2080, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl186}
+  - {type: page-break, offset: 2080, content: '', id: KR5e0065_HFL_093-009b, image: hfl/0820/0820-143.png}
+  - {type: 'kr:newline', offset: 2080, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl187}
+  - {type: line-break, offset: 2080, content: '', id: KR5e0065_HFL_093-009b01}
+  - {type: indent, offset: 2080, content: 　, id: KR5e0065_krp_093-bkkind287}
+  - {type: punctuation, offset: 2095, content: (, id: KR5e0065_krp_093-bkkpn127}
+  - {type: punctuation, offset: 2096, content: /, id: KR5e0065_krp_093-bkkpn128}
+  - {type: punctuation, offset: 2097, content: ), id: KR5e0065_krp_093-bkkpn129}
+  - {type: 'kr:newline', offset: 2097, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl188}
+  - {type: line-break, offset: 2097, content: '', id: KR5e0065_HFL_093-009b02}
+  - {type: indent, offset: 2097, content: 　, id: KR5e0065_krp_093-bkkind288}
+  - {type: punctuation, offset: 2097, content: (, id: KR5e0065_krp_093-bkkpn130}
+  - {type: punctuation, offset: 2101, content: /, id: KR5e0065_krp_093-bkkpn131}
+  - {type: punctuation, offset: 2104, content: ), id: KR5e0065_krp_093-bkkpn132}
+  - {type: indent, offset: 2104, content: 　　, id: KR5e0065_krp_093-bkkind289}
+  - {type: 'kr:newline', offset: 2111, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl189}
+  - {type: line-break, offset: 2111, content: '', id: KR5e0065_HFL_093-009b03}
+  - {type: indent, offset: 2111, content: 　, id: KR5e0065_krp_093-bkkind290}
+  - {type: substitution, offset: 2116, original: 冐, replacement: 冒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0714}}
+  - {type: 'kr:newline', offset: 2121, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl190}
+  - {type: line-break, offset: 2121, content: '', id: KR5e0065_HFL_093-009b04}
+  - {type: indent, offset: 2121, content: 　, id: KR5e0065_krp_093-bkkind291}
+  - {type: substitution, offset: 2124, original: 郄, replacement: 郤, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4285}}
+  - {type: 'kr:newline', offset: 2136, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl191}
+  - {type: line-break, offset: 2136, content: '', id: KR5e0065_HFL_093-009b05}
+  - {type: indent, offset: 2136, content: 　, id: KR5e0065_krp_093-bkkind292}
+  - {type: indent, offset: 2140, content: 　　　, id: KR5e0065_krp_093-bkkind293}
+  - {type: 'kr:newline', offset: 2149, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl192}
+  - {type: line-break, offset: 2149, content: '', id: KR5e0065_HFL_093-009b06}
+  - {type: indent, offset: 2149, content: 　, id: KR5e0065_krp_093-bkkind294}
+  - {type: indent, offset: 2153, content: 　　　, id: KR5e0065_krp_093-bkkind295}
+  - {type: substitution, offset: 2154, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 2162, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl193}
+  - {type: line-break, offset: 2162, content: '', id: KR5e0065_HFL_093-009b07}
+  - {type: indent, offset: 2162, content: 　, id: KR5e0065_krp_093-bkkind296}
+  - {type: indent, offset: 2168, content: 　, id: KR5e0065_krp_093-bkkind297}
+  - {type: substitution, offset: 2173, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 2177, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl194}
+  - {type: line-break, offset: 2177, content: '', id: KR5e0065_HFL_093-009b08}
+  - {type: indent, offset: 2177, content: 　, id: KR5e0065_krp_093-bkkind298}
+  - {type: 'kr:newline', offset: 2191, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl195}
+  - {type: line-break, offset: 2191, content: '', id: KR5e0065_HFL_093-009b09}
+  - {type: indent, offset: 2191, content: 　, id: KR5e0065_krp_093-bkkind299}
+  - {type: punctuation, offset: 2196, content: (, id: KR5e0065_krp_093-bkkpn133}
+  - {type: punctuation, offset: 2199, content: /, id: KR5e0065_krp_093-bkkpn134}
+  - {type: punctuation, offset: 2202, content: ), id: KR5e0065_krp_093-bkkpn135}
+  - {type: 'kr:newline', offset: 2202, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl196}
+  - {type: line-break, offset: 2202, content: '', id: KR5e0065_HFL_093-009b10}
+  - {type: indent, offset: 2202, content: 　, id: KR5e0065_krp_093-bkkind300}
+  - {type: indent, offset: 2207, content: 　　, id: KR5e0065_krp_093-bkkind301}
+  - {type: 'kr:newline', offset: 2216, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl197}
+  - {type: page-break, offset: 2216, content: '', id: KR5e0065_HFL_093-010a, image: hfl/0820/0820-144.png}
+  - {type: 'kr:newline', offset: 2216, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl198}
+  - {type: line-break, offset: 2216, content: '', id: KR5e0065_HFL_093-010a01}
+  - {type: indent, offset: 2216, content: 　, id: KR5e0065_krp_093-bkkind302}
+  - {type: page-break, offset: 2216, content: '', id: KR5e0065_SJB_095-260596a, image: sjb/26/260596a.png}
+  - {type: indent, offset: 2220, content: 　, id: KR5e0065_krp_093-bkkind303}
+  - {type: indent, offset: 2222, content: 　, id: KR5e0065_krp_093-bkkind304}
+  - {type: indent, offset: 2224, content: 　, id: KR5e0065_krp_093-bkkind305}
+  - {type: 'kr:newline', offset: 2226, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl199}
+  - {type: line-break, offset: 2226, content: '', id: KR5e0065_HFL_093-010a02}
+  - {type: indent, offset: 2226, content: 　, id: KR5e0065_krp_093-bkkind306}
+  - {type: 'kr:newline', offset: 2237, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl200}
+  - {type: line-break, offset: 2237, content: '', id: KR5e0065_HFL_093-010a03}
+  - {type: indent, offset: 2237, content: 　, id: KR5e0065_krp_093-bkkind307}
+  - {type: substitution, offset: 2239, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: punctuation, offset: 2243, content: (, id: KR5e0065_krp_093-bkkpn136}
+  - {type: 'kr:non-cjk', offset: 2248, content: □, id: KR5e0065_krp_093-bkkkrnonc1}
+  - {type: substitution, offset: 2251, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: punctuation, offset: 2252, content: /, id: KR5e0065_krp_093-bkkpn137}
+  - {type: punctuation, offset: 2262, content: ), id: KR5e0065_krp_093-bkkpn138}
+  - {type: 'kr:newline', offset: 2262, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl201}
+  - {type: line-break, offset: 2262, content: '', id: KR5e0065_HFL_093-010a04}
+  - {type: indent, offset: 2262, content: 　, id: KR5e0065_krp_093-bkkind308}
+  - {type: punctuation, offset: 2262, content: (, id: KR5e0065_krp_093-bkkpn139}
+  - {type: punctuation, offset: 2270, content: /, id: KR5e0065_krp_093-bkkpn140}
+  - {type: punctuation, offset: 2278, content: ), id: KR5e0065_krp_093-bkkpn141}
+  - {type: 'kr:newline', offset: 2278, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl202}
+  - {type: line-break, offset: 2278, content: '', id: KR5e0065_HFL_093-010a05}
+  - {type: indent, offset: 2278, content: 　, id: KR5e0065_krp_093-bkkind309}
+  - {type: punctuation, offset: 2285, content: (, id: KR5e0065_krp_093-bkkpn142}
+  - {type: punctuation, offset: 2289, content: /, id: KR5e0065_krp_093-bkkpn143}
+  - {type: punctuation, offset: 2292, content: ), id: KR5e0065_krp_093-bkkpn144}
+  - {type: 'kr:newline', offset: 2292, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl203}
+  - {type: line-break, offset: 2292, content: '', id: KR5e0065_HFL_093-010a06}
+  - {type: indent, offset: 2292, content: 　, id: KR5e0065_krp_093-bkkind310}
+  - {type: 'kr:newline', offset: 2308, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl204}
+  - {type: line-break, offset: 2308, content: '', id: KR5e0065_HFL_093-010a07}
+  - {type: indent, offset: 2308, content: 　, id: KR5e0065_krp_093-bkkind311}
+  - {type: 'kr:newline', offset: 2324, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl205}
+  - {type: line-break, offset: 2324, content: '', id: KR5e0065_HFL_093-010a08}
+  - {type: indent, offset: 2324, content: 　, id: KR5e0065_krp_093-bkkind312}
+  - {type: punctuation, offset: 2335, content: (, id: KR5e0065_krp_093-bkkpn145}
+  - {type: punctuation, offset: 2339, content: /, id: KR5e0065_krp_093-bkkpn146}
+  - {type: punctuation, offset: 2342, content: ), id: KR5e0065_krp_093-bkkpn147}
+  - {type: 'kr:newline', offset: 2342, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl206}
+  - {type: line-break, offset: 2342, content: '', id: KR5e0065_HFL_093-010a09}
+  - {type: indent, offset: 2342, content: 　, id: KR5e0065_krp_093-bkkind313}
+  - {type: substitution, offset: 2344, original: 郄, replacement: 郤, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4285}}
+  - {type: indent, offset: 2345, content: 　, id: KR5e0065_krp_093-bkkind314}
+  - {type: 'kr:newline', offset: 2352, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl207}
+  - {type: line-break, offset: 2352, content: '', id: KR5e0065_HFL_093-010a10}
+  - {type: indent, offset: 2352, content: 　, id: KR5e0065_krp_093-bkkind315}
+  - {type: indent, offset: 2358, content: 　, id: KR5e0065_krp_093-bkkind316}
+  - {type: 'kr:newline', offset: 2365, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl208}
+  - {type: page-break, offset: 2365, content: '', id: KR5e0065_HFL_093-010b, image: hfl/0820/0820-145.png}
+  - {type: 'kr:newline', offset: 2365, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl209}
+  - {type: line-break, offset: 2365, content: '', id: KR5e0065_HFL_093-010b01}
+  - {type: indent, offset: 2365, content: 　, id: KR5e0065_krp_093-bkkind317}
+  - {type: substitution, offset: 2377, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 2380, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl210}
+  - {type: line-break, offset: 2380, content: '', id: KR5e0065_HFL_093-010b02}
+  - {type: indent, offset: 2380, content: 　, id: KR5e0065_krp_093-bkkind318}
+  - {type: 'kr:newline', offset: 2394, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl211}
+  - {type: line-break, offset: 2394, content: '', id: KR5e0065_HFL_093-010b03}
+  - {type: indent, offset: 2394, content: 　, id: KR5e0065_krp_093-bkkind319}
+  - {type: 'kr:newline', offset: 2410, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl212}
+  - {type: line-break, offset: 2410, content: '', id: KR5e0065_HFL_093-010b04}
+  - {type: indent, offset: 2410, content: 　, id: KR5e0065_krp_093-bkkind320}
+  - {type: indent, offset: 2414, content: 　　, id: KR5e0065_krp_093-bkkind321}
+  - {type: 'kr:newline', offset: 2423, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl213}
+  - {type: line-break, offset: 2423, content: '', id: KR5e0065_HFL_093-010b05}
+  - {type: indent, offset: 2423, content: 　, id: KR5e0065_krp_093-bkkind322}
+  - {type: 'kr:newline', offset: 2439, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl214}
+  - {type: line-break, offset: 2439, content: '', id: KR5e0065_HFL_093-010b06}
+  - {type: indent, offset: 2439, content: 　, id: KR5e0065_krp_093-bkkind323}
+  - {type: indent, offset: 2443, content: 　　, id: KR5e0065_krp_093-bkkind324}
+  - {type: variant, offset: 2444, length: 12, content: 赫然谷主精溢陰上縮陰市主, CK-KZ: 便難不下食有伏蟲臚脹癰疽腫久}
+  - {type: variant, offset: 2444, length: 12, content: 赫然谷主精溢陰上縮陰市主, CK-KZ-jye: 便難不下食有伏蟲臚脹癰疽腫久}
+  - {type: indent, offset: 2445, content: 　, id: KR5e0065_krp_093-bkkind325}
+  - {type: 'kr:newline', offset: 2451, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl215}
+  - {type: line-break, offset: 2451, content: '', id: KR5e0065_HFL_093-010b07}
+  - {type: indent, offset: 2451, content: 　, id: KR5e0065_krp_093-bkkind326}
+  - {type: indent, offset: 2453, content: 　　　　, id: KR5e0065_krp_093-bkkind327}
+  - {type: variant, offset: 2457, length: 0, content: '', CK-KZ: 留熱胃管有邪氣方半夏一兩六銖石膏藜蘆牡蒙蓯蓉各十八銖桂心乾薑各一兩烏喙半兩巴豆六十枚研如膏右九味爲末蜜丸如小豆服二丸日三及治男子}
+  - {type: page-break, offset: 2457, content: '', id: KR5e0065_CK-KZ_01p106b, image: JY147/CK-KZ_JY147_01p106b.png}
+  - {type: variant, offset: 2457, length: 0, content: '', CK-KZ-jye: 留熱胃管有邪氣方半夏一兩六銖石膏藜蘆牡蒙蓯蓉各十八銖桂心乾薑各一兩烏喙半兩巴豆六十枚研如膏右九味爲末蜜丸如小豆服二丸日三及治男子}
+  - {type: variant, offset: 2458, length: 0, content: '', CK-KZ: 病治婦人血瘕痛方乾薑烏賊魚骨各一兩右二味治}
+  - {type: variant, offset: 2458, length: 0, content: '', CK-KZ-jye: 病治婦人血瘕痛方乾薑烏賊魚骨各一兩右二味治}
+  - {type: variant, offset: 2459, length: 1, content: 至, CK-KZ: 篩酒服方寸匕日三又方末桂心温酒服方寸匕日三下痢第六方膠蠟湯治產後三日內下諸雜五色痢方阿膠黃檗各一兩蠟如棋子三箇當歸一兩半黃連二兩陳廪米一两右六味㕮咀以水八升煮米蟹目沸去米內藥煮取二升去滓內膠蠟令烊分四服一日令盡桂蜜湯治產後餘寒下痢便膿血赤白日數十行}
+  - {type: page-break, offset: 2459, content: '', id: KR5e0065_CK-KZ_01p107a, image: JY147/CK-KZ_JY147_01p107a.png}
+  - {type: variant, offset: 2459, length: 1, content: 至, CK-KZ-jye: 篩酒服方寸匕日三又方末桂心温酒服方寸匕日三膠蠟湯治產後三日內下諸雜五色痢方阿膠黃檗各一兩蠟如棋子三箇當歸一兩半黃連二兩陳廪米一两右六味㕮咀以水八升煮米蟹目沸去米內藥煮取二升去滓內膠蠟令烊分四服一日令盡桂蜜湯治產後餘寒下痢便膿血赤白日數十行}
+  - {type: variant, offset: 2461, length: 3, content: 腠膝腰, CK-KZ: ''}
+  - {type: variant, offset: 2461, length: 3, content: 腠膝腰, CK-KZ-jye: ''}
+  - {type: 'kr:newline', offset: 2462, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl216}
+  - {type: line-break, offset: 2462, content: '', id: KR5e0065_HFL_093-010b08}
+  - {type: indent, offset: 2462, content: 　, id: KR5e0065_krp_093-bkkind328}
+  - {type: variant, offset: 2465, length: 0, content: '', CK-KZ: 時時下血方桂心甘草各二兩乾薑二兩附子一兩蜜一升當歸三兩赤石脂十兩右七味㕮咀以水六升煮取三升去滓內蜜煎一兩沸分三服日三治產後下赤白腹中絞痛湯方芍藥乾地黃各五兩甘草阿膠艾葉當歸各二兩右六味㕮咀以水七升煮取二升半去滓內膠令烊分三服治產後赤白下久不斷身面悉腫方大豆微熬小麥蒲黃各一升吳茱萸半升右四味以水九升煮取三升去滓分三服此方神驗亦可以水五升酒一斗煎取四升分四服治產後痢赤白心腹刺痛方薤白一兩當歸二兩酸石榴皮三兩地榆根四兩粳米五合右五味㕮咀以水六升煮取二升半去滓分三服必効方加厚朴一兩阿膠人參甘草黃連各一兩半當歸湯治產後下痢赤白腹痛方當歸龍骨各三兩乾薑白术各二兩芎藭二兩半甘草白艾熟者附子各一兩右八味㕮咀以水六升煮取二升去滓分三服一日令盡白頭翁湯治產後下痢兼虛極方白頭翁阿膠秦皮黃連甘草各二兩黃檗三兩右六味㕮咀以水七升煮取二升半去滓內膠令烊分三服日三鼈甲湯治產後早起中風冷泄痢及帶下方鼈甲}
+  - {type: page-break, offset: 2465, content: '', id: KR5e0065_CK-KZ_01p107b, image: JY147/CK-KZ_JY147_01p107b.png}
+  - {type: page-break, offset: 2465, content: '', id: KR5e0065_CK-KZ_01p108a, image: JY147/CK-KZ_JY147_01p108a.png}
+  - {type: page-break, offset: 2465, content: '', id: KR5e0065_CK-KZ_01p108b, image: JY147/CK-KZ_JY147_01p108b.png}
+  - {type: variant, offset: 2465, length: 0, content: '', CK-KZ-jye: 時時下血方桂心甘草各二兩乾薑二兩附子一兩蜜一升當歸三兩赤石脂十兩右七味㕮咀以水六升煮取三升去滓內蜜煎一兩沸分三服日三治產後下赤白腹中絞痛湯方芍藥乾地黃各五兩甘草阿膠艾葉當歸各二兩右六味㕮咀以水七升煮取二升半去滓內膠令烊分三服治產後赤白下久不斷身面悉腫方大豆微熬小麥蒲黃各一升吳茱萸半升右四味以水九升煮取三升去滓分三服此方神驗亦可以水五升酒一斗煎取四升分四服治產後痢赤白心腹刺痛方薤白一兩當歸二兩酸石榴皮三兩地榆根四兩粳米五合右五味㕮咀以水六升煮取二升半去滓分三服必効方加厚朴一兩阿膠人參甘草黃連各一兩半當歸湯治產後下痢赤白腹痛方當歸龍骨各三兩乾薑白术各二兩芎藭二兩半甘草白艾熟者附子各一兩右八味㕮咀以水六升煮取二升去滓分三服一日令盡白頭翁湯治產後下痢兼虛極方白頭翁阿膠秦皮黃連甘草各二兩黃檗三兩右六味㕮咀以水七升煮取二升半去滓內膠令烊分三服日三鼈甲湯治產後早起中風冷泄痢及帶下方鼈甲}
+  - {type: variant, offset: 2466, length: 1, content: 清, CK-KZ: 手大當歸黃連乾薑各二兩黃檗長一尺廣三寸右五味㕮咀以}
+  - {type: variant, offset: 2466, length: 1, content: 清, CK-KZ-jye: 手大當歸黃連乾薑各二兩黃檗長一尺廣三寸右五味㕮咀以}
+  - {type: variant, offset: 2468, length: 0, content: '', CK-KZ: 七升煮取三升去滓分三服日三千金翼加白頭翁一兩龍骨圓治產後虛冷下血及穀下晝夜無數兼治產後惡露不斷方龍骨四兩乾薑甘草桂心各二兩右四味爲末蜜和暖酒服二十丸如梧子日三一方用人參地黃各二兩阿膠圓治產後虛冷洞下心腹絞痛兼泄瀉不止方阿膠四兩人參甘草龍骨桂心乾地黃白术黃連當歸附子各二兩右十味爲末蜜丸如梧子温酒服二十丸日三澤蘭湯治產後餘疾寒下凍膿裏急胸脇滿痛欬嗽嘔血寒熱}
+  - {type: page-break, offset: 2468, content: '', id: KR5e0065_CK-KZ_01p109a, image: JY147/CK-KZ_JY147_01p109a.png}
+  - {type: variant, offset: 2468, length: 0, content: '', CK-KZ-jye: 七升煮取三升去滓分三服日三千金翼加白頭翁一兩龍骨圓治產後虛冷下血及穀下晝夜無數兼治產後惡露不斷方龍骨四兩乾薑甘草桂心各二兩右四味爲末蜜和暖酒服二十丸如梧子日三一方用人參地黃各二兩阿膠圓治產後虛冷洞下心腹絞痛兼泄瀉不止方阿膠四兩人參甘草龍骨桂心乾地黃白术黃連當歸附子各二兩右十味爲末蜜丸如梧子温酒服二十丸日三澤蘭湯治產後餘疾寒下凍膿裏急胸脇滿痛欬嗽嘔血寒熱}
+  - {type: punctuation, offset: 2469, content: (, id: KR5e0065_krp_093-bkkpn148}
+  - {type: variant, offset: 2469, length: 0, content: '', CK-KZ: 便赤黃大便不利方澤蘭石膏各二十四銖當歸甘草厚朴各十八銖遠志三十銖藁本芎藭各十五銖乾薑人參桔梗乾地黃各十二銖白术蜀椒白芷栢子仁防風山茱萸細辛各九銖桑白皮麻子仁各半升右二十一味㕮咀以水一斗五升先內桑白皮煮取七升半去之內諸藥煮取三升五合去滓分三服乾地黃湯治產後下痢方乾地黃二兩白頭翁黃連各一兩蜜蠟一方寸阿膠如手掌大一枚右五味㕮咀以水五升煮取二升半去滓內膠蠟令烊分三服日三千金翼用乾薑一兩生地黃湯治產後忽著寒熱下痢方生地黃五兩甘草黃連桂心各一兩大棗二十枚赤石脂二兩淡竹葉二升}
+  - {type: page-break, offset: 2469, content: '', id: KR5e0065_CK-KZ_01p109b, image: JY147/CK-KZ_JY147_01p109b.png}
+  - {type: variant, offset: 2469, length: 0, content: '', CK-KZ-jye: 便赤黃大便不利方澤蘭石膏各二十四銖當歸甘草厚朴各十八銖遠志三十銖藁本芎藭各十五銖乾薑人參桔梗乾地黃各十二銖白术蜀椒白芷栢子仁防風山茱萸細辛各九銖桑白皮麻子仁各半升右二十一味㕮咀以水一斗五升先內桑白皮煮取七升半去之內諸藥煮取三升五合去滓分三服乾地黃湯治產後下痢方乾地黃二兩白頭翁黃連各一兩蜜蠟一方寸阿膠如手掌大一枚右五味㕮咀以水五升煮取二升半去滓內膠蠟令烊分三服日三千金翼用乾薑一兩生地黃湯治產後忽著寒熱下痢方生地黃五兩甘草黃連桂心各一兩大棗二十枚赤石脂二兩淡竹葉二升}
+  - {type: punctuation, offset: 2471, content: /, id: KR5e0065_krp_093-bkkpn149}
+  - {type: variant, offset: 2471, length: 0, content: '', CK-KZ: 竹皮右七味㕮咀以水一斗煮竹葉取七升去滓內藥煮取二升半分三服日三藍青圓治產後下痢方藍青熬附子鬼臼蜀椒各一兩半厚朴阿膠甘草各二兩艾葉龍骨黃連當歸各三兩黃蘖茯苓人參各一兩右十四味爲末蜜和丸如梧子每服二十丸空腹飲下一方用赤石脂四兩赤石脂圓治產後虛冷下痢方赤石脂三兩當歸白术黃連乾薑秦皮甘草各二兩蜀椒附子各一兩右九味爲末蜜丸如梧子酒服二十丸日三千金翼作散空腹飲服方寸匕赤散治產後下痢方赤石脂代赭各三兩桂心一兩右三味治下篩酒服方寸匕日三十日愈黑散治產後下痢方麻黃貫眾桂心各一兩甘草乾漆各三兩細辛二兩右六味治下篩酒服五撮日再五日愈麥粥下尤佳黃散治產後下痢方黃連二兩黃芩䗪蟲乾地黃各一兩右四味治下篩酒服方寸匕日三十日愈龍骨散治產後痢方五色龍骨代赭赤石脂黃檗根皮蜜炙令焦艾各一兩半黃連二兩右六味治下篩飲服方寸匕日三淋渴第七方栝蔞湯治產後小便數兼渴方栝蔞根麥門冬甘草黃連各二兩人參生薑各三兩}
+  - {type: page-break, offset: 2471, content: '', id: KR5e0065_CK-KZ_01p110a, image: JY147/CK-KZ_JY147_01p110a.png}
+  - {type: page-break, offset: 2471, content: '', id: KR5e0065_CK-KZ_01p110b, image: JY147/CK-KZ_JY147_01p110b.png}
+  - {type: page-break, offset: 2471, content: '', id: KR5e0065_CK-KZ_01p111a, image: JY147/CK-KZ_JY147_01p111a.png}
+  - {type: variant, offset: 2471, length: 0, content: '', CK-KZ-jye: 竹皮右七味㕮咀以水一斗煮竹葉取七升去滓內藥煮取二升半分三服日三藍青圓治產後下痢方藍青熬附子鬼臼蜀椒各一兩半厚朴阿膠甘草各二兩艾葉龍骨黃連當歸各三兩黃蘖茯苓人參各一兩右十四味爲末蜜和丸如梧子每服二十丸空腹飲下一方用赤石脂四兩赤石脂圓治產後虛冷下痢方赤石脂三兩當歸白术黃連乾薑秦皮甘草各二兩蜀椒附子各一兩右九味爲末蜜丸如梧子酒服二十丸日三千金翼作散空腹飲服方寸匕赤散治產後下痢方赤石脂代赭各三兩桂心一兩右三味治下篩酒服方寸匕日三十日愈黑散治產後下痢方麻黃貫眾桂心各一兩甘草乾漆各三兩細辛二兩右六味治下篩酒服五撮日再五日愈麥粥下尤佳黃散治產後下痢方黃連二兩黃芩䗪蟲乾地黃各一兩右四味治下篩酒服方寸匕日三十日愈龍骨散治產後痢方五色龍骨代赭赤石脂黃檗根皮蜜炙令焦艾各一兩半黃連二兩右六味治下篩飲服方寸匕日三栝蔞湯治產後小便數兼渴方栝蔞根麥門冬甘草黃連各二兩人參生薑各三兩}
+  - {type: punctuation, offset: 2472, content: ), id: KR5e0065_krp_093-bkkpn150}
+  - {type: variant, offset: 2472, length: 0, content: '', CK-KZ: 棗十五枚桑螵蛸二十枚右八味㕮咀以水七升煮取二升半分三服又方治產後渴不止方栝蔞根四兩人參麥門冬各三兩甘草崔氏不用乾地黃各二兩大棗二十枚土瓜根五兩崔氏用蘆根右七味㕮咀以水一斗二升煮取六升分六服雞肶胵湯治產後小便數方雞肶胵二三具雞腸三具洗乾地黃當歸甘草各二兩麻黃四兩厚朴人參各三兩生薑五兩大棗二十枚右十味㕮咀以水一斗煮肶胵及腸大棗取七升去滓內諸藥煎取三升半分三服治婦人結氣成淋小便引痛上至小}
+  - {type: page-break, offset: 2472, content: '', id: KR5e0065_CK-KZ_01p111b, image: JY147/CK-KZ_JY147_01p111b.png}
+  - {type: variant, offset: 2472, length: 0, content: '', CK-KZ-jye: 棗十五枚桑螵蛸二十枚右八味㕮咀以水七升煮取二升半分三服又方治產後渴不止方栝蔞根四兩人參麥門冬各三兩甘草崔氏不用乾地黃各二兩大棗二十枚土瓜根五兩崔氏用蘆根右七味㕮咀以水一斗二升煮取六升分六服雞肶胵湯治產後小便數方雞肶胵二三具雞腸三具洗乾地黃當歸甘草各二兩麻黃四兩厚朴人參各三兩生薑五兩大棗二十枚右十味㕮咀以水一斗煮肶胵及腸大棗取七升去滓內諸藥煎取三升半分三服治婦人結氣成淋小便引痛上至小}
+  - {type: variant, offset: 2473, length: 4, content: 諸痛按之, CK-KZ: 或時溺血或如豆汁或如膠飴每發欲死食不生肌面目萎黃師所不能治方貝齒四枚燒作末葵子一升石膏五兩碎滑石二兩末右四味以水七升煮二物取二升去滓內二末及猪脂一合更煎三沸分三服日三不瘥再合服石韋湯治產後卒淋氣淋血淋石淋方石韋黃芩通草甘草各二兩榆皮五兩大棗三十枚葵子二升白术產寶用芍藥生薑各三兩右九味㕮咀以水八升煮取一升半分三服集驗無甘草生薑崔氏同產寶不用薑棗葵根湯治產後淋澀方葵根二兩車前子一升亂髮燒灰大黃桂心滑石各一兩通草三兩生薑六兩冬瓜練七合作汁右九味㕮咀以水七升煮取二升半分三服千金翼不用冬瓜練茅根湯治產後淋方白茅根一斤瞿麥茯苓各四兩地脉人參各二兩生薑三兩桃膠甘草各一兩鯉魚齒一百枚右九味㕮咀以水一斗煮取二升半分三服滑石散治產後淋方滑石五兩通草車前子葵子各四兩右四味治}
+  - {type: page-break, offset: 2473, content: '', id: KR5e0065_CK-KZ_01p112a, image: JY147/CK-KZ_JY147_01p112a.png}
+  - {type: page-break, offset: 2473, content: '', id: KR5e0065_CK-KZ_01p112b, image: JY147/CK-KZ_JY147_01p112b.png}
+  - {type: variant, offset: 2473, length: 4, content: 諸痛按之, CK-KZ-jye: 或時溺血或如豆汁或如膠飴每發欲死食不生肌面目萎黃師所不能治方貝齒四枚燒作末葵子一升石膏五兩碎滑石二兩末右四味以水七升煮二物取二升去滓內二末及猪脂一合更煎三沸分三服日三不瘥再合服石韋湯治產後卒淋氣淋血淋石淋方石韋黃芩通草甘草各二兩榆皮五兩大棗三十枚葵子二升白术產寶用芍藥生薑各三兩右九味㕮咀以水八升煮取一升半分三服集驗無甘草生薑崔氏同產寶不用薑棗葵根湯治產後淋澀方葵根二兩車前子一升亂髮燒灰大黃桂心滑石各一兩通草三兩生薑六兩冬瓜練七合作汁右九味㕮咀以水七升煮取二升半分三服千金翼不用冬瓜練茅根湯治產後淋方白茅根一斤瞿麥茯苓各四兩地脉人參各二兩生薑三兩桃膠甘草各一兩鯉魚齒一百枚右九味㕮咀以水一斗煮取二升半分三服滑石散治產後淋方滑石五兩通草車前子葵子各四兩右四味治}
+  - {type: variant, offset: 2478, length: 0, content: '', CK-KZ: 篩酢漿水服方寸匕稍加}
+  - {type: variant, offset: 2478, length: 0, content: '', CK-KZ-jye: 篩酢漿水服方寸匕稍加}
+  - {type: 'kr:newline', offset: 2479, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl217}
+  - {type: line-break, offset: 2479, content: '', id: KR5e0065_HFL_093-010b09}
+  - {type: indent, offset: 2479, content: 　, id: KR5e0065_krp_093-bkkind329}
+  - {type: variant, offset: 2479, length: 12, content: 膝上伏兔中寒疝痛腹脹滿痿, CK-KZ: 二匕竹葉湯治產後虛渴}
+  - {type: page-break, offset: 2479, content: '', id: KR5e0065_CK-KZ_01p113a, image: JY147/CK-KZ_JY147_01p113a.png}
+  - {type: variant, offset: 2479, length: 12, content: 膝上伏兔中寒疝痛腹脹滿痿, CK-KZ-jye: 二匕竹葉湯治產後虛渴}
+  - {type: 'kr:newline', offset: 2493, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl218}
+  - {type: line-break, offset: 2493, content: '', id: KR5e0065_HFL_093-010b10}
+  - {type: indent, offset: 2493, content: 　, id: KR5e0065_krp_093-bkkind330}
+  - {type: variant, offset: 2493, length: 6, content: 太衝中封地機, CK-KZ: 力方竹葉三升生薑半夏各三兩大棗十四枚小麥五合甘草茯苓人參各一兩麥門冬五兩右九味㕮咀以水九升煮竹葉小麥取七升去滓內諸藥更煎取二升半一服五合日三夜一雜治第八方灸法治婦人勞氣食氣胃滿吐逆其病頭重結痛小便赤黃大下氣方烏頭黃芩巴豆各半兩半夏三兩大黃八兩戎鹽一兩半䗪蟲桂心苦參各十八銖人參消石各一兩右十一味爲末以蜜青牛膽拌和擣三萬杵丸如梧子宿不食酒服五丸安卧須臾當下下黃者小腹積也青者疝也白者內風也如水者留飲也青如粥汁膈上邪氣也血如腐肉者傷也赤如血者乳餘疾也如蟲刺者蠱也既下必渴渴飲粥饑食酥糜三日後當温食食必肥濃三十日平復亦名破積烏頭丸}
+  - {type: page-break, offset: 2493, content: '', id: KR5e0065_CK-KZ_01p113b, image: JY147/CK-KZ_JY147_01p113b.png}
+  - {type: variant, offset: 2493, length: 6, content: 太衝中封地機, CK-KZ-jye: 力方竹葉三升生薑半夏各三兩大棗十四枚小麥五合甘草茯苓人參各一兩麥門冬五兩右九味㕮咀以水九升煮竹葉小麥取七升去滓內諸藥更煎取二升半一服五合日三夜一治婦人勞氣食氣胃滿吐逆其病頭重結痛小便赤黃大下氣方烏頭黃芩巴豆各半兩半夏三兩大黃八兩戎鹽一兩半䗪蟲桂心苦參各十八銖人參消石各一兩右十一味爲末以蜜青牛膽拌和擣三萬杵丸如梧子宿不食酒服五丸安卧須臾當下下黃者小腹積也青者疝也白者內風也如水者留飲也青如粥汁膈上邪氣也血如腐肉者傷也赤如血者乳餘疾也如蟲刺者蠱也既下必渴渴飲粥饑食酥糜三日後當温食食必肥濃三十日平復亦名破積烏頭丸}
+  - {type: indent, offset: 2495, content: 　, id: KR5e0065_krp_093-bkkind331}
+  - {type: indent, offset: 2497, content: 　, id: KR5e0065_krp_093-bkkind332}
+  - {type: variant, offset: 2500, length: 1, content: 㿗, CK-KZ: 心腹積聚氣悶脹}
+  - {type: variant, offset: 2500, length: 1, content: 㿗, CK-KZ-jye: 心腹積聚氣悶脹}
+  - {type: variant, offset: 2502, length: 1, content: 精, CK-KZ: 瘕內傷瘀血產乳餘疾及諸}
+  - {type: variant, offset: 2502, length: 1, content: 精, CK-KZ-jye: 瘕內傷瘀血產乳餘疾及諸}
+  - {type: punctuation, offset: 2505, content: (, id: KR5e0065_krp_093-bkkpn151}
+  - {type: variant, offset: 2505, length: 0, content: '', CK-KZ: 竹茹湯治婦人汗血吐血尿血下血方竹茹二升人參芍藥桔梗芎藭當歸甘草桂心各一兩乾地黃四兩右九味㕮咀以水一斗煮取三升分三服治婦人自少患風頭疼眼眩方石南一方用石韋細辛天雄茵芋各二兩薯蕷防風貫眾獨活蘼蕪各四兩乾薑山茱萸各三兩右十一味㕮咀以酒三斗漬五日初飲二合日三服後稍稍加之治婦人經服硫黃丸忽患頭痛項冷冷歇}
+  - {type: page-break, offset: 2505, content: '', id: KR5e0065_CK-KZ_01p114a, image: JY147/CK-KZ_JY147_01p114a.png}
+  - {type: variant, offset: 2505, length: 0, content: '', CK-KZ-jye: 竹茹湯治婦人汗血吐血尿血下血方竹茹二升人參芍藥桔梗芎藭當歸甘草桂心各一兩乾地黃四兩右九味㕮咀以水一斗煮取三升分三服治婦人自少患風頭疼眼眩方石南一方用石韋細辛天雄茵芋各二兩薯蕷防風貫眾獨活蘼蕪各四兩乾薑山茱萸各三兩右十一味㕮咀以酒三斗漬五日初飲二合日三服後稍稍加之治婦人經服硫黃丸忽患頭痛項冷冷歇}
+  - {type: variant, offset: 2506, length: 1, content: 云, CK-KZ: 心胸煩熱眉骨眼眥癢痛有時生瘡喉中乾燥四體痛癢方栝蔞根麥門冬龍膽各三兩}
+  - {type: page-break, offset: 2506, content: '', id: KR5e0065_CK-KZ_01p114b, image: JY147/CK-KZ_JY147_01p114b.png}
+  - {type: variant, offset: 2506, length: 1, content: 云, CK-KZ-jye: 心胸煩熱眉骨眼眥癢痛有時生瘡喉中乾燥四體痛癢方栝蔞根麥門冬龍膽各三兩}
+  - {type: punctuation, offset: 2507, content: /, id: KR5e0065_krp_093-bkkpn152}
+  - {type: variant, offset: 2508, length: 6, content: 衝主狐疝嘔厥, CK-KZ: 黃二兩杏仁二升土瓜根八兩右六味爲末蜜丸如梧子大飲服十枚日三後漸加之治婦人患癖按時如有三五箇而作水聲殊不得寢食常心悶方牽牛子三升治下篩飲服方寸匕日一服三十服後可服好硫黃一兩治婦人忽與鬼交通方松脂二兩雄黃一兩末右二味先烊松脂乃內雄黃末以虎爪攪令相得藥成取如雞子}
+  - {type: page-break, offset: 2508, content: '', id: KR5e0065_CK-KZ_01p115a, image: JY147/CK-KZ_JY147_01p115a.png}
+  - {type: variant, offset: 2508, length: 6, content: 衝主狐疝嘔厥, CK-KZ-jye: 黃二兩杏仁二升土瓜根八兩右六味爲末蜜丸如梧子大飲服十枚日三後漸加之治婦人患癖按時如有三五箇而作水聲殊不得寢食常心悶方牽牛子三升治下篩飲服方寸匕日一服三十服後可服好硫黃一兩治婦人忽與鬼交通方松脂二兩雄黃一兩末右二味先烊松脂乃內雄黃末以虎爪攪令相得藥成取如雞子}
+  - {type: punctuation, offset: 2509, content: ), id: KR5e0065_krp_093-bkkpn153}
+  - {type: 'kr:newline', offset: 2509, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl219}
+  - {type: page-break, offset: 2509, content: '', id: KR5e0065_HFL_093-011a, image: hfl/0820/0820-146.png}
+  - {type: 'kr:newline', offset: 2509, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl220}
+  - {type: line-break, offset: 2509, content: '', id: KR5e0065_HFL_093-011a01}
+  - {type: indent, offset: 2509, content: 　, id: KR5e0065_krp_093-bkkind333}
+  - {type: punctuation, offset: 2509, content: (, id: KR5e0065_krp_093-bkkpn154}
+  - {type: page-break, offset: 2509, content: '', id: KR5e0065_SJB_095-260596b, image: sjb/26/260596b.png}
+  - {type: punctuation, offset: 2512, content: /, id: KR5e0065_krp_093-bkkpn155}
+  - {type: punctuation, offset: 2514, content: ), id: KR5e0065_krp_093-bkkpn156}
+  - {type: indent, offset: 2514, content: 　　　　, id: KR5e0065_krp_093-bkkind334}
+  - {type: variant, offset: 2515, length: 10, content: 極主失精魚際主陰濕腹, CK-KZ: 黃夜卧以煮熏籠}
+  - {type: variant, offset: 2515, length: 10, content: 極主失精魚際主陰濕腹, CK-KZ-jye: 黃夜卧以煮熏籠}
+  - {type: 'kr:newline', offset: 2519, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl221}
+  - {type: line-break, offset: 2519, content: '', id: KR5e0065_HFL_093-011a02}
+  - {type: indent, offset: 2519, content: 　, id: KR5e0065_krp_093-bkkind335}
+  - {type: variant, offset: 2526, length: 2, content: 餘疾, CK-KZ: 燒令病人取自升其上以被自覆惟出頭勿令過熱及令氣得泄也厚朴湯治婦人下焦勞冷膀胱腎氣損弱白汁小便俱出厚朴如手大長四寸以酒}
+  - {type: variant, offset: 2526, length: 2, content: 餘疾, CK-KZ-jye: 燒令病人取自升其上以被自覆惟出頭勿令過熱及令氣得泄也厚朴湯治婦人下焦勞冷膀胱腎氣損弱白汁小便俱出厚朴如手大長四寸以酒}
+  - {type: 'kr:newline', offset: 2528, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl222}
+  - {type: line-break, offset: 2528, content: '', id: KR5e0065_HFL_093-011a03}
+  - {type: indent, offset: 2528, content: 　, id: KR5e0065_krp_093-bkkind336}
+  - {type: variant, offset: 2529, length: 4, content: 樞主陰疝, CK-KZ: 升煮}
+  - {type: variant, offset: 2529, length: 4, content: 樞主陰疝, CK-KZ-jye: 升煮}
+  - {type: variant, offset: 2534, length: 3, content: 丸上下, CK-KZ: 沸去滓取桂一尺爲末內汁中調和一宿勿食旦頓服之温經湯治婦人}
+  - {type: variant, offset: 2534, length: 3, content: 丸上下, CK-KZ-jye: 沸去滓取桂一尺爲末內汁中調和一宿勿食旦頓服之温經湯治婦人}
+  - {type: 'kr:newline', offset: 2540, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl223}
+  - {type: line-break, offset: 2540, content: '', id: KR5e0065_HFL_093-011a04}
+  - {type: indent, offset: 2540, content: 　, id: KR5e0065_krp_093-bkkind337}
+  - {type: variant, offset: 2540, length: 0, content: '', CK-KZ: 方茯苓六兩土瓜根芍藥各三兩薏苡仁半斤右四味㕮咀以酒三升漬一宿旦加水七升煎取二升分再服半夏厚朴湯治婦人胸滿心下堅咽中帖帖如有炙肉臠吐之不出咽之不下方半夏一升厚朴三兩茯苓四兩生薑五兩蘇葉二兩右五味㕮咀以水七升煮取四升分四服日三夜一不瘥頓服一方無蘇葉生薑治婦人氣方平旦服烏牛尿日一止昆布圓治婦人胸中伏氣方昆布海藻芍藥桂心白石英欵冬花桑白皮人參各二兩栢子仁茯苓鍾乳各二兩半紫菀甘草各一兩乾薑一兩六銖吳茱萸五味子細辛各一兩半杏仁百枚橘皮蘇子各五合右二十味爲末蜜和丸如梧子酒服二十丸日再加至四十丸治婦人無故憂恚胸中迫塞氣不下方芍藥滑石黃連石膏山茱萸前胡各一兩六銖大黃麥門冬細辛生薑各一兩半夏十八銖桂心半兩右十二味爲末蜜丸如梧子酒服二十丸加至三十丸日三服婦人斷產方蠶子故紙方一尺燒爲末酒服之終身不產又方油煎水銀一日勿息空肚腹棗一枚永斷不損人治勞損產後無子}
+  - {type: page-break, offset: 2540, content: '', id: KR5e0065_CK-KZ_01p115b, image: JY147/CK-KZ_JY147_01p115b.png}
+  - {type: page-break, offset: 2540, content: '', id: KR5e0065_CK-KZ_01p116a, image: JY147/CK-KZ_JY147_01p116a.png}
+  - {type: page-break, offset: 2540, content: '', id: KR5e0065_CK-KZ_01p116b, image: JY147/CK-KZ_JY147_01p116b.png}
+  - {type: variant, offset: 2540, length: 0, content: '', CK-KZ-jye: 方茯苓六兩土瓜根芍藥各三兩薏苡仁半斤右四味㕮咀以酒三升漬一宿旦加水七升煎取二升分再服半夏厚朴湯治婦人胸滿心下堅咽中帖帖如有炙肉臠吐之不出咽之不下方半夏一升厚朴三兩茯苓四兩生薑五兩蘇葉二兩右五味㕮咀以水七升煮取四升分四服日三夜一不瘥頓服一方無蘇葉生薑治婦人氣方平旦服烏牛尿日一止昆布圓治婦人胸中伏氣方昆布海藻芍藥桂心白石英欵冬花桑白皮人參各二兩栢子仁茯苓鍾乳各二兩半紫菀甘草各一兩乾薑一兩六銖吳茱萸五味子細辛各一兩半杏仁百枚橘皮蘇子各五合右二十味爲末蜜和丸如梧子酒服二十丸日再加至四十丸治婦人無故憂恚胸中迫塞氣不下方芍藥滑石黃連石膏山茱萸前胡各一兩六銖大黃麥門冬細辛生薑各一兩半夏十八銖桂心半兩右十二味爲末蜜丸如梧子酒服二十丸加至三十丸日三服婦人斷產方蠶子故紙方一尺燒爲末酒服之終身不產又方油煎水銀一日勿息空肚腹棗一枚永斷不損人治勞損產後無子}
+  - {type: variant, offset: 2541, length: 2, content: 交石, CK-KZ: 中冷溢出子}
+  - {type: variant, offset: 2541, length: 2, content: 交石, CK-KZ-jye: 中冷溢出子}
+  - {type: indent, offset: 2542, content: 　, id: KR5e0065_krp_093-bkkind338}
+  - {type: variant, offset: 2544, length: 1, content: 主, CK-KZ: 閉積年不瘥身體寒冷方防風一}
+  - {type: variant, offset: 2544, length: 1, content: 主, CK-KZ-jye: 閉積年不瘥身體寒冷方防風一}
+  - {type: variant, offset: 2546, length: 0, content: '', CK-KZ: 半桔梗三十銖人參一兩菖蒲半夏丹參厚朴乾薑紫菀杜蘅各十八銖秦艽白歛牛膝沙參各半兩右十四味爲末白蜜和}
+  - {type: variant, offset: 2546, length: 0, content: '', CK-KZ-jye: 半桔梗三十銖人參一兩菖蒲半夏丹參厚朴乾薑紫菀杜蘅各十八銖秦艽白歛牛膝沙參各半兩右十四味爲末白蜜和}
+  - {type: variant, offset: 2547, length: 4, content: 騫又云石, CK-KZ: 如小豆食後服十五丸日三服不知增至二十丸有娠止夫不在勿服之服藥後七日方合陰陽五加酒治產後癖瘦玉}
+  - {type: variant, offset: 2547, length: 4, content: 騫又云石, CK-KZ-jye: 如小豆食後服十五丸日三服不知增至二十丸有娠止夫不在勿服之服藥後七日方合陰陽五加酒治產後癖瘦玉}
+  - {type: punctuation, offset: 2548, content: (, id: KR5e0065_krp_093-bkkpn157}
+  - {type: variant, offset: 2552, length: 1, content: 主, CK-KZ: 冷方五加皮枸杞子一升蛇床子一升杜仲一升乳床半斤乾地黃丹參各二兩乾薑三兩天門冬四兩右九味㕮咀以絹袋子盛酒三斗漬三宿一服五合日再稍加至十合佳治子門閉血聚}
+  - {type: page-break, offset: 2552, content: '', id: KR5e0065_CK-KZ_01p117a, image: JY147/CK-KZ_JY147_01p117a.png}
+  - {type: variant, offset: 2552, length: 1, content: 主, CK-KZ-jye: 冷方五加皮枸杞子一升蛇床子一升杜仲一升乳床半斤乾地黃丹參各二兩乾薑三兩天門冬四兩右九味㕮咀以絹袋子盛酒三斗漬三宿一服五合日再稍加至十合佳治子門閉血聚}
+  - {type: punctuation, offset: 2553, content: /, id: KR5e0065_krp_093-bkkpn158}
+  - {type: variant, offset: 2554, length: 3, content: 滿疝積, CK-KZ: 中生肉癥臟寒所致方乾漆半斤生地黃汁三升生牛膝汁一斤右三味先擣漆爲散內汁中攪微火煎爲丸如梧子}
+  - {type: variant, offset: 2554, length: 3, content: 滿疝積, CK-KZ-jye: 中生肉癥臟寒所致方乾漆半斤生地黃汁三升生牛膝汁一斤右三味先擣漆爲散內汁中攪微火煎爲丸如梧子}
+  - {type: punctuation, offset: 2557, content: ), id: KR5e0065_krp_093-bkkpn159}
+  - {type: 'kr:newline', offset: 2557, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl224}
+  - {type: line-break, offset: 2557, content: '', id: KR5e0065_HFL_093-011a05}
+  - {type: indent, offset: 2557, content: 　, id: KR5e0065_krp_093-bkkind339}
+  - {type: variant, offset: 2558, length: 1, content: 衝, CK-KZ: 酒}
+  - {type: variant, offset: 2558, length: 1, content: 衝, CK-KZ-jye: 酒}
+  - {type: variant, offset: 2559, length: 1, content: 主, CK-KZ: 服}
+  - {type: variant, offset: 2559, length: 1, content: 主, CK-KZ-jye: 服}
+  - {type: variant, offset: 2560, length: 1, content: 兩, CK-KZ: 三}
+  - {type: variant, offset: 2560, length: 1, content: 兩, CK-KZ-jye: 三}
+  - {type: variant, offset: 2562, length: 2, content: 騫縮, CK-KZ: 日再若覺}
+  - {type: variant, offset: 2562, length: 2, content: 騫縮, CK-KZ-jye: 日再若覺}
+  - {type: variant, offset: 2565, length: 30, content: 堅不得卧甲乙云環臍痛陰騫兩丸縮腹堅痛不得卧會陰陰頭寒行間主莖, CK-KZ: ''}
+  - {type: variant, offset: 2565, length: 30, content: 堅不得卧甲乙云環臍痛陰騫兩丸縮腹堅痛不得卧會陰陰頭寒行間主莖, CK-KZ-jye: ''}
+  - {type: punctuation, offset: 2569, content: (, id: KR5e0065_krp_093-bkkpn160}
+  - {type: punctuation, offset: 2573, content: /, id: KR5e0065_krp_093-bkkpn161}
+  - {type: punctuation, offset: 2577, content: ), id: KR5e0065_krp_093-bkkpn162}
+  - {type: 'kr:newline', offset: 2577, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl225}
+  - {type: line-break, offset: 2577, content: '', id: KR5e0065_HFL_093-011a06}
+  - {type: indent, offset: 2577, content: 　, id: KR5e0065_krp_093-bkkind340}
+  - {type: punctuation, offset: 2577, content: (, id: KR5e0065_krp_093-bkkpn163}
+  - {type: punctuation, offset: 2582, content: /, id: KR5e0065_krp_093-bkkpn164}
+  - {type: punctuation, offset: 2586, content: ), id: KR5e0065_krp_093-bkkpn165}
+  - {type: indent, offset: 2586, content: 　, id: KR5e0065_krp_093-bkkind341}
+  - {type: 'kr:newline', offset: 2591, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl226}
+  - {type: line-break, offset: 2591, content: '', id: KR5e0065_HFL_093-011a07}
+  - {type: indent, offset: 2591, content: 　, id: KR5e0065_krp_093-bkkind342}
+  - {type: variant, offset: 2597, length: 0, content: '', CK-KZ: 食後服之治產後勞玉門開而不閉方硫黃四兩吳茱萸一兩半菟絲子一兩六銖蛇床子一兩右四味爲散以水一升煎二方寸匕洗玉門日再洗治產後}
+  - {type: page-break, offset: 2597, content: '', id: KR5e0065_CK-KZ_01p117b, image: JY147/CK-KZ_JY147_01p117b.png}
+  - {type: variant, offset: 2597, length: 0, content: '', CK-KZ-jye: 食後服之治產後勞玉門開而不閉方硫黃四兩吳茱萸一兩半菟絲子一兩六銖蛇床子一兩右四味爲散以水一升煎二方寸匕洗玉門日再洗治產後}
+  - {type: variant, offset: 2598, length: 2, content: 谷主, CK-KZ: 道開不閉方石灰一斗𤎅令燒草以水二斗投之適寒温入汁中坐漬之須臾復易坐如常法此方已効千金不傳黃芩散治婦人}
+  - {type: variant, offset: 2598, length: 2, content: 谷主, CK-KZ-jye: 道開不閉方石灰一斗𤎅令燒草以水二斗投之適寒温入汁中坐漬之須臾復易坐如常法此方已効千金不傳黃芩散治婦人}
+  - {type: variant, offset: 2601, length: 1, content: 痿, CK-KZ: 脫方黃芩蝟皮當歸各半兩芍藥一兩牡蠣竹皮各二兩半狐莖一具千金翼用松皮右七味治下篩飲服方寸匕日三禁舉重房勞冷食硫黃散治同前硫黃烏澤魚骨各半兩五味子三銖右三味治下篩以粉其上良日再三粉之當歸散治同前當歸黃芩各二兩蝟皮半兩牡蠣二兩半芍藥一兩六銖右五味治下篩酒服方寸匕日三服禁舉重良治產後陰下脫方蛇床子一升布裹炙熨之亦治產後陰中痛又方燒人屎爲末酒服方寸匕日三又方燒弊箒頭爲灰酒服方寸匕又方鼈頭五枚燒末以井花水服方寸匕日三又方皂莢半兩半夏大黃細辛各十八銖蛇床子三銖右五味治下篩用薄絹囊盛大如指內陰中日二易即瘥又方吳茱萸蜀椒各一升戎鹽如雞子大右三味皆熬令變色爲末以綿裹如半雞子大內陰中日一易二十日瘥治婦人陰下脫若脫肛方羊脂煎訖適冷暖取塗上以鐵精傅脂上多少令調以火炙布令暖熨肛上漸推內之然後末磁石酒服方寸匕日三治陰下挺出方蜀椒廣濟方}
+  - {type: page-break, offset: 2601, content: '', id: KR5e0065_CK-KZ_01p118a, image: JY147/CK-KZ_JY147_01p118a.png}
+  - {type: page-break, offset: 2601, content: '', id: KR5e0065_CK-KZ_01p118b, image: JY147/CK-KZ_JY147_01p118b.png}
+  - {type: page-break, offset: 2601, content: '', id: KR5e0065_CK-KZ_01p119a, image: JY147/CK-KZ_JY147_01p119a.png}
+  - {type: variant, offset: 2601, length: 1, content: 痿, CK-KZ-jye: 脫方黃芩蝟皮當歸各半兩芍藥一兩牡蠣竹皮各二兩半狐莖一具千金翼用松皮右七味治下篩飲服方寸匕日三禁舉重房勞冷食硫黃散治同前硫黃烏澤魚骨各半兩五味子三銖右三味治下篩以粉其上良日再三粉之當歸散治同前當歸黃芩各二兩蝟皮半兩牡蠣二兩半芍藥一兩六銖右五味治下篩酒服方寸匕日三服禁舉重良治產後陰下脫方蛇床子一升布裹炙熨之亦治產後陰中痛又方燒人屎爲末酒服方寸匕日三又方燒弊箒頭爲灰酒服方寸匕又方鼈頭五枚燒末以井花水服方寸匕日三又方皂莢半兩半夏大黃細辛各十八銖蛇床子三銖右五味治下篩用薄絹囊盛大如指內陰中日二易即瘥又方吳茱萸蜀椒各一升戎鹽如雞子大右三味皆熬令變色爲末以綿裹如半雞子大內陰中日一易二十日瘥治婦人陰下脫若脫肛方羊脂煎訖適冷暖取塗上以鐵精傅脂上多少令調以火炙布令暖熨肛上漸推內之然後末磁石酒服方寸匕日三治陰下挺出方蜀椒廣濟方}
+  - {type: variant, offset: 2604, length: 4, content: 小腹急引, CK-KZ: 烏頭白芨各半兩右三味治末以方寸匕綿裹內}
+  - {type: variant, offset: 2604, length: 4, content: 小腹急引, CK-KZ-jye: 烏頭白芨各半兩右三味治末以方寸匕綿裹內}
+  - {type: 'kr:newline', offset: 2606, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl227}
+  - {type: line-break, offset: 2606, content: '', id: KR5e0065_HFL_093-011a08}
+  - {type: indent, offset: 2606, content: 　, id: KR5e0065_krp_093-bkkind343}
+  - {type: variant, offset: 2609, length: 23, content: 内廉痛雜病第七論一首膏肓輸無所不治主羸瘦虚損夢, CK-KZ: ''}
+  - {type: variant, offset: 2609, length: 23, content: 内廉痛雜病第七論一首膏肓輸無所不治主羸瘦虚損夢, CK-KZ-jye: ''}
+  - {type: substitution, offset: 2609, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 2612, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl228}
+  - {type: line-break, offset: 2612, content: '', id: KR5e0065_HFL_093-011a09}
+  - {type: indent, offset: 2612, content: 　　　, id: KR5e0065_krp_093-bkkind344}
+  - {type: punctuation, offset: 2616, content: (, id: KR5e0065_krp_093-bkkpn166}
+  - {type: punctuation, offset: 2618, content: /, id: KR5e0065_krp_093-bkkpn167}
+  - {type: punctuation, offset: 2619, content: ), id: KR5e0065_krp_093-bkkpn168}
+  - {type: 'kr:newline', offset: 2619, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl229}
+  - {type: line-break, offset: 2619, content: '', id: KR5e0065_HFL_093-011a10}
+  - {type: substitution, offset: 2629, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4533}}
+  - {type: variant, offset: 2633, length: 65, content: 失精上氣欬逆狂惑忘誤取穴法令人正坐曲脊伸兩手以臂著膝前令正直手大指與膝頭齊以物支肘勿令臂得動摇從胛骨上角摸索至脾骨下頭其間當有四肋, CK-KZ: 入}
+  - {type: variant, offset: 2633, length: 65, content: 失精上氣欬逆狂惑忘誤取穴法令人正坐曲脊伸兩手以臂著膝前令正直手大指與膝頭齊以物支肘勿令臂得動摇從胛骨上角摸索至脾骨下頭其間當有四肋, CK-KZ-jye: 入}
+  - {type: 'kr:newline', offset: 2636, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl230}
+  - {type: page-break, offset: 2636, content: '', id: KR5e0065_HFL_093-011b, image: hfl/0820/0820-147.png}
+  - {type: 'kr:newline', offset: 2636, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl231}
+  - {type: line-break, offset: 2636, content: '', id: KR5e0065_HFL_093-011b01}
+  - {type: substitution, offset: 2637, original: 欬, replacement: 咳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0731}}
+  - {type: 'kr:newline', offset: 2653, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl232}
+  - {type: line-break, offset: 2653, content: '', id: KR5e0065_HFL_093-011b02}
+  - {type: 'kr:newline', offset: 2670, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl233}
+  - {type: line-break, offset: 2670, content: '', id: KR5e0065_HFL_093-011b03}
+  - {type: substitution, offset: 2679, original: 摇, replacement: 搖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3701}}
+  - {type: 'kr:newline', offset: 2687, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl234}
+  - {type: line-break, offset: 2687, content: '', id: KR5e0065_HFL_093-011b04}
+  - {type: variant, offset: 2699, length: 287, content: 間灸中間依脾骨之裏肋間空去脾骨容側指許摩𦛗肉之表肋間空處按之自覺牽引胷户中灸兩脾中各一處至六百壯多至千壯當覺氣下礱礱然如流水狀亦當有所下出若無停痰宿疾則無所下也若病人已困不能正坐當令側卧挽上臂令前求取穴灸之也求穴大較以右手從右肩上拄指頭表所不及者是也左手亦然乃以前法灸之若不能久正坐當伸兩臂者亦可伏衣襆上伸兩臂令人挽兩脾骨使相離不爾脾骨覆穴不可得也所伏衣襆當令大小常定不爾則失其穴也此灸訖後令人陽氣康盛當消息以自補養取身體平復其穴近第五椎相準望取之論曰昔秦緩不救晋侯之疾以其在膏之上肓之下針藥所不及即此穴是也時人拙不能求得此穴所以宿痾難遣若能用心方便求得灸之無疾不愈矣三里主, CK-KZ: 寸}
+  - {type: variant, offset: 2699, length: 287, content: 間灸中間依脾骨之裏肋間空去脾骨容側指許摩𦛗肉之表肋間空處按之自覺牽引胷户中灸兩脾中各一處至六百壯多至千壯當覺氣下礱礱然如流水狀亦當有所下出若無停痰宿疾則無所下也若病人已困不能正坐當令側卧挽上臂令前求取穴灸之也求穴大較以右手從右肩上拄指頭表所不及者是也左手亦然乃以前法灸之若不能久正坐當伸兩臂者亦可伏衣襆上伸兩臂令人挽兩脾骨使相離不爾脾骨覆穴不可得也所伏衣襆當令大小常定不爾則失其穴也此灸訖後令人陽氣康盛當消息以自補養取身體平復其穴近第五椎相準望取之論曰昔秦緩不救晋侯之疾以其在膏之上肓之下針藥所不及即此穴是也時人拙不能求得此穴所以宿痾難遣若能用心方便求得灸之無疾不愈矣三里主, CK-KZ-jye: 寸}
+  - {type: 'kr:newline', offset: 2704, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl235}
+  - {type: line-break, offset: 2704, content: '', id: KR5e0065_HFL_093-011b05}
+  - {type: 'kr:newline', offset: 2721, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl236}
+  - {type: line-break, offset: 2721, content: '', id: KR5e0065_HFL_093-011b06}
+  - {type: substitution, offset: 2733, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 2738, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl237}
+  - {type: line-break, offset: 2738, content: '', id: KR5e0065_HFL_093-011b07}
+  - {type: 'kr:newline', offset: 2755, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl238}
+  - {type: line-break, offset: 2755, content: '', id: KR5e0065_HFL_093-011b08}
+  - {type: 'kr:newline', offset: 2772, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl239}
+  - {type: line-break, offset: 2772, content: '', id: KR5e0065_HFL_093-011b09}
+  - {type: 'kr:newline', offset: 2789, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl240}
+  - {type: line-break, offset: 2789, content: '', id: KR5e0065_HFL_093-011b10}
+  - {type: 'kr:newline', offset: 2806, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl241}
+  - {type: page-break, offset: 2806, content: '', id: KR5e0065_HFL_093-012a, image: hfl/0820/0820-148.png}
+  - {type: 'kr:newline', offset: 2806, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl242}
+  - {type: line-break, offset: 2806, content: '', id: KR5e0065_HFL_093-012a01}
+  - {type: page-break, offset: 2806, content: '', id: KR5e0065_SJB_095-260596c, image: sjb/26/260596c.png}
+  - {type: 'kr:newline', offset: 2823, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl243}
+  - {type: line-break, offset: 2823, content: '', id: KR5e0065_HFL_093-012a02}
+  - {type: 'kr:newline', offset: 2840, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl244}
+  - {type: line-break, offset: 2840, content: '', id: KR5e0065_HFL_093-012a03}
+  - {type: 'kr:newline', offset: 2857, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl245}
+  - {type: line-break, offset: 2857, content: '', id: KR5e0065_HFL_093-012a04}
+  - {type: 'kr:newline', offset: 2874, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl246}
+  - {type: line-break, offset: 2874, content: '', id: KR5e0065_HFL_093-012a05}
+  - {type: 'kr:newline', offset: 2891, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl247}
+  - {type: line-break, offset: 2891, content: '', id: KR5e0065_HFL_093-012a06}
+  - {type: 'kr:newline', offset: 2908, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl248}
+  - {type: line-break, offset: 2908, content: '', id: KR5e0065_HFL_093-012a07}
+  - {type: 'kr:newline', offset: 2923, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl249}
+  - {type: line-break, offset: 2923, content: '', id: KR5e0065_HFL_093-012a08}
+  - {type: 'kr:newline', offset: 2940, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl250}
+  - {type: line-break, offset: 2940, content: '', id: KR5e0065_HFL_093-012a09}
+  - {type: 'kr:newline', offset: 2957, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl251}
+  - {type: line-break, offset: 2957, content: '', id: KR5e0065_HFL_093-012a10}
+  - {type: 'kr:newline', offset: 2974, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl252}
+  - {type: page-break, offset: 2974, content: '', id: KR5e0065_HFL_093-012b, image: hfl/0820/0820-149.png}
+  - {type: 'kr:newline', offset: 2974, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl253}
+  - {type: line-break, offset: 2974, content: '', id: KR5e0065_HFL_093-012b01}
+  - {type: 'kr:newline', offset: 2983, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl254}
+  - {type: line-break, offset: 2983, content: '', id: KR5e0065_HFL_093-012b02}
+  - {type: variant, offset: 2988, length: 6, content: 寒脹滿腸鳴腹, CK-KZ: 熱易之日一度明旦乃復著七日愈當歸湯治產後臟中風冷陰腫}
+  - {type: variant, offset: 2988, length: 6, content: 寒脹滿腸鳴腹, CK-KZ-jye: 熱易之日一度明旦乃復著七日愈當歸湯治產後臟中風冷陰腫}
+  - {type: variant, offset: 2995, length: 10, content: 胷腹中瘀血小腹脹皮腫, CK-KZ: 方當歸獨活白芷地榆各三兩敗醬金不用礬石各二兩右六味以水一斗半煮取五升適冷暖稍稍洗}
+  - {type: variant, offset: 2995, length: 10, content: 胷腹中瘀血小腹脹皮腫, CK-KZ-jye: 方當歸獨活白芷地榆各三兩敗醬金不用礬石各二兩右六味以水一斗半煮取五升適冷暖稍稍洗}
+  - {type: substitution, offset: 2995, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 3000, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl255}
+  - {type: line-break, offset: 3000, content: '', id: KR5e0065_HFL_093-012b03}
+  - {type: variant, offset: 3006, length: 40, content: 氣不足少腹堅熱病汗不出喜嘔口苦壯熱身反折口噤鼓頷腰痛不可以顧顧而有所見喜悲上下求, CK-KZ: 日三又方熟擣桃仁傅}
+  - {type: variant, offset: 3006, length: 40, content: 氣不足少腹堅熱病汗不出喜嘔口苦壯熱身反折口噤鼓頷腰痛不可以顧顧而有所見喜悲上下求, CK-KZ-jye: 日三又方熟擣桃仁傅}
+  - {type: 'kr:newline', offset: 3017, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl256}
+  - {type: line-break, offset: 3017, content: '', id: KR5e0065_HFL_093-012b04}
+  - {type: 'kr:newline', offset: 3034, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl257}
+  - {type: line-break, offset: 3034, content: '', id: KR5e0065_HFL_093-012b05}
+  - {type: variant, offset: 3047, length: 83, content: 口僻乳腫喉痺不能言胃氣不足久泄利食不化脅下柱滿不能久立膝痿寒熱中消穀苦飢腹熱身煩狂言乳癰喜噫惡聞食臭狂歌妄笑恐怒大駡霍亂遺尿失氣陽厥悽悽惡寒頭眩小便不利喜噦凡此等疾皆, CK-KZ: 良日三度}
+  - {type: variant, offset: 3047, length: 83, content: 口僻乳腫喉痺不能言胃氣不足久泄利食不化脅下柱滿不能久立膝痿寒熱中消穀苦飢腹熱身煩狂言乳癰喜噫惡聞食臭狂歌妄笑恐怒大駡霍亂遺尿失氣陽厥悽悽惡寒頭眩小便不利喜噦凡此等疾皆, CK-KZ-jye: 良日三度}
+  - {type: 'kr:newline', offset: 3051, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl258}
+  - {type: line-break, offset: 3051, content: '', id: KR5e0065_HFL_093-012b06}
+  - {type: 'kr:newline', offset: 3068, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl259}
+  - {type: line-break, offset: 3068, content: '', id: KR5e0065_HFL_093-012b07}
+  - {type: 'kr:newline', offset: 3085, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl260}
+  - {type: line-break, offset: 3085, content: '', id: KR5e0065_HFL_093-012b08}
+  - {type: 'kr:newline', offset: 3102, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl261}
+  - {type: line-break, offset: 3102, content: '', id: KR5e0065_HFL_093-012b09}
+  - {type: substitution, offset: 3104, original: 駡, replacement: 罵, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3546}}
+  - {type: 'kr:newline', offset: 3119, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl262}
+  - {type: line-break, offset: 3119, content: '', id: KR5e0065_HFL_093-012b10}
+  - {type: variant, offset: 3131, length: 133, content: 刺之多至五百壯少至二三百壯涌泉主喜喘喉痺身熱痛脊脇相引忽忽喜忘陰痺腹脹腰痛大便難肩背頸項痛時眩男子如蠱女子如阻身體腰脊如解不欲食喘逆足下清至膝咽中痛不可内食瘖不能言小便不利小腹痛風入腸中癲疾俠臍痛急胷脇柱滿痛衂不止五疝指端盡痛足不踐地凡此諸疾皆主之婦人病第八小腹堅痛, CK-KZ: 法}
+  - {type: variant, offset: 3131, length: 133, content: 刺之多至五百壯少至二三百壯涌泉主喜喘喉痺身熱痛脊脇相引忽忽喜忘陰痺腹脹腰痛大便難肩背頸項痛時眩男子如蠱女子如阻身體腰脊如解不欲食喘逆足下清至膝咽中痛不可内食瘖不能言小便不利小腹痛風入腸中癲疾俠臍痛急胷脇柱滿痛衂不止五疝指端盡痛足不踐地凡此諸疾皆主之婦人病第八小腹堅痛, CK-KZ-jye: 法}
+  - {type: 'kr:newline', offset: 3136, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl263}
+  - {type: page-break, offset: 3136, content: '', id: KR5e0065_HFL_093-013a, image: hfl/0820/0820-150.png}
+  - {type: 'kr:newline', offset: 3136, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl264}
+  - {type: line-break, offset: 3136, content: '', id: KR5e0065_HFL_093-013a01}
+  - {type: page-break, offset: 3136, content: '', id: KR5e0065_SJB_095-260597a, image: sjb/26/260597a.png}
+  - {type: 'kr:newline', offset: 3144, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl265}
+  - {type: line-break, offset: 3144, content: '', id: KR5e0065_HFL_093-013a02}
+  - {type: substitution, offset: 3155, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: 'kr:newline', offset: 3161, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl266}
+  - {type: line-break, offset: 3161, content: '', id: KR5e0065_HFL_093-013a03}
+  - {type: 'kr:newline', offset: 3178, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl267}
+  - {type: line-break, offset: 3178, content: '', id: KR5e0065_HFL_093-013a04}
+  - {type: 'kr:newline', offset: 3195, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl268}
+  - {type: line-break, offset: 3195, content: '', id: KR5e0065_HFL_093-013a05}
+  - {type: substitution, offset: 3207, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3212, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl269}
+  - {type: line-break, offset: 3212, content: '', id: KR5e0065_HFL_093-013a06}
+  - {type: 'kr:newline', offset: 3229, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl270}
+  - {type: line-break, offset: 3229, content: '', id: KR5e0065_HFL_093-013a07}
+  - {type: substitution, offset: 3230, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: substitution, offset: 3231, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
+  - {type: substitution, offset: 3235, original: 衂, replacement: 衄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1960}}
+  - {type: 'kr:newline', offset: 3246, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl271}
+  - {type: line-break, offset: 3246, content: '', id: KR5e0065_HFL_093-013a08}
+  - {type: 'kr:newline', offset: 3255, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl272}
+  - {type: line-break, offset: 3255, content: '', id: KR5e0065_HFL_093-013a09}
+  - {type: indent, offset: 3255, content: 　　　, id: KR5e0065_krp_093-bkkind345}
+  - {type: 'kr:newline', offset: 3260, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl273}
+  - {type: line-break, offset: 3260, content: '', id: KR5e0065_HFL_093-013a10}
+  - {type: variant, offset: 3267, length: 21, content: 通刺帶脉入六分灸五壯在季肋端一寸八分端一作, CK-KZ: 利賁豚上}
+  - {type: variant, offset: 3267, length: 21, content: 通刺帶脉入六分灸五壯在季肋端一寸八分端一作, CK-KZ-jye: 利賁豚上}
+  - {type: 'kr:newline', offset: 3277, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl274}
+  - {type: page-break, offset: 3277, content: '', id: KR5e0065_HFL_093-013b, image: hfl/0820/0820-151.png}
+  - {type: 'kr:newline', offset: 3277, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl275}
+  - {type: line-break, offset: 3277, content: '', id: KR5e0065_HFL_093-013b01}
+  - {type: punctuation, offset: 3285, content: (, id: KR5e0065_krp_093-bkkpn169}
+  - {type: punctuation, offset: 3287, content: /, id: KR5e0065_krp_093-bkkpn170}
+  - {type: punctuation, offset: 3289, content: ), id: KR5e0065_krp_093-bkkpn171}
+  - {type: 'kr:newline', offset: 3289, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl276}
+  - {type: line-break, offset: 3289, content: '', id: KR5e0065_HFL_093-013b02}
+  - {type: variant, offset: 3289, length: 122, content: 漏下若血閉不通逆氣脹刺血海入五分灸五壯在膝臏上内廉白肉際二寸中漏血小腹脹滿如阻體寒熱腹遍腫刺陰谷入四分灸三壯在膝内輔骨後大筋之下小筋之上屈膝乃得之甲乙云漏血小便黄陰谷主之女子疝瘕按之如以湯沃兩股中小腹腫陰挺出痛經水來下陰中腫或癢漉青汁如葵羹血閉, CK-KZ: 并}
+  - {type: variant, offset: 3289, length: 122, content: 漏下若血閉不通逆氣脹刺血海入五分灸五壯在膝臏上内廉白肉際二寸中漏血小腹脹滿如阻體寒熱腹遍腫刺陰谷入四分灸三壯在膝内輔骨後大筋之下小筋之上屈膝乃得之甲乙云漏血小便黄陰谷主之女子疝瘕按之如以湯沃兩股中小腹腫陰挺出痛經水來下陰中腫或癢漉青汁如葵羹血閉, CK-KZ-jye: 并}
+  - {type: 'kr:newline', offset: 3306, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl277}
+  - {type: line-break, offset: 3306, content: '', id: KR5e0065_HFL_093-013b03}
+  - {type: substitution, offset: 3312, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3320, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl278}
+  - {type: line-break, offset: 3320, content: '', id: KR5e0065_HFL_093-013b04}
+  - {type: 'kr:newline', offset: 3337, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl279}
+  - {type: line-break, offset: 3337, content: '', id: KR5e0065_HFL_093-013b05}
+  - {type: substitution, offset: 3345, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3354, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl280}
+  - {type: line-break, offset: 3354, content: '', id: KR5e0065_HFL_093-013b06}
+  - {type: punctuation, offset: 3362, content: (, id: KR5e0065_krp_093-bkkpn172}
+  - {type: punctuation, offset: 3368, content: /, id: KR5e0065_krp_093-bkkpn173}
+  - {type: substitution, offset: 3369, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: punctuation, offset: 3374, content: ), id: KR5e0065_krp_093-bkkpn174}
+  - {type: 'kr:newline', offset: 3374, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl281}
+  - {type: line-break, offset: 3374, content: '', id: KR5e0065_HFL_093-013b07}
+  - {type: 'kr:newline', offset: 3391, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl282}
+  - {type: line-break, offset: 3391, content: '', id: KR5e0065_HFL_093-013b08}
+  - {type: 'kr:newline', offset: 3408, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl283}
+  - {type: line-break, offset: 3408, content: '', id: KR5e0065_HFL_093-013b09}
+  - {type: variant, offset: 3413, length: 6, content: 不嗜食刺曲泉, CK-KZ: 灸四滿三十壯穴}
+  - {type: variant, offset: 3413, length: 6, content: 不嗜食刺曲泉, CK-KZ-jye: 灸四滿三十壯穴}
+  - {type: variant, offset: 3420, length: 138, content: 膝内輔骨下大筋上小筋下陷中屈膝乃得之刺入六分灸三壯疝瘕按之如以湯沃股内至膝飱泄陰中痛小腹痛堅急重下濕不嗜食刺陰陵泉入二分灸三壯在膝下内側輔骨下陷中伸足乃得之經逆四肢淫濼陰暴跳疝小腹偏痛刺陰蹻入三分灸三壯在内踝下容爪甲即照海穴也小腹大字難嗌乾嗜飲俠臍疝刺中封入四分灸三壯在内踝前, CK-KZ: 丹田兩邊相去各}
+  - {type: variant, offset: 3420, length: 138, content: 膝内輔骨下大筋上小筋下陷中屈膝乃得之刺入六分灸三壯疝瘕按之如以湯沃股内至膝飱泄陰中痛小腹痛堅急重下濕不嗜食刺陰陵泉入二分灸三壯在膝下内側輔骨下陷中伸足乃得之經逆四肢淫濼陰暴跳疝小腹偏痛刺陰蹻入三分灸三壯在内踝下容爪甲即照海穴也小腹大字難嗌乾嗜飲俠臍疝刺中封入四分灸三壯在内踝前, CK-KZ-jye: 丹田兩邊相去各}
+  - {type: substitution, offset: 3421, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3425, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl284}
+  - {type: line-break, offset: 3425, content: '', id: KR5e0065_HFL_093-013b10}
+  - {type: 'kr:newline', offset: 3442, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl285}
+  - {type: page-break, offset: 3442, content: '', id: KR5e0065_HFL_093-014a, image: hfl/0820/0820-152.png}
+  - {type: 'kr:newline', offset: 3442, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl286}
+  - {type: line-break, offset: 3442, content: '', id: KR5e0065_HFL_093-014a01}
+  - {type: page-break, offset: 3442, content: '', id: KR5e0065_SJB_095-260597b, image: sjb/26/260597b.png}
+  - {type: 'kr:newline', offset: 3445, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl287}
+  - {type: line-break, offset: 3445, content: '', id: KR5e0065_HFL_093-014a02}
+  - {type: substitution, offset: 3454, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3462, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl288}
+  - {type: line-break, offset: 3462, content: '', id: KR5e0065_HFL_093-014a03}
+  - {type: 'kr:newline', offset: 3479, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl289}
+  - {type: line-break, offset: 3479, content: '', id: KR5e0065_HFL_093-014a04}
+  - {type: substitution, offset: 3486, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3496, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl290}
+  - {type: line-break, offset: 3496, content: '', id: KR5e0065_HFL_093-014a05}
+  - {type: 'kr:newline', offset: 3498, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl291}
+  - {type: line-break, offset: 3498, content: '', id: KR5e0065_HFL_093-014a06}
+  - {type: 'kr:newline', offset: 3515, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl292}
+  - {type: line-break, offset: 3515, content: '', id: KR5e0065_HFL_093-014a07}
+  - {type: substitution, offset: 3522, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: punctuation, offset: 3528, content: (, id: KR5e0065_krp_093-bkkpn175}
+  - {type: punctuation, offset: 3531, content: /, id: KR5e0065_krp_093-bkkpn176}
+  - {type: punctuation, offset: 3533, content: ), id: KR5e0065_krp_093-bkkpn177}
+  - {type: 'kr:newline', offset: 3533, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl293}
+  - {type: line-break, offset: 3533, content: '', id: KR5e0065_HFL_093-014a08}
+  - {type: 'kr:newline', offset: 3550, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl294}
+  - {type: line-break, offset: 3550, content: '', id: KR5e0065_HFL_093-014a09}
+  - {type: substitution, offset: 3555, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: variant, offset: 3561, length: 396, content: 伸足取之女子不字陰暴出經漏刺然谷入三分灸三壯在足内踝前起大骨下陷中字難若胞衣不出泄風從頭至足刺崑崙入五分灸三壯在足外踝後跟骨上月事不利見赤白而有身反敗陰寒刺行間入六分灸三壯在足大趾間動應手月閉溺赤脊强互引反折汗不出刺腰輸入二寸留七呼灸三壯在第二十一椎節下間絶子瘧寒熱陰挺岀不禁白瀝痓脊反折刺上窌入三寸留七呼灸三壯在第一空腰髁下一寸俠脊赤白瀝心下積脹腰痛不可俯仰刺次窌入三寸留七呼灸三壯在第二空俠脊陷中赤淫時白氣癃月事少刺中窌入二寸留七呼灸三壯在第三空俠脊陷中下蒼汁不禁赤瀝陰中癢痛引小腹控䏚不可以俛仰刺腰尻交者兩胂上以月生死爲痏數發刺立已一云下窌腸鳴泄注刺下窌入二寸留七呼灸三壯在第四空俠脊陷中赤白裏急瘈瘲刺五樞入一寸灸五壯在帶脉下三寸拘攣腹滿疝月水不下乳餘疾絶子陰癢奔豚上䐜腹堅痛下引陰中不得小便刺陰交入八分灸五壯在臍下一寸腹滿疝積乳餘疾絶子陰癢奔豚上䐜小腹堅痛下引陰中不得小便刺石門入五分, CK-KZ: 丹田}
+  - {type: variant, offset: 3561, length: 396, content: 伸足取之女子不字陰暴出經漏刺然谷入三分灸三壯在足内踝前起大骨下陷中字難若胞衣不出泄風從頭至足刺崑崙入五分灸三壯在足外踝後跟骨上月事不利見赤白而有身反敗陰寒刺行間入六分灸三壯在足大趾間動應手月閉溺赤脊强互引反折汗不出刺腰輸入二寸留七呼灸三壯在第二十一椎節下間絶子瘧寒熱陰挺岀不禁白瀝痓脊反折刺上窌入三寸留七呼灸三壯在第一空腰髁下一寸俠脊赤白瀝心下積脹腰痛不可俯仰刺次窌入三寸留七呼灸三壯在第二空俠脊陷中赤淫時白氣癃月事少刺中窌入二寸留七呼灸三壯在第三空俠脊陷中下蒼汁不禁赤瀝陰中癢痛引小腹控䏚不可以俛仰刺腰尻交者兩胂上以月生死爲痏數發刺立已一云下窌腸鳴泄注刺下窌入二寸留七呼灸三壯在第四空俠脊陷中赤白裏急瘈瘲刺五樞入一寸灸五壯在帶脉下三寸拘攣腹滿疝月水不下乳餘疾絶子陰癢奔豚上䐜腹堅痛下引陰中不得小便刺陰交入八分灸五壯在臍下一寸腹滿疝積乳餘疾絶子陰癢奔豚上䐜小腹堅痛下引陰中不得小便刺石門入五分, CK-KZ-jye: 丹田}
+  - {type: 'kr:newline', offset: 3565, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl295}
+  - {type: line-break, offset: 3565, content: '', id: KR5e0065_HFL_093-014a10}
+  - {type: 'kr:newline', offset: 3582, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl296}
+  - {type: page-break, offset: 3582, content: '', id: KR5e0065_HFL_093-014b, image: hfl/0820/0820-153.png}
+  - {type: 'kr:newline', offset: 3582, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl297}
+  - {type: line-break, offset: 3582, content: '', id: KR5e0065_HFL_093-014b01}
+  - {type: substitution, offset: 3585, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3594, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl298}
+  - {type: line-break, offset: 3594, content: '', id: KR5e0065_HFL_093-014b02}
+  - {type: 'kr:newline', offset: 3611, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl299}
+  - {type: line-break, offset: 3611, content: '', id: KR5e0065_HFL_093-014b03}
+  - {type: 'kr:newline', offset: 3624, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl300}
+  - {type: line-break, offset: 3624, content: '', id: KR5e0065_HFL_093-014b04}
+  - {type: 'kr:newline', offset: 3641, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl301}
+  - {type: line-break, offset: 3641, content: '', id: KR5e0065_HFL_093-014b05}
+  - {type: 'kr:newline', offset: 3655, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl302}
+  - {type: line-break, offset: 3655, content: '', id: KR5e0065_HFL_093-014b06}
+  - {type: 'kr:newline', offset: 3672, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl303}
+  - {type: line-break, offset: 3672, content: '', id: KR5e0065_HFL_093-014b07}
+  - {type: 'kr:newline', offset: 3689, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl304}
+  - {type: line-break, offset: 3689, content: '', id: KR5e0065_HFL_093-014b08}
+  - {type: substitution, offset: 3696, original: 岀, replacement: 出, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3195}}
+  - {type: 'kr:newline', offset: 3706, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl305}
+  - {type: line-break, offset: 3706, content: '', id: KR5e0065_HFL_093-014b09}
+  - {type: substitution, offset: 3707, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: 'kr:newline', offset: 3723, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl306}
+  - {type: line-break, offset: 3723, content: '', id: KR5e0065_HFL_093-014b10}
+  - {type: 'kr:newline', offset: 3728, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl307}
+  - {type: page-break, offset: 3728, content: '', id: KR5e0065_HFL_093-015a, image: hfl/0820/0820-154.png}
+  - {type: 'kr:newline', offset: 3728, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl308}
+  - {type: line-break, offset: 3728, content: '', id: KR5e0065_HFL_093-015a01}
+  - {type: page-break, offset: 3728, content: '', id: KR5e0065_SJB_095-260597c, image: sjb/26/260597c.png}
+  - {type: substitution, offset: 3743, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: 'kr:newline', offset: 3745, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl309}
+  - {type: line-break, offset: 3745, content: '', id: KR5e0065_HFL_093-015a02}
+  - {type: 'kr:newline', offset: 3761, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl310}
+  - {type: line-break, offset: 3761, content: '', id: KR5e0065_HFL_093-015a03}
+  - {type: substitution, offset: 3772, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: 'kr:newline', offset: 3778, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl311}
+  - {type: line-break, offset: 3778, content: '', id: KR5e0065_HFL_093-015a04}
+  - {type: 'kr:newline', offset: 3790, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl312}
+  - {type: line-break, offset: 3790, content: '', id: KR5e0065_HFL_093-015a05}
+  - {type: 'kr:newline', offset: 3807, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl313}
+  - {type: line-break, offset: 3807, content: '', id: KR5e0065_HFL_093-015a06}
+  - {type: substitution, offset: 3809, original: 俛, replacement: 俯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0948}}
+  - {type: substitution, offset: 3823, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
+  - {type: 'kr:newline', offset: 3824, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl314}
+  - {type: line-break, offset: 3824, content: '', id: KR5e0065_HFL_093-015a07}
+  - {type: punctuation, offset: 3830, content: (, id: KR5e0065_krp_093-bkkpn178}
+  - {type: punctuation, offset: 3832, content: /, id: KR5e0065_krp_093-bkkpn179}
+  - {type: substitution, offset: 3833, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: punctuation, offset: 3834, content: ), id: KR5e0065_krp_093-bkkpn180}
+  - {type: 'kr:newline', offset: 3834, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl315}
+  - {type: line-break, offset: 3834, content: '', id: KR5e0065_HFL_093-015a08}
+  - {type: substitution, offset: 3840, original: 窌, replacement: 窖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3308}}
+  - {type: 'kr:newline', offset: 3851, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl316}
+  - {type: line-break, offset: 3851, content: '', id: KR5e0065_HFL_093-015a09}
+  - {type: 'kr:newline', offset: 3858, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl317}
+  - {type: line-break, offset: 3858, content: '', id: KR5e0065_HFL_093-015a10}
+  - {type: 'kr:newline', offset: 3875, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl318}
+  - {type: page-break, offset: 3875, content: '', id: KR5e0065_HFL_093-015b, image: hfl/0820/0820-155.png}
+  - {type: 'kr:newline', offset: 3875, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl319}
+  - {type: line-break, offset: 3875, content: '', id: KR5e0065_HFL_093-015b01}
+  - {type: 'kr:newline', offset: 3879, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl320}
+  - {type: line-break, offset: 3879, content: '', id: KR5e0065_HFL_093-015b02}
+  - {type: 'kr:newline', offset: 3896, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl321}
+  - {type: line-break, offset: 3896, content: '', id: KR5e0065_HFL_093-015b03}
+  - {type: 'kr:newline', offset: 3913, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl322}
+  - {type: line-break, offset: 3913, content: '', id: KR5e0065_HFL_093-015b04}
+  - {type: 'kr:newline', offset: 3924, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl323}
+  - {type: line-break, offset: 3924, content: '', id: KR5e0065_HFL_093-015b05}
+  - {type: 'kr:newline', offset: 3941, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl324}
+  - {type: line-break, offset: 3941, content: '', id: KR5e0065_HFL_093-015b06}
+  - {type: 'kr:newline', offset: 3958, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl325}
+  - {type: line-break, offset: 3958, content: '', id: KR5e0065_HFL_093-015b07}
+  - {type: variant, offset: 3962, length: 1, content: 忌, CK-KZ: 是也婦人胞落頽}
+  - {type: page-break, offset: 3962, content: '', id: KR5e0065_CK-KZ_01p119b, image: JY147/CK-KZ_JY147_01p119b.png}
+  - {type: variant, offset: 3962, length: 1, content: 忌, CK-KZ-jye: 是也婦人胞落頽}
+  - {type: variant, offset: 3964, length: 27, content: 絶孕絶子衃血在内不下胞轉不得尿小腹滿石水痛刺關元入二寸, CK-KZ: 臍中三百壯又}
+  - {type: variant, offset: 3964, length: 27, content: 絶孕絶子衃血在内不下胞轉不得尿小腹滿石水痛刺關元入二寸, CK-KZ-jye: 臍中三百壯又}
+  - {type: 'kr:newline', offset: 3966, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl326}
+  - {type: line-break, offset: 3966, content: '', id: KR5e0065_HFL_093-015b08}
+  - {type: substitution, offset: 3971, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 3983, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl327}
+  - {type: line-break, offset: 3983, content: '', id: KR5e0065_HFL_093-015b09}
+  - {type: variant, offset: 3992, length: 1, content: 七, CK-KZ: 身交五十}
+  - {type: variant, offset: 3992, length: 1, content: 七, CK-KZ-jye: 身交五十}
+  - {type: variant, offset: 3994, length: 0, content: '', CK-KZ: 三報}
+  - {type: variant, offset: 3994, length: 0, content: '', CK-KZ-jye: 三報}
+  - {type: variant, offset: 3997, length: 0, content: '', CK-KZ: 橫文中又灸背脊當臍五十壯又灸玉泉五十壯三報又灸龍門二十壯三報在玉泉下女入陰內外之際此穴卑今廢不針灸婦人胞下垂注陰下脫灸俠玉泉}
+  - {type: variant, offset: 3997, length: 0, content: '', CK-KZ-jye: 橫文中又灸背脊當臍五十壯又灸玉泉五十壯三報又灸龍門二十壯三報在玉泉下女入陰內外之際此穴卑今廢不針灸婦人胞下垂注陰下脫灸俠玉泉}
+  - {type: variant, offset: 3999, length: 0, content: '', CK-KZ: 隨年壯三報婦人陰冷腫痛灸歸來三十壯三報俠玉泉五寸是其穴}
+  - {type: variant, offset: 3999, length: 0, content: '', CK-KZ-jye: 隨年壯三報婦人陰冷腫痛灸歸來三十壯三報俠玉泉五寸是其穴}
+  - {type: 'kr:newline', offset: 4000, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl328}
+  - {type: line-break, offset: 4000, content: '', id: KR5e0065_HFL_093-015b10}
+  - {type: variant, offset: 4000, length: 66, content: 主引肋下脹頭痛身背熱賁豚寒小便數泄不止子門不端小腹苦寒陰癢及痛賁豚搶心飢不能食腹脹經閉不通小便不利乳餘疾絶子内不足刺中極入二寸留十呼, CK-KZ: 人欲斷產}
+  - {type: variant, offset: 4000, length: 66, content: 主引肋下脹頭痛身背熱賁豚寒小便數泄不止子門不端小腹苦寒陰癢及痛賁豚搶心飢不能食腹脹經閉不通小便不利乳餘疾絶子内不足刺中極入二寸留十呼, CK-KZ-jye: 人欲斷產}
+  - {type: 'kr:newline', offset: 4017, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl329}
+  - {type: page-break, offset: 4017, content: '', id: KR5e0065_HFL_093-016a, image: hfl/0820/0820-156.png}
+  - {type: 'kr:newline', offset: 4017, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl330}
+  - {type: line-break, offset: 4017, content: '', id: KR5e0065_HFL_093-016a01}
+  - {type: page-break, offset: 4017, content: '', id: KR5e0065_SJB_095-260598a, image: sjb/26/260598a.png}
+  - {type: 'kr:newline', offset: 4019, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl331}
+  - {type: line-break, offset: 4019, content: '', id: KR5e0065_HFL_093-016a02}
+  - {type: 'kr:newline', offset: 4036, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl332}
+  - {type: line-break, offset: 4036, content: '', id: KR5e0065_HFL_093-016a03}
+  - {type: 'kr:newline', offset: 4053, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl333}
+  - {type: line-break, offset: 4053, content: '', id: KR5e0065_HFL_093-016a04}
+  - {type: substitution, offset: 4054, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: variant, offset: 4067, length: 29, content: 三壯在臍下四寸赤白沃陰中乾痛惡合陰陽小腹䐜堅小便閉刺屈骨入, CK-KZ: 右踝上}
+  - {type: variant, offset: 4067, length: 29, content: 三壯在臍下四寸赤白沃陰中乾痛惡合陰陽小腹䐜堅小便閉刺屈骨入, CK-KZ-jye: 右踝上}
+  - {type: 'kr:newline', offset: 4070, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl334}
+  - {type: line-break, offset: 4070, content: '', id: KR5e0065_HFL_093-016a05}
+  - {type: 'kr:newline', offset: 4074, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl335}
+  - {type: line-break, offset: 4074, content: '', id: KR5e0065_HFL_093-016a06}
+  - {type: 'kr:newline', offset: 4091, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl336}
+  - {type: line-break, offset: 4091, content: '', id: KR5e0065_HFL_093-016a07}
+  - {type: variant, offset: 4098, length: 423, content: 半灸三壯在中極下一寸月水不通奔泄氣上下引腰脊痛刺氣穴入一寸灸五壯在四滿下一寸胞中痛惡血月水不以時休止腹脹腸鳴氣上衝胷刺天樞入五分灸三壯去肓輸一寸半小腹脹滿痛引陰中月水至則腰背痛胞中瘕子門空大小便不通刺水道入二寸半灸五壯在大巨下三寸月水不利或暴閉塞腹脹滿癃淫濼身熱乳難子上搶心若胞不出衆氣盡亂腹中絞痛不得反息正仰卧屈一膝伸一膝并氣衝針上入三寸氣至瀉之在歸來下一寸動脉應手産餘疾食飲不下賁豚上下傷食腹滿刺期門入四分灸五壯在第二肋端乳癰驚痺脛重足跗不收跟痛刺下廉入三分灸三壯在上廉下三寸月水不利見血而有身則敗乳腫刺臨泣入二分灸三壯在足小趾次趾間去俠谿一寸半女子疝及小腹腫溏泄癃遺尿陰痛面塵黑目下眥痛漏血刺太衝入三分灸三壯在足大趾本節後二寸中動脉女子疝赤白淫下時多時少暴腹痛刺蠡溝入三分灸三壯在内踝上五寸女子無子咳而短氣刺涌泉入三分灸三壯在足心陷者中乳難子上衝心陰疝刺衝門入七分灸五壯在府舍下上去大横五寸女子不下月水痹驚善悲不樂如墮墜汗不出刺照海入四分灸, CK-KZ: ''}
+  - {type: variant, offset: 4098, length: 423, content: 半灸三壯在中極下一寸月水不通奔泄氣上下引腰脊痛刺氣穴入一寸灸五壯在四滿下一寸胞中痛惡血月水不以時休止腹脹腸鳴氣上衝胷刺天樞入五分灸三壯去肓輸一寸半小腹脹滿痛引陰中月水至則腰背痛胞中瘕子門空大小便不通刺水道入二寸半灸五壯在大巨下三寸月水不利或暴閉塞腹脹滿癃淫濼身熱乳難子上搶心若胞不出衆氣盡亂腹中絞痛不得反息正仰卧屈一膝伸一膝并氣衝針上入三寸氣至瀉之在歸來下一寸動脉應手産餘疾食飲不下賁豚上下傷食腹滿刺期門入四分灸五壯在第二肋端乳癰驚痺脛重足跗不收跟痛刺下廉入三分灸三壯在上廉下三寸月水不利見血而有身則敗乳腫刺臨泣入二分灸三壯在足小趾次趾間去俠谿一寸半女子疝及小腹腫溏泄癃遺尿陰痛面塵黑目下眥痛漏血刺太衝入三分灸三壯在足大趾本節後二寸中動脉女子疝赤白淫下時多時少暴腹痛刺蠡溝入三分灸三壯在内踝上五寸女子無子咳而短氣刺涌泉入三分灸三壯在足心陷者中乳難子上衝心陰疝刺衝門入七分灸五壯在府舍下上去大横五寸女子不下月水痹驚善悲不樂如墮墜汗不出刺照海入四分灸, CK-KZ-jye: ''}
+  - {type: 'kr:newline', offset: 4108, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl337}
+  - {type: line-break, offset: 4108, content: '', id: KR5e0065_HFL_093-016a08}
+  - {type: 'kr:newline', offset: 4125, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl338}
+  - {type: line-break, offset: 4125, content: '', id: KR5e0065_HFL_093-016a09}
+  - {type: 'kr:newline', offset: 4136, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl339}
+  - {type: line-break, offset: 4136, content: '', id: KR5e0065_HFL_093-016a10}
+  - {type: 'kr:newline', offset: 4153, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl340}
+  - {type: page-break, offset: 4153, content: '', id: KR5e0065_HFL_093-016b, image: hfl/0820/0820-157.png}
+  - {type: 'kr:newline', offset: 4153, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl341}
+  - {type: line-break, offset: 4153, content: '', id: KR5e0065_HFL_093-016b01}
+  - {type: substitution, offset: 4155, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 4170, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl342}
+  - {type: line-break, offset: 4170, content: '', id: KR5e0065_HFL_093-016b02}
+  - {type: 'kr:newline', offset: 4171, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl343}
+  - {type: line-break, offset: 4171, content: '', id: KR5e0065_HFL_093-016b03}
+  - {type: 'kr:newline', offset: 4188, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl344}
+  - {type: line-break, offset: 4188, content: '', id: KR5e0065_HFL_093-016b04}
+  - {type: 'kr:newline', offset: 4205, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl345}
+  - {type: line-break, offset: 4205, content: '', id: KR5e0065_HFL_093-016b05}
+  - {type: 'kr:newline', offset: 4213, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl346}
+  - {type: line-break, offset: 4213, content: '', id: KR5e0065_HFL_093-016b06}
+  - {type: 'kr:newline', offset: 4230, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl347}
+  - {type: line-break, offset: 4230, content: '', id: KR5e0065_HFL_093-016b07}
+  - {type: 'kr:newline', offset: 4247, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl348}
+  - {type: line-break, offset: 4247, content: '', id: KR5e0065_HFL_093-016b08}
+  - {type: 'kr:newline', offset: 4264, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl349}
+  - {type: line-break, offset: 4264, content: '', id: KR5e0065_HFL_093-016b09}
+  - {type: 'kr:newline', offset: 4281, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl350}
+  - {type: line-break, offset: 4281, content: '', id: KR5e0065_HFL_093-016b10}
+  - {type: 'kr:newline', offset: 4282, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl351}
+  - {type: page-break, offset: 4282, content: '', id: KR5e0065_HFL_093-017a, image: hfl/0820/0820-158.png}
+  - {type: 'kr:newline', offset: 4282, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl352}
+  - {type: line-break, offset: 4282, content: '', id: KR5e0065_HFL_093-017a01}
+  - {type: page-break, offset: 4282, content: '', id: KR5e0065_SJB_095-260598b, image: sjb/26/260598b.png}
+  - {type: 'kr:newline', offset: 4299, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl353}
+  - {type: line-break, offset: 4299, content: '', id: KR5e0065_HFL_093-017a02}
+  - {type: 'kr:newline', offset: 4311, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl354}
+  - {type: line-break, offset: 4311, content: '', id: KR5e0065_HFL_093-017a03}
+  - {type: 'kr:newline', offset: 4328, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl355}
+  - {type: line-break, offset: 4328, content: '', id: KR5e0065_HFL_093-017a04}
+  - {type: 'kr:newline', offset: 4338, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl356}
+  - {type: line-break, offset: 4338, content: '', id: KR5e0065_HFL_093-017a05}
+  - {type: 'kr:newline', offset: 4355, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl357}
+  - {type: line-break, offset: 4355, content: '', id: KR5e0065_HFL_093-017a06}
+  - {type: substitution, offset: 4369, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: 'kr:newline', offset: 4372, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl358}
+  - {type: line-break, offset: 4372, content: '', id: KR5e0065_HFL_093-017a07}
+  - {type: 'kr:newline', offset: 4373, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl359}
+  - {type: line-break, offset: 4373, content: '', id: KR5e0065_HFL_093-017a08}
+  - {type: 'kr:newline', offset: 4390, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl360}
+  - {type: line-break, offset: 4390, content: '', id: KR5e0065_HFL_093-017a09}
+  - {type: 'kr:newline', offset: 4407, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl361}
+  - {type: line-break, offset: 4407, content: '', id: KR5e0065_HFL_093-017a10}
+  - {type: 'kr:newline', offset: 4417, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl362}
+  - {type: page-break, offset: 4417, content: '', id: KR5e0065_HFL_093-017b, image: hfl/0820/0820-159.png}
+  - {type: 'kr:newline', offset: 4417, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl363}
+  - {type: line-break, offset: 4417, content: '', id: KR5e0065_HFL_093-017b01}
+  - {type: 'kr:newline', offset: 4434, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl364}
+  - {type: line-break, offset: 4434, content: '', id: KR5e0065_HFL_093-017b02}
+  - {type: substitution, offset: 4441, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 4446, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl365}
+  - {type: line-break, offset: 4446, content: '', id: KR5e0065_HFL_093-017b03}
+  - {type: 'kr:newline', offset: 4463, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl366}
+  - {type: line-break, offset: 4463, content: '', id: KR5e0065_HFL_093-017b04}
+  - {type: 'kr:newline', offset: 4469, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl367}
+  - {type: line-break, offset: 4469, content: '', id: KR5e0065_HFL_093-017b05}
+  - {type: 'kr:newline', offset: 4486, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl368}
+  - {type: line-break, offset: 4486, content: '', id: KR5e0065_HFL_093-017b06}
+  - {type: substitution, offset: 4493, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4506}}
+  - {type: 'kr:newline', offset: 4496, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl369}
+  - {type: line-break, offset: 4496, content: '', id: KR5e0065_HFL_093-017b07}
+  - {type: 'kr:newline', offset: 4513, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl370}
+  - {type: line-break, offset: 4513, content: '', id: KR5e0065_HFL_093-017b08}
+  - {type: variant, offset: 4523, length: 372, content: 在内踝下四分又主女子淋陰挺出四肢淫濼血不通刺會陰入二寸留七呼灸三壯在大便前小便後子藏中有惡血内逆滿痛刺石關入一寸灸五壯在陰都下一寸肓門主乳餘疾三里主乳癰有熱神封膺窻主乳癰寒熱短氣卧不安乳根主膺腫乳癰悽索寒熱痛不可按大谿俠谿主乳腫癰潰又云俠谿主小腹堅痛月水不通太泉主妬乳膺胷痛大赫主女子赤沃四滿主子藏中有惡血内逆滿痛疝又云主胞中有血中極主拘攣腹疝月水不下乳餘疾絶子陰癢氣衝主無子小腹痛支溝主女人脊急目築賓主大疝絶子陰廉主絶産右未曾産涌泉陰谷主男子如蠱女子如阻身體腰脊如解不欲食水原照海主不字陰暴出淋漏月水不來而多悶心下痛又云照海主陰挺下血陰中腫或癢漉清汁若葵汁小兒病第九本神前頂顖會天樞主小兒驚癇臨泣主小兒驚癇反視顱息主小兒癇喘不得息然谷主小兒臍風口不開善驚瘈脉長强主小兒驚癇瘈瘲嘔吐泄注驚恐失精瞻視不明眵懸鍾主小兒腹滿不能食飲譩譆主小兒食晦頭痛, CK-KZ: 即斷}
+  - {type: variant, offset: 4523, length: 372, content: 在内踝下四分又主女子淋陰挺出四肢淫濼血不通刺會陰入二寸留七呼灸三壯在大便前小便後子藏中有惡血内逆滿痛刺石關入一寸灸五壯在陰都下一寸肓門主乳餘疾三里主乳癰有熱神封膺窻主乳癰寒熱短氣卧不安乳根主膺腫乳癰悽索寒熱痛不可按大谿俠谿主乳腫癰潰又云俠谿主小腹堅痛月水不通太泉主妬乳膺胷痛大赫主女子赤沃四滿主子藏中有惡血内逆滿痛疝又云主胞中有血中極主拘攣腹疝月水不下乳餘疾絶子陰癢氣衝主無子小腹痛支溝主女人脊急目築賓主大疝絶子陰廉主絶産右未曾産涌泉陰谷主男子如蠱女子如阻身體腰脊如解不欲食水原照海主不字陰暴出淋漏月水不來而多悶心下痛又云照海主陰挺下血陰中腫或癢漉清汁若葵汁小兒病第九本神前頂顖會天樞主小兒驚癇臨泣主小兒驚癇反視顱息主小兒癇喘不得息然谷主小兒臍風口不開善驚瘈脉長强主小兒驚癇瘈瘲嘔吐泄注驚恐失精瞻視不明眵懸鍾主小兒腹滿不能食飲譩譆主小兒食晦頭痛, CK-KZ-jye: 即斷}
+  - {type: substitution, offset: 4524, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 4530, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl371}
+  - {type: line-break, offset: 4530, content: '', id: KR5e0065_HFL_093-017b09}
+  - {type: 'kr:newline', offset: 4541, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl372}
+  - {type: line-break, offset: 4541, content: '', id: KR5e0065_HFL_093-017b10}
+  - {type: 'kr:newline', offset: 4558, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl373}
+  - {type: page-break, offset: 4558, content: '', id: KR5e0065_HFL_093-018a, image: hfl/0820/0820-160.png}
+  - {type: 'kr:newline', offset: 4558, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl374}
+  - {type: line-break, offset: 4558, content: '', id: KR5e0065_HFL_093-018a01}
+  - {type: page-break, offset: 4558, content: '', id: KR5e0065_SJB_095-260598c, image: sjb/26/260598c.png}
+  - {type: substitution, offset: 4569, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: 'kr:newline', offset: 4575, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl375}
+  - {type: line-break, offset: 4575, content: '', id: KR5e0065_HFL_093-018a02}
+  - {type: 'kr:newline', offset: 4588, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl376}
+  - {type: line-break, offset: 4588, content: '', id: KR5e0065_HFL_093-018a03}
+  - {type: indent, offset: 4594, content: 　, id: KR5e0065_krp_093-bkkind346}
+  - {type: 'kr:newline', offset: 4601, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl377}
+  - {type: line-break, offset: 4601, content: '', id: KR5e0065_HFL_093-018a04}
+  - {type: indent, offset: 4603, content: 　, id: KR5e0065_krp_093-bkkind347}
+  - {type: substitution, offset: 4604, original: 窻, replacement: 窗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1293}}
+  - {type: 'kr:newline', offset: 4615, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl378}
+  - {type: line-break, offset: 4615, content: '', id: KR5e0065_HFL_093-018a05}
+  - {type: 'kr:newline', offset: 4630, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl379}
+  - {type: line-break, offset: 4630, content: '', id: KR5e0065_HFL_093-018a06}
+  - {type: substitution, offset: 4631, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: indent, offset: 4632, content: 　, id: KR5e0065_krp_093-bkkind348}
+  - {type: substitution, offset: 4633, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: punctuation, offset: 4639, content: (, id: KR5e0065_krp_093-bkkpn181}
+  - {type: substitution, offset: 4642, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1403}}
+  - {type: punctuation, offset: 4646, content: /, id: KR5e0065_krp_093-bkkpn182}
+  - {type: punctuation, offset: 4652, content: ), id: KR5e0065_krp_093-bkkpn183}
+  - {type: 'kr:newline', offset: 4652, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl380}
+  - {type: line-break, offset: 4652, content: '', id: KR5e0065_HFL_093-018a07}
+  - {type: substitution, offset: 4658, original: 胷, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0963}}
+  - {type: 'kr:newline', offset: 4660, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl381}
+  - {type: line-break, offset: 4660, content: '', id: KR5e0065_HFL_093-018a08}
+  - {type: 'kr:newline', offset: 4667, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl382}
+  - {type: line-break, offset: 4667, content: '', id: KR5e0065_HFL_093-018a09}
+  - {type: substitution, offset: 4676, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
+  - {type: punctuation, offset: 4681, content: (, id: KR5e0065_krp_093-bkkpn184}
+  - {type: punctuation, offset: 4685, content: /, id: KR5e0065_krp_093-bkkpn185}
+  - {type: punctuation, offset: 4688, content: ), id: KR5e0065_krp_093-bkkpn186}
+  - {type: 'kr:newline', offset: 4688, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl383}
+  - {type: line-break, offset: 4688, content: '', id: KR5e0065_HFL_093-018a10}
+  - {type: 'kr:newline', offset: 4705, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl384}
+  - {type: page-break, offset: 4705, content: '', id: KR5e0065_HFL_093-018b, image: hfl/0820/0820-161.png}
+  - {type: 'kr:newline', offset: 4705, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl385}
+  - {type: line-break, offset: 4705, content: '', id: KR5e0065_HFL_093-018b01}
+  - {type: 'kr:newline', offset: 4706, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl386}
+  - {type: line-break, offset: 4706, content: '', id: KR5e0065_HFL_093-018b02}
+  - {type: 'kr:newline', offset: 4714, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl387}
+  - {type: line-break, offset: 4714, content: '', id: KR5e0065_HFL_093-018b03}
+  - {type: 'kr:newline', offset: 4722, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl388}
+  - {type: line-break, offset: 4722, content: '', id: KR5e0065_HFL_093-018b04}
+  - {type: indent, offset: 4729, content: 　, id: KR5e0065_krp_093-bkkind349}
+  - {type: 'kr:newline', offset: 4738, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl389}
+  - {type: line-break, offset: 4738, content: '', id: KR5e0065_HFL_093-018b05}
+  - {type: indent, offset: 4740, content: 　, id: KR5e0065_krp_093-bkkind350}
+  - {type: 'kr:newline', offset: 4754, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl390}
+  - {type: line-break, offset: 4754, content: '', id: KR5e0065_HFL_093-018b06}
+  - {type: 'kr:newline', offset: 4760, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl391}
+  - {type: line-break, offset: 4760, content: '', id: KR5e0065_HFL_093-018b07}
+  - {type: indent, offset: 4762, content: 　, id: KR5e0065_krp_093-bkkind351}
+  - {type: 'kr:newline', offset: 4776, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl392}
+  - {type: line-break, offset: 4776, content: '', id: KR5e0065_HFL_093-018b08}
+  - {type: punctuation, offset: 4782, content: (, id: KR5e0065_krp_093-bkkpn187}
+  - {type: punctuation, offset: 4792, content: /, id: KR5e0065_krp_093-bkkpn188}
+  - {type: punctuation, offset: 4802, content: ), id: KR5e0065_krp_093-bkkpn189}
+  - {type: 'kr:newline', offset: 4802, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl393}
+  - {type: line-break, offset: 4802, content: '', id: KR5e0065_HFL_093-018b09}
+  - {type: indent, offset: 4802, content: 　　　, id: KR5e0065_krp_093-bkkind352}
+  - {type: 'kr:newline', offset: 4807, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl394}
+  - {type: line-break, offset: 4807, content: '', id: KR5e0065_HFL_093-018b10}
+  - {type: indent, offset: 4809, content: 　, id: KR5e0065_krp_093-bkkind353}
+  - {type: indent, offset: 4811, content: 　, id: KR5e0065_krp_093-bkkind354}
+  - {type: substitution, offset: 4811, original: 顖, replacement: 囟, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4022}}
+  - {type: indent, offset: 4813, content: 　, id: KR5e0065_krp_093-bkkind355}
+  - {type: 'kr:newline', offset: 4820, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl395}
+  - {type: page-break, offset: 4820, content: '', id: KR5e0065_HFL_093-019a, image: hfl/0820/0820-162.png}
+  - {type: 'kr:newline', offset: 4820, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl396}
+  - {type: line-break, offset: 4820, content: '', id: KR5e0065_HFL_093-019a01}
+  - {type: page-break, offset: 4820, content: '', id: KR5e0065_SJB_095-260599a, image: sjb/26/260599a.png}
+  - {type: 'kr:newline', offset: 4829, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl397}
+  - {type: line-break, offset: 4829, content: '', id: KR5e0065_HFL_093-019a02}
+  - {type: 'kr:newline', offset: 4839, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl398}
+  - {type: line-break, offset: 4839, content: '', id: KR5e0065_HFL_093-019a03}
+  - {type: 'kr:newline', offset: 4851, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl399}
+  - {type: line-break, offset: 4851, content: '', id: KR5e0065_HFL_093-019a04}
+  - {type: 'kr:newline', offset: 4867, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl400}
+  - {type: line-break, offset: 4867, content: '', id: KR5e0065_HFL_093-019a05}
+  - {type: 'kr:newline', offset: 4875, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl401}
+  - {type: line-break, offset: 4875, content: '', id: KR5e0065_HFL_093-019a06}
+  - {type: 'kr:newline', offset: 4886, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl402}
+  - {type: line-break, offset: 4886, content: '', id: KR5e0065_HFL_093-019a07}
+  - {type: substitution, offset: 4887, original: 譆, replacement: 嘻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1485}}
+  - {type: 'kr:newline', offset: 4895, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl403}
+  - {type: 'kr:newline', offset: 4895, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl404}
+  - {type: 'kr:newline', offset: 4895, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl405}
+  - {type: line-break, offset: 4895, content: '', id: KR5e0065_HFL_093-019a08}
+  - {type: substitution, offset: 4896, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3262}}
+  - {type: variant, offset: 4906, length: 3, content: 九十三, CK-KZ: 五}
+  - {type: variant, offset: 4906, length: 3, content: 九十三, CK-KZ-jye: 五}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl406}
+  - {type: page-break, offset: 4909, content: '', id: KR5e0065_HFL_093-019b, image: hfl/0821/0821-004.png}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl407}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl408}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl409}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl410}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl411}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl412}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl413}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl414}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl415}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl416}
+  - {type: 'kr:newline', offset: 4909, content: '
+
+      ', id: KR5e0065_krp_093-bkkkrnewl417}
+  back: []
+hash: sha256:48c6f89b75a11be6c20b14e3d685c129b8815fb04bbd68b948f2b70ed7013213

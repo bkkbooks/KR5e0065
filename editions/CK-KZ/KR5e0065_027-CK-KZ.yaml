@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5e0065/CK-KZ/v1/juan/27
+seq: 27
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 朝
+  hash: sha256:419c745398dffb654b26380456826269eea782ea8954a4ab137ce21d4dc0a170
+metadata:
+  title: 孫真人備急千金要方
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+  date: '2015-08-29 02:11:41.410719'
+  source:
+    repository: kanripo
+    path: KR5e0065/KR5e0065_027.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:b9d29794c42aae9277ce862bb42e4d11be4b2b62a11958588d49184aab5c0ad4

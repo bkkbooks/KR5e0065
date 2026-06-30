@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR5e0065/CK-KZ-jye/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 眞
+  hash: sha256:c5e528666a2254f333301aa136a41abc6b3ab18a5c9dd570a4e65a08789a6540
+metadata:
+  title: 孫真人備急千金要方
+  edition:
+    short: CK-KZ-jye
+  date: '2015-08-29 02:11:41.410719'
+  source:
+    repository: kanripo
+    path: KR5e0065/KR5e0065_042.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:ecb074d893f07b5019d5536f3b67fcc6d57c6c2a7937fe23ff5a5c31a9b181ef

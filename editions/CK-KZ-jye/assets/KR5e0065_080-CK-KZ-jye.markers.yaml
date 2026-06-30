@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR5e0065/CK-KZ-jye/v1/markers/80
+seq: 80
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR5e0065_CK-KZ-jye_080-front01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR5e0065_CK-KZ-jye_080-bkkkrnewl1}
+  back: []
+hash: sha256:eac22db0279e3deae72f9f306b2574b2ecfe19be56e4aae83ec902fe24257c7b
