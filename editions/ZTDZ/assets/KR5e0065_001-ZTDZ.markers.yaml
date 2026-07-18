@@ -2507,6 +2507,7 @@ markers:
       ', id: KR5e0065_ZTDZ_001-bkkkrnewl369}
   - {type: line-break, offset: 6383, content: '', id: KR5e0065_SJB_001-260031c10}
   - {type: punctuation, offset: 6385, content: (, id: KR5e0065_ZTDZ_001-bkkpn727}
+  - {type: 'voice:problem', offset: 6385, length: 14, id: KR5e0065_ZTDZ_001-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 6385, got ''('' at offset 6399'}
   - {type: punctuation, offset: 6389, content: /, id: KR5e0065_ZTDZ_001-bkkpn728}
   - {type: punctuation, offset: 6393, content: ), id: KR5e0065_ZTDZ_001-bkkpn729}
   - {type: punctuation, offset: 6393, content: /, id: KR5e0065_ZTDZ_001-bkkpn730}
@@ -4764,4 +4765,4 @@ markers:
 
       ', id: KR5e0065_ZTDZ_001-bkkp42}
   back: []
-hash: sha256:af07eaacea0be60ca1bcefca4e91294e3842fba31b00f26773f94a03c534e65c
+hash: sha256:5aa587fdf3a7c7cc24a052c495faa4b720fea07782eb7618d2db55b830f52b95

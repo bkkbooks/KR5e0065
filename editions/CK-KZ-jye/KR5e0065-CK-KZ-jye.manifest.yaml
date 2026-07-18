@@ -117,10 +117,10 @@ assets:
   - {seq: 92, filename: KR5e0065_092-CK-KZ-jye.yaml, hash: 'sha256:dcbea135b793e5a7d91a8b7a7fdb966be4959130c34b7912303428a051e86138'}
   - {seq: 93, filename: KR5e0065_093-CK-KZ-jye.yaml, hash: 'sha256:fe920d6524a176749e74bc0c5971b98e5fe973acfd5475deebff78a08c468a95'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5e0065_001-CK-KZ-jye.markers.yaml, hash: 'sha256:10cbbd8a75d9e773d3fd8d9e3d032357167eeef29c5084d257faa9401289f19c'}
-  - {seq: 2, role: markers, filename: assets/KR5e0065_002-CK-KZ-jye.markers.yaml, hash: 'sha256:dcabb8169b6e4be3ef03e86f26eb9427b80d4380af3b96532fbca046fbf50540'}
-  - {seq: 3, role: markers, filename: assets/KR5e0065_003-CK-KZ-jye.markers.yaml, hash: 'sha256:5a35b6d4bd20a4ce81b832d2f03cf44631cc40995b032b9167b76af6e733f795'}
-  - {seq: 4, role: markers, filename: assets/KR5e0065_004-CK-KZ-jye.markers.yaml, hash: 'sha256:4bcb6dea758acd87a2952233129ab538be2ccfb71e533018a3614ab33026dc44'}
+  - {seq: 1, role: markers, filename: assets/KR5e0065_001-CK-KZ-jye.markers.yaml, hash: 'sha256:d11492bb5a508d32dc419ef4e2f0ee514ceb9a1ce6380835688e037d6d433a09'}
+  - {seq: 2, role: markers, filename: assets/KR5e0065_002-CK-KZ-jye.markers.yaml, hash: 'sha256:d96511ad50901895302ec104d3adb891bbd4fbf7bc78bbdefc7ea698db1ea16e'}
+  - {seq: 3, role: markers, filename: assets/KR5e0065_003-CK-KZ-jye.markers.yaml, hash: 'sha256:14b80fbac342b48009b9159937f42f5984e000bdfa5e38b06bb2bd93d190f73a'}
+  - {seq: 4, role: markers, filename: assets/KR5e0065_004-CK-KZ-jye.markers.yaml, hash: 'sha256:2ea7b60fc0fc6ea5efa752651154a989017715fb6643f761a031d5d667666be8'}
   - {seq: 5, role: markers, filename: assets/KR5e0065_005-CK-KZ-jye.markers.yaml, hash: 'sha256:4d9331ec4ec73ffe199ca53d41ae62b8efc5a5fb81a95fb4b31cbf320c8ae72f'}
   - {seq: 6, role: markers, filename: assets/KR5e0065_006-CK-KZ-jye.markers.yaml, hash: 'sha256:429fecf0418b9982e0fd4f41103a1ba636147dfdd017eaf4860baf8ee140ed9c'}
   - {seq: 7, role: markers, filename: assets/KR5e0065_007-CK-KZ-jye.markers.yaml, hash: 'sha256:62db18fa2c73fc5859c0513ba6c51c5c65ad8cb6075593840618ae217c45ddb5'}
@@ -209,7 +209,7 @@ assets:
   - {seq: 90, role: markers, filename: assets/KR5e0065_090-CK-KZ-jye.markers.yaml, hash: 'sha256:183bc697b2de4907875c59857a21fd9952ea423104a15c2e2fa79fbb92afa01e'}
   - {seq: 91, role: markers, filename: assets/KR5e0065_091-CK-KZ-jye.markers.yaml, hash: 'sha256:bc9c7b5ce6b90289916efa72761d4907f81f24b36b70664f641efd2fc5f18c39'}
   - {seq: 92, role: markers, filename: assets/KR5e0065_092-CK-KZ-jye.markers.yaml, hash: 'sha256:e513aad86c3651239a2a0e947434e6a09c435e75a148808afffd5992e0976734'}
-  - {seq: 93, role: markers, filename: assets/KR5e0065_093-CK-KZ-jye.markers.yaml, hash: 'sha256:b721ec838a07553c3986dd182efa17c3c26291aac88f1c0ec480eda422893ddf'}
+  - {seq: 93, role: markers, filename: assets/KR5e0065_093-CK-KZ-jye.markers.yaml, hash: 'sha256:84243ef408ffc8eda78e4a806365a211b1ca040a0d7570082e7776fbd2a68d1c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1701,4 +1701,4 @@ table_of_contents:
   label: 雜治第八(方灸法)
   type: section
   level: 3
-hash: sha256:af04bd441fcf0497f1dc4a024f959881978577acdb099cc3cda34b743168b97a
+hash: sha256:b8b4551864e408e8b20016250d7737f4d3726563caa32a04e5db6c5f9e5eafe5
